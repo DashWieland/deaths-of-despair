@@ -1,0 +1,543 @@
+"Notes"	"Census Region"	"Census Region Code"	"Year"	"Year Code"	"Single Race 6"	"Single Race 6 Code"	"Hispanic Origin"	"Hispanic Origin Code"	Deaths	Population	Crude Rate	Crude Rate Lower 95% Confidence Interval	Crude Rate Upper 95% Confidence Interval	Age Adjusted Rate	Age Adjusted Rate Lower 95% Confidence Interval	Age Adjusted Rate Upper 95% Confidence Interval
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	249629	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	37	126621	29.22	20.57	40.28	29.69	20.61	41.78
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	80355	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	126	3807421	3.31	2.73	3.89	3.07	2.55	3.67
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Asian"	"A"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	101	1156610	8.73	7.03	10.44	9.23	7.49	11.37
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1855	6349059	29.22	27.89	30.55	27.33	26.07	28.64
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	21	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	39631	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	21885	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1649	6378325	25.85	24.61	27.10	26.05	24.80	27.37
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	11579	36577622	31.66	31.08	32.23	33.83	33.19	34.48
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"White"	"2106-3"	"Not Stated"	"NS"	118	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	Suppressed	358503	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	85	965418	8.80	7.03	10.89	11.42	8.98	14.55
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	251280	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	50	127236	39.30	29.17	51.81	41.21	30.23	55.17
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	80750	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	144	3824452	3.77	3.15	4.38	3.51	2.95	4.15
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	132	1154819	11.43	9.48	13.38	11.85	9.88	14.18
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2121	6346284	33.42	32.00	34.84	31.43	30.08	32.84
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	22	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	40085	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	21971	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1804	6435971	28.03	26.74	29.32	28.21	26.92	29.57
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	10979	36351420	30.20	29.64	30.77	32.02	31.40	32.64
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"White"	"2106-3"	"Not Stated"	"NS"	90	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	12	364661	3.29	1.70	5.75	3.98	2.01	8.10
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	70	983874	7.11	5.55	8.99	8.77	6.70	11.49
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	268563	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	47	128716	36.51	26.83	48.56	39.45	28.62	53.29
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	85040	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	159	3902741	4.07	3.44	4.71	3.84	3.27	4.51
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Asian"	"A"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	153	1213391	12.61	10.61	14.61	13.29	11.24	15.70
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2950	6330854	46.60	44.92	48.28	43.72	42.12	45.37
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	27	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	42785	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	22646	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	2163	6421503	33.68	32.26	35.10	33.60	32.19	35.07
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	12360	36053802	34.28	33.68	34.89	36.55	35.89	37.23
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"White"	"2106-3"	"Not Stated"	"NS"	112	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	16	367798	4.35	2.49	7.06	4.82	2.71	8.88
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	118	1012030	11.66	9.56	13.76	14.98	12.24	18.33
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"More than one race"	"M"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	283044	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	61	133051	45.85	35.07	58.89	47.39	35.86	61.78
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	89651	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	189	4048264	4.67	4.00	5.33	4.45	3.83	5.14
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"Asian"	"A"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	172	1263879	13.61	11.58	15.64	14.89	12.73	17.39
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	3607	6507581	55.43	53.62	57.24	50.99	49.30	52.73
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	45	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	44678	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	23208	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	2692	6704437	40.15	38.64	41.67	39.93	38.43	41.49
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	13188	36620139	36.01	35.40	36.63	37.58	36.91	38.25
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"White"	"2106-3"	"Not Stated"	"NS"	130	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	12	383382	3.13	1.62	5.47	3.58	1.80	7.28
+	"Census Region 1: Northeast"	"CENS-R1"	"2021"	"2021"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	127	1058524	12.00	9.91	14.08	15.51	12.77	18.84
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	293493	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	66	131570	50.16	38.80	63.82	53.65	41.09	69.29
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	90896	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	207	4155767	4.98	4.30	5.66	4.62	4.01	5.31
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"Asian"	"A"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	243	1308664	18.57	16.23	20.90	20.46	17.94	23.30
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	4144	6487433	63.88	61.93	65.82	59.09	57.26	60.97
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	62	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	45392	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	23492	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	2896	6746318	42.93	41.36	44.49	42.70	41.15	44.31
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	12526	36277291	34.53	33.92	35.13	35.74	35.09	36.40
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"White"	"2106-3"	"Not Stated"	"NS"	184	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	26	399534	6.51	4.25	9.54	6.52	4.21	10.34
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	149	1080556	13.79	11.58	16.00	17.88	14.96	21.33
+	"Census Region 1: Northeast"	"CENS-R1"	"2022"	"2022"	"More than one race"	"M"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	308540	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	61	131330	46.45	35.53	59.66	48.39	36.68	63.25
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	93972	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	180	4198002	4.29	3.66	4.91	4.06	3.48	4.71
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"Asian"	"A"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	301	1336836	22.52	19.97	25.06	25.05	22.27	28.13
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	4215	6471480	65.13	63.17	67.10	59.76	57.93	61.65
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	87	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	47649	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	24063	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	2780	6865538	40.49	38.99	42.00	40.18	38.70	41.72
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	11233	35992324	31.21	30.63	31.79	31.91	31.30	32.54
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"White"	"2106-3"	"Not Stated"	"NS"	136	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	17	411412	4.13	2.41	6.62	4.10	2.34	7.34
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	153	1102371	13.88	11.68	16.08	18.20	15.26	21.64
+	"Census Region 1: Northeast"	"CENS-R1"	"2023"	"2023"	"More than one race"	"M"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	363583	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	39	132424	29.45	20.94	40.26	30.16	21.14	42.36
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	100829	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	176	4463106	3.94	3.36	4.53	3.74	3.20	4.35
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"Asian"	"A"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	209	1423027	14.69	12.70	16.68	16.71	14.50	19.21
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2695	6594257	40.87	39.33	42.41	36.81	35.40	38.27
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	97	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	24967	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1954	7140269	27.37	26.15	28.58	27.37	26.17	28.63
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	8214	35952752	22.85	22.35	23.34	23.10	22.58	23.63
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"White"	"2106-3"	"Not Stated"	"NS"	168	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	14	444515	3.15	1.72	5.28	3.70	2.00	6.79
+	"Census Region 1: Northeast"	"CENS-R1"	"2024 "	"2024"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	89	1142492	7.79	6.26	9.59	9.96	7.88	12.52
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	177359	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	133	413754	32.14	26.68	37.61	33.57	28.01	40.15
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	64	2348566	2.73	2.10	3.48	2.51	1.91	3.28
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	16	238133	6.72	3.84	10.91	8.16	4.56	16.06
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2526	7149981	35.33	33.95	36.71	35.29	33.89	36.72
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	22	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	17771	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	34834	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	577	4806833	12.00	11.02	12.98	12.60	11.57	13.75
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	11633	51528402	22.58	22.17	22.99	23.93	23.49	24.38
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"White"	"2106-3"	"Not Stated"	"NS"	36	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	Suppressed	189051	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	119	1360011	8.75	7.18	10.32	13.22	10.77	16.21
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	180573	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	177	416965	42.45	36.20	48.70	44.51	38.06	51.93
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	43714	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	72	2364413	3.05	2.38	3.83	2.78	2.17	3.56
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	12	240651	4.99	2.58	8.71	Unreliable	2.47	11.77
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2931	7180508	40.82	39.34	42.30	40.93	39.43	42.48
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	29	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	17249	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	36648	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	645	4872980	13.24	12.21	14.26	13.93	12.85	15.11
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	11700	51393410	22.77	22.35	23.18	24.02	23.58	24.48
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"White"	"2106-3"	"Not Stated"	"NS"	49	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	15	192932	7.77	4.35	12.82	11.67	6.40	24.61
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	139	1388961	10.01	8.34	11.67	15.09	12.49	18.21
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	192507	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	234	413436	56.60	49.35	63.85	59.11	51.62	67.52
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	110	2418109	4.55	3.70	5.40	4.13	3.38	5.03
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	41	258649	15.85	11.38	21.50	17.68	12.43	26.42
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	3940	7207349	54.67	52.96	56.37	54.95	53.21	56.73
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	23	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	18852	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	38842	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	949	4919023	19.29	18.06	20.52	20.10	18.82	21.49
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	14049	51150709	27.47	27.01	27.92	29.35	28.86	29.86
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"White"	"2106-3"	"Not Stated"	"NS"	60	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	21	205393	10.22	6.33	15.63	17.26	9.44	32.13
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	179	1445729	12.38	10.57	14.20	16.40	13.85	19.43
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	16	199718	8.01	4.58	13.01	9.25	5.26	18.48
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	284	419591	67.68	59.81	75.56	71.03	62.86	80.12
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	49788	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	118	2459041	4.80	3.93	5.66	4.46	3.69	5.39
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	47	267414	17.58	12.91	23.37	20.89	15.13	29.97
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	4886	7297033	66.96	65.08	68.84	66.63	64.74	68.57
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	31	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	19266	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	10	41035	24.37	11.69	44.82	Unreliable	11.08	56.21
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1074	5089543	21.10	19.84	22.36	21.59	20.30	22.98
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	15153	51291190	29.54	29.07	30.01	31.21	30.71	31.73
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"White"	"2106-3"	"Not Stated"	"NS"	69	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	33	213198	15.48	10.65	21.74	21.46	14.18	34.75
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	218	1494627	14.59	12.65	16.52	21.27	18.29	24.73
+	"Census Region 2: Midwest"	"CENS-R2"	"2021"	"2021"	"More than one race"	"M"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	21	203160	10.34	6.40	15.80	11.57	7.04	20.63
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	344	411459	83.60	74.77	92.44	86.77	77.66	96.73
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	50403	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	128	2520935	5.08	4.20	5.96	4.58	3.81	5.48
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	39	274929	14.19	10.09	19.39	17.04	11.93	25.29
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	5106	7299115	69.95	68.03	71.87	69.53	67.60	71.51
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	113	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	20064	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	43918	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1178	5186964	22.71	21.41	24.01	23.34	22.00	24.77
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	14417	51020248	28.26	27.80	28.72	29.78	29.28	30.29
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"White"	"2106-3"	"Not Stated"	"NS"	103	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	29	224457	12.92	8.65	18.56	18.08	11.74	29.15
+	"Census Region 2: Midwest"	"CENS-R2"	"2022"	"2022"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	245	1531943	15.99	13.99	18.00	21.37	18.49	24.69
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	20	218706	9.14	5.59	14.12	10.33	6.21	19.08
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	309	412112	74.98	66.62	83.34	77.69	69.11	87.09
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	53131	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	125	2551475	4.90	4.04	5.76	4.65	3.87	5.57
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"Asian"	"A"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	47	292347	16.08	11.81	21.38	19.08	13.57	27.45
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	5010	7314127	68.50	66.60	70.39	67.83	65.93	69.77
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	116	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	21444	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	47140	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1174	5498823	21.35	20.13	22.57	22.13	20.86	23.48
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	12815	50698338	25.28	24.84	25.71	26.39	25.92	26.87
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"White"	"2106-3"	"Not Stated"	"NS"	109	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	27	235446	11.47	7.56	16.68	14.14	8.90	24.75
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	214	1566194	13.66	11.83	15.49	19.38	16.64	22.55
+	"Census Region 2: Midwest"	"CENS-R2"	"2023"	"2023"	"More than one race"	"M"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	13	245481	5.30	2.82	9.06	Unreliable	2.98	13.18
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	215	413682	51.97	45.03	58.92	53.77	46.69	61.70
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	106	2787963	3.80	3.08	4.53	3.64	2.97	4.43
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"Asian"	"A"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	39	310233	12.57	8.94	17.19	13.53	9.50	20.12
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	3309	7429713	44.54	43.02	46.05	43.82	42.31	45.37
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	84	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	22375	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	52057	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	793	5729805	13.84	12.88	14.80	14.45	13.45	15.53
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	9538	50679546	18.82	18.44	19.20	19.32	18.92	19.73
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"White"	"2106-3"	"Not Stated"	"NS"	76	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	11	250830	4.39	2.19	7.85	Unreliable	2.83	15.01
+	"Census Region 2: Midwest"	"CENS-R2"	"2024 "	"2024"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	156	1618395	9.64	8.13	11.15	14.02	11.70	16.75
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	10	470061	2.13	1.02	3.91	Unreliable	0.99	5.44
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	177	803219	22.04	18.79	25.28	22.43	19.17	26.12
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	137447	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	133	4467367	2.98	2.47	3.48	2.68	2.24	3.20
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Asian"	"A"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	27	991658	2.72	1.79	3.96	2.91	1.90	4.67
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	3781	23829330	15.87	15.36	16.37	15.51	15.01	16.02
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	62112	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	93355	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1532	20526350	7.46	7.09	7.84	7.59	7.21	7.99
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	18405	70515921	26.10	25.72	26.48	27.14	26.73	27.54
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"White"	"2106-3"	"Not Stated"	"NS"	65	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	Suppressed	490631	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	123	2366497	5.20	4.28	6.12	7.07	5.82	8.58
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"More than one race"	"M"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	10	479772	2.08	1.00	3.83	Unreliable	0.92	4.99
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	161	810628	19.86	16.79	22.93	20.12	17.07	23.60
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	137925	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	137	4523004	3.03	2.52	3.54	2.78	2.33	3.31
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	62	1014793	6.11	4.68	7.83	6.83	5.17	9.20
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	4413	24011254	18.38	17.84	18.92	17.97	17.43	18.52
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	15	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	61646	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	97029	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1749	20863704	8.38	7.99	8.78	8.53	8.13	8.95
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	18889	70641988	26.74	26.36	27.12	27.89	27.48	28.31
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"White"	"2106-3"	"Not Stated"	"NS"	54	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	Suppressed	506733	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	150	2431972	6.17	5.18	7.15	8.33	6.98	9.93
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	16	512876	3.12	1.78	5.07	3.10	1.76	6.16
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	246	817740	30.08	26.32	33.84	30.89	27.08	35.13
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	151011	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	213	4694418	4.54	3.93	5.15	4.33	3.77	4.98
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	88	1085928	8.10	6.50	9.98	8.96	7.12	11.47
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	6746	24258803	27.81	27.14	28.47	27.34	26.67	28.01
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	14	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	69399	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	101100	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	2494	21120157	11.81	11.35	12.27	11.92	11.45	12.40
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	25226	70798839	35.63	35.19	36.07	37.63	37.15	38.11
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"White"	"2106-3"	"Not Stated"	"NS"	35	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	12	521108	2.30	1.19	4.02	Unreliable	1.34	6.68
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	240	2531375	9.48	8.28	10.68	12.44	10.80	14.30
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	14	530380	2.64	1.44	4.43	2.76	1.51	5.69
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	323	825271	39.14	34.87	43.41	39.67	35.37	44.38
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	12	156909	7.65	3.95	13.36	Unreliable	4.04	19.33
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	190	4781986	3.97	3.41	4.54	3.79	3.27	4.39
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"Asian"	"A"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	114	1118427	10.19	8.32	12.06	11.10	9.11	13.75
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	8653	24414916	35.44	34.69	36.19	34.70	33.96	35.45
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	17	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	71662	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	11	103599	10.62	5.30	19.00	10.25	5.10	21.26
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	3074	21496348	14.30	13.79	14.81	14.33	13.83	14.86
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	28939	70569238	41.01	40.54	41.48	43.04	42.53	43.56
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"White"	"2106-3"	"Not Stated"	"NS"	45	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	14	541185	2.59	1.41	4.34	Unreliable	1.43	6.56
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	289	2615408	11.05	9.78	12.32	14.65	12.91	16.62
+	"Census Region 3: South"	"CENS-R3"	"2021"	"2021"	"More than one race"	"M"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	12	555858	2.16	1.12	3.77	Unreliable	1.15	4.86
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	358	816453	43.85	39.31	48.39	45.48	40.81	50.59
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	14	161884	8.65	4.73	14.51	10.29	5.59	22.00
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	226	5015677	4.51	3.92	5.09	4.28	3.74	4.89
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	114	1175995	9.69	7.91	11.47	10.94	8.93	13.63
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	9348	24633419	37.95	37.18	38.72	37.25	36.48	38.03
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	20	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	12	74661	16.07	8.30	28.08	Unreliable	8.47	46.48
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	17	108155	15.72	9.16	25.17	14.90	8.65	26.20
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	3542	22010296	16.09	15.56	16.62	16.17	15.64	16.72
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	28213	70862831	39.81	39.35	40.28	41.73	41.23	42.24
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"White"	"2106-3"	"Not Stated"	"NS"	72	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	18	577515	3.12	1.85	4.93	3.59	2.09	6.89
+	"Census Region 3: South"	"CENS-R3"	"2022"	"2022"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	289	2723448	10.61	9.39	11.83	13.80	12.15	15.64
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	23	606192	3.79	2.41	5.69	4.34	2.64	7.41
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	333	819273	40.65	36.28	45.01	42.31	37.80	47.25
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	12	173780	6.91	3.57	12.06	Unreliable	4.23	19.02
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	234	5200199	4.50	3.92	5.08	4.25	3.72	4.84
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"Asian"	"A"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	112	1245539	8.99	7.33	10.66	9.77	8.02	12.24
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	9692	24838836	39.02	38.24	39.80	38.00	37.23	38.78
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	31	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	10	79064	12.65	6.07	23.26	Unreliable	6.32	43.70
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	17	111948	15.19	8.85	24.31	14.52	8.43	25.19
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	3578	22786537	15.70	15.19	16.22	15.77	15.26	16.31
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	25864	70848909	36.51	36.06	36.95	37.87	37.39	38.35
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"White"	"2106-3"	"Not Stated"	"NS"	94	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	22	608355	3.62	2.27	5.48	4.02	2.45	7.26
+	"Census Region 3: South"	"CENS-R3"	"2023"	"2023"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	321	2806658	11.44	10.19	12.69	14.84	13.15	16.72
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	10	701178	1.43	0.68	2.62	Unreliable	0.73	3.70
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	251	825840	30.39	26.63	34.15	31.75	27.87	36.07
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	10	190129	5.26	2.52	9.67	Unreliable	2.60	15.08
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	213	5645164	3.77	3.27	4.28	3.58	3.11	4.11
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	93	1332423	6.98	5.63	8.55	7.63	6.13	9.78
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	6998	25185855	27.79	27.13	28.44	26.98	26.34	27.64
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	23	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	85863	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	18	117419	15.33	9.09	24.23	14.90	8.81	25.23
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	2774	23983047	11.57	11.14	12.00	11.66	11.23	12.11
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	18954	71025200	26.69	26.31	27.07	27.27	26.87	27.67
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"White"	"2106-3"	"Not Stated"	"NS"	53	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	10	659877	1.52	0.73	2.79	Unreliable	0.81	4.38
+	"Census Region 3: South"	"CENS-R3"	"2024 "	"2024"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	229	2913698	7.86	6.84	8.88	10.13	8.77	11.66
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	33	833101	3.96	2.73	5.56	4.07	2.77	6.28
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	277	1073777	25.80	22.76	28.83	27.20	24.03	30.72
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	14	340074	4.12	2.25	6.91	4.54	2.44	8.68
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	287	8105321	3.54	3.13	3.95	3.30	2.93	3.72
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Asian"	"A"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	21	515695	4.07	2.52	6.22	3.75	2.27	7.13
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	865	3573853	24.20	22.59	25.82	22.21	20.72	23.78
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	93558	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	63	436272	14.44	11.10	18.48	14.50	11.09	18.82
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	2230	20881181	10.68	10.24	11.12	11.08	10.62	11.56
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	8020	38924462	20.60	20.15	21.05	19.38	18.94	19.83
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"White"	"2106-3"	"Not Stated"	"NS"	107	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	70	793629	8.82	6.88	11.14	11.53	8.84	15.46
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	321	2422740	13.25	11.80	14.70	17.10	15.21	19.22
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"More than one race"	"M"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	57	841559	6.77	5.13	8.78	6.82	5.06	9.47
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	335	1080079	31.02	27.69	34.34	32.02	28.62	35.77
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	Suppressed	336594	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	326	8194010	3.98	3.55	4.41	3.68	3.28	4.11
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Asian"	"A"	"Not Stated"	"NS"	10	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	34	517335	6.57	4.55	9.18	6.38	4.32	10.05
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1052	3609442	29.15	27.38	30.91	27.43	25.76	29.18
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	37	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	92049	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	48	440260	10.90	8.04	14.46	10.54	7.74	14.20
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	2776	21039713	13.19	12.70	13.68	13.41	12.91	13.94
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	8476	38923004	21.78	21.31	22.24	20.68	20.23	21.15
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"White"	"2106-3"	"Not Stated"	"NS"	128	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	106	804749	13.17	10.66	15.68	17.68	14.14	22.39
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	334	2468474	13.53	12.08	14.98	16.83	15.00	18.89
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	62	886706	6.99	5.36	8.96	7.21	5.50	9.77
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	482	1072446	44.94	40.93	48.96	45.40	41.36	49.77
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	13	360884	3.60	1.92	6.16	4.03	2.10	7.79
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	453	8351929	5.42	4.92	5.92	5.12	4.65	5.63
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Asian"	"A"	"Not Stated"	"NS"	28	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	44	545803	8.06	5.86	10.82	8.55	6.15	12.40
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1620	3630335	44.62	42.45	46.80	41.38	39.35	43.50
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	99150	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	70	450919	15.52	12.10	19.61	15.33	11.91	19.55
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	4346	21075651	20.62	20.01	21.23	20.39	19.78	21.02
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	10677	38770040	27.54	27.02	28.06	26.88	26.36	27.42
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"White"	"2106-3"	"Not Stated"	"NS"	181	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	158	842556	18.75	15.83	21.68	23.42	19.62	28.27
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	539	2568337	20.99	19.21	22.76	26.65	24.35	29.16
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	94	902482	10.42	8.42	12.75	10.64	8.57	13.59
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	690	1074003	64.25	59.45	69.04	65.06	60.20	70.25
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	22	368234	5.97	3.74	9.05	6.47	3.93	10.77
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	474	8396610	5.65	5.14	6.15	5.35	4.87	5.87
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"Asian"	"A"	"Not Stated"	"NS"	36	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	58	552601	10.50	7.97	13.57	10.04	7.54	13.91
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2066	3639006	56.77	54.33	59.22	52.16	49.89	54.52
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	24	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	10	101191	9.88	4.74	18.17	Unreliable	5.00	31.39
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	103	458404	22.47	18.13	26.81	22.18	18.07	27.06
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	5309	21337852	24.88	24.21	25.55	24.80	24.13	25.49
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	12841	38352864	33.48	32.90	34.06	32.16	31.58	32.74
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"White"	"2106-3"	"Not Stated"	"NS"	239	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	194	861775	22.51	19.34	25.68	29.17	24.86	34.54
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	634	2622112	24.18	22.30	26.06	29.71	27.34	32.28
+	"Census Region 4: West"	"CENS-R4"	"2021"	"2021"	"More than one race"	"M"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	108	908751	11.88	9.64	14.13	12.86	10.50	16.15
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	775	1061490	73.01	67.87	78.15	73.36	68.19	78.84
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	30	374733	8.01	5.40	11.43	8.33	5.58	12.57
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	581	8583646	6.77	6.22	7.32	6.28	5.78	6.83
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"Asian"	"A"	"Not Stated"	"NS"	32	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	71	569684	12.46	9.73	15.72	11.90	9.21	15.80
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2127	3650504	58.27	55.79	60.74	53.67	51.37	56.05
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	30	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	102763	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	103	460363	22.37	18.05	26.69	21.28	17.34	25.95
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	5570	21432630	25.99	25.31	26.67	26.04	25.35	26.75
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	12818	38065596	33.67	33.09	34.26	32.23	31.65	32.82
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"White"	"2106-3"	"Not Stated"	"NS"	256	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	183	875302	20.91	17.88	23.94	26.70	22.66	31.92
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	728	2657902	27.39	25.40	29.38	34.01	31.48	36.74
+	"Census Region 4: West"	"CENS-R4"	"2022"	"2022"	"More than one race"	"M"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	112	920258	12.17	9.92	14.42	12.85	10.53	16.14
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	845	1070006	78.97	73.65	84.30	79.25	73.91	84.91
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	11	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	18	380606	4.73	2.80	7.47	5.15	3.02	8.90
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	571	8735749	6.54	6.00	7.07	6.11	5.62	6.65
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"Asian"	"A"	"Not Stated"	"NS"	34	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	83	569623	14.57	11.61	18.06	14.71	11.64	18.90
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2630	3688645	71.30	68.57	74.02	65.43	62.91	68.03
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	44	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	17	102474	16.59	9.66	26.56	16.50	9.54	33.46
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	145	466033	31.11	26.05	36.18	30.28	25.52	35.74
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	5914	21482222	27.53	26.83	28.23	27.71	27.00	28.44
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	13747	37893013	36.28	35.67	36.88	34.39	33.80	35.00
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"White"	"2106-3"	"Not Stated"	"NS"	327	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	228	880651	25.89	22.53	29.25	32.40	28.09	38.07
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	755	2707525	27.89	25.90	29.87	35.29	32.72	38.05
+	"Census Region 4: West"	"CENS-R4"	"2023"	"2023"	"More than one race"	"M"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	120	990628	12.11	9.95	14.28	13.04	10.77	16.23
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	732	1070482	68.38	63.43	73.33	68.17	63.25	73.42
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"Asian"	"A"	"Hispanic or Latino"	"2135-2"	15	396702	3.78	2.12	6.24	4.18	2.32	7.55
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"Asian"	"A"	"Not Hispanic or Latino"	"2186-2"	549	9184611	5.98	5.48	6.48	5.56	5.10	6.06
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"Asian"	"A"	"Not Stated"	"NS"	39	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	88	591568	14.88	11.93	18.33	15.17	12.10	19.25
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2226	3741770	59.49	57.02	61.96	54.38	52.11	56.74
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	33	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Hispanic or Latino"	"2135-2"	Suppressed	105939	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Hispanic or Latino"	"2186-2"	118	480378	24.56	20.13	29.00	23.80	19.67	28.60
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"Native Hawaiian or Other Pacific Islander"	"NHOPI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	4869	21995253	22.14	21.51	22.76	22.32	21.69	22.96
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	11730	37775726	31.05	30.49	31.61	28.82	28.27	29.37
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"White"	"2106-3"	"Not Stated"	"NS"	284	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"More than one race"	"M"	"Hispanic or Latino"	"2135-2"	198	915381	21.63	18.62	24.64	27.90	23.87	33.20
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"More than one race"	"M"	"Not Hispanic or Latino"	"2186-2"	703	2767338	25.40	23.53	27.28	32.96	30.49	35.61
+	"Census Region 4: West"	"CENS-R4"	"2024 "	"2024"	"More than one race"	"M"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+"---"
+"Dataset: Underlying Cause of Death, 2018-2024, Single Race"
+"Query Parameters:"
+"ICD-10 Codes: X40 (Accidental poisoning by and exposure to nonopioid analgesics, antipyretics and antirheumatics); X41"
+"(Accidental poisoning by and exposure to antiepileptic, sedative-hypnotic, antiparkinsonism and psychotropic drugs, not"
+"elsewhere classified); X42 (Accidental poisoning by and exposure to narcotics and psychodysleptics [hallucinogens], not"
+"elsewhere classified); X43 (Accidental poisoning by and exposure to other drugs acting on the autonomic nervous system); X44"
+"(Accidental poisoning by and exposure to other and unspecified drugs, medicaments and biological substances); X60 (Intentional"
+"self-poisoning by and exposure to nonopioid analgesics, antipyretics and antirheumatics); X61 (Intentional self-poisoning by and"
+"exposure to antiepileptic, sedative-hypnotic, antiparkinsonism and psychotropic drugs, not elsewhere classified); X62"
+"(Intentional self-poisoning by and exposure to narcotics and psychodysleptics [hallucinogens], not elsewhere classified); X63"
+"(Intentional self-poisoning by and exposure to other drugs acting on the autonomic nervous system); X64 (Intentional"
+"self-poisoning by and exposure to other and unspecified drugs, medicaments and biological substances); X85 (Assault by drugs,"
+"medicaments and biological substances); Y10 (Poisoning by and exposure to nonopioid analgesics, antipyretics and antirheumatics,"
+"undetermined intent); Y11 (Poisoning by and exposure to antiepileptic, sedative-hypnotic, antiparkinsonism and psychotropic"
+"drugs, not elsewhere classified, undetermined intent); Y12 (Poisoning by and exposure to narcotics and psychodysleptics"
+"[hallucinogens], not elsewhere classified, undetermined intent); Y13 (Poisoning by and exposure to other drugs acting on the"
+"autonomic nervous system, undetermined intent); Y14 (Poisoning by and exposure to other and unspecified drugs, medicaments and"
+"biological substances, undetermined intent)"
+"Group By: Census Region; Year; Single Race 6; Hispanic Origin"
+"Show Totals: Disabled"
+"Show Zero Values: False"
+"Show Suppressed: True"
+"Standard Population: 2000 U.S. Std. Population"
+"Calculate Rates Per: 100,000"
+"Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups)"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/ucd-expanded.html for more information."
+"---"
+"Query Date: Dec 5, 2026 4:35:47 PM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Mortality 2018-2024 on CDC WONDER Online Database, released in 2026. Data are from the Multiple Cause of Death Files,"
+"2018-2024, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative"
+"Program. Accessed at http://wonder.cdc.gov/ucd-icd10-expanded.html on Dec 5, 2026 4:35:47 PM"
+"---"
+Messages:
+"1. Totals are not available for these results due to suppression constraints. More Information:"
+"http://wonder.cdc.gov/wonder/help/faq.html#Privacy."
+"2. Rows with zero Deaths are hidden. Use Quick Options above to show zero rows."
+"---"
+Caveats:
+"1. Data are Suppressed when the data meet the criteria for confidentiality constraints. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Assurance of Confidentiality."
+"2. Rates are flagged as ""unreliable"" when the relative confidence interval width exceeds 160% of the rate. Unreliable rates"
+"are not displayed. More information: http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Unreliable."
+"3. The populations used to calculate standard age-adjusted rates are documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#2000 Standard Population."
+"4. The method used to calculate age-adjusted rates is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Age-Adjusted Rates."
+"5. Deaths for persons of unknown age are included in counts and crude rates, but are not included in age-adjusted rates."
+"6. Deaths of persons with Hispanic origin ""Not Stated"" are included in ""All"" counts and rates, but are not distributed among"
+"Hispanic Origin groups, so are not included in the Hispanic Origin specific counts and rates. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Not Stated."
+"7. Information included on the death certificate about the race and Hispanic ethnicity of the decedent is reported by the"
+"funeral director as provided by an informant, often the surviving next of kin, or, in the absence of an informant, on the basis"
+"of observation. Race and ethnicity information from the census is by self-report. To the extent that race and Hispanic origin"
+"are inconsistent between these two data sources, death rates will be biased. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Racial Differences."
+"8. The method used to calculate 95% confidence intervals is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Confidence-Intervals."
+"9. The population figures for year 2024 are single-race estimates of the July 1 resident population, from the Vintage 2024"
+"postcensal series released by the Census Bureau on June 27, 2024. The 2024 series is based on the Modified Blended Base produced"
+"by the US Census Bureau in lieu of the April 1, 2020 decennial population count. The Modified Blended Base consists of the blend"
+"of Vintage 2020 postcensal population estimates for April 1, 2020, 2020 Demographic Analysis Estimates, and 2020 Census data"
+"from the internal Census Edited File (CEF). The population figures for year 2023 are single-race estimates of the July 1"
+"resident population, from the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. The 2023 series is"
+"based on the Modified Blended Base produced by the US Census Bureau in lieu of the April 1, 2020 decennial population count. The"
+"Modified Blended Base consists of the blend of Vintage 2020 postcensal population estimates for April 1, 2020, 2020 Demographic"
+"Analysis Estimates, and 2020 Census data from the internal Census Edited File (CEF). The population figures for years 2022 are"
+"single-race estimates of the July 1 resident population, from the Vintage 2022 postcensal series released by the Census Bureau"
+"on June 22, 2023. The 2022 series is based on the Modified Blended Base produced by the US Census Bureau in lieu of the April 1,"
+"2020 decennial population count. The Modified Blended Base consists of the blend of Vintage 2020 postcensal population estimates"
+"for April 1, 2020, 2020 Demographic Analysis Estimates, and 2020 Census data from the internal Census Edited File (CEF). The"
+"population figures for years 2021 are single-race estimates of the July 1 resident population, based on the Blended Base"
+"produced by the US Census Bureau in lieu of the April 1, 2020 decennial population count, from the Vintage 2021 postcensal"
+"series released by the Census Bureau on June 30, 2022. The population figures for year 2020 are single-race estimates of the"
+"July 1 resident population, from the Vintage 2020 postcensal series based on April 2010 Census, released by the Census Bureau on"
+"July 27, 2021. The population figures for year 2019 are single-race estimates of the July 1 resident population, from the"
+"Vintage 2019 postcensal series based on April 2010 Census, released by the Census Bureau on June 25, 2020. The population"
+"figures for year 2018 are single-race estimates of the July 1 resident population, from the Vintage 2018 postcensal series based"
+"on April 2010 Census, released by the Census Bureau on June 20, 2019. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Population Data."
+"10. The population figures used in the calculation of death rates for the age group 'under 1 year' are the estimates of the"
+"resident population that is under one year of age. More information: http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Age"
+"Group."
+"11. Connecticut population estimates for 2022 and later years are reported for 9 planning regions as county equivalent areas,"
+"instead of the former 8 legacy counties in the Vintage 2022 postcensal series released by the Census Bureau on June 22, 2023,"
+"and in the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. Populations estimates for the former"
+"counties are not available for 2022 and later years. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Connecticut-2022."
+"12. After the creation of the final 2023 dataset, North Carolina updated the cause of death information for over 900 death"
+"certificates to include a cause of death code indicating drug overdose (ICD-10 underlying cause-of-death codes: X40-X44,"
+"X60-X64, X85, and Y10-Y14). Jurisdictions can continue to update death certificates after the closing of the mortality file. As"
+"a result, users should consider that the actual death count for drug overdose deaths for North Carolina in 2023 is over 4,400"
+"deaths, with a crude rate of approximately 41.0 per 100,000 population, and an age-adjusted rate of approximately 42.1 per"
+"100,000 population. These deaths will not be updated on the final mortality datasets."
+"13. Changes to cause of death classification affect reporting trends. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#ICD-10 Changes."

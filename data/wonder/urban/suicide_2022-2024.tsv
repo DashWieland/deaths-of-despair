@@ -1,0 +1,321 @@
+"Notes"	"State"	"State Code"	"2013 Urbanization"	"2013 Urbanization Code"	Deaths	Population	Crude Rate	Crude Rate Lower 95% Confidence Interval	Crude Rate Upper 95% Confidence Interval
+	"Alabama"	"01"	"Large Central Metro"	"1"	278	Not Available	Not Available	Not Available	Not Available
+	"Alabama"	"01"	"Large Fringe Metro"	"2"	282	Not Available	Not Available	Not Available	Not Available
+	"Alabama"	"01"	"Medium Metro"	"3"	657	Not Available	Not Available	Not Available	Not Available
+	"Alabama"	"01"	"Small Metro"	"4"	705	Not Available	Not Available	Not Available	Not Available
+	"Alabama"	"01"	"Micropolitan (Nonmetro)"	"5"	301	Not Available	Not Available	Not Available	Not Available
+	"Alabama"	"01"	"NonCore (Nonmetro)"	"6"	321	Not Available	Not Available	Not Available	Not Available
+	"Alaska"	"02"	"Medium Metro"	"3"	293	Not Available	Not Available	Not Available	Not Available
+	"Alaska"	"02"	"Small Metro"	"4"	92	Not Available	Not Available	Not Available	Not Available
+	"Alaska"	"02"	"Micropolitan (Nonmetro)"	"5"	30	Not Available	Not Available	Not Available	Not Available
+	"Alaska"	"02"	"NonCore (Nonmetro)"	"6"	213	Not Available	Not Available	Not Available	Not Available
+	"Arizona"	"04"	"Large Central Metro"	"1"	2401	Not Available	Not Available	Not Available	Not Available
+	"Arizona"	"04"	"Large Fringe Metro"	"2"	296	Not Available	Not Available	Not Available	Not Available
+	"Arizona"	"04"	"Medium Metro"	"3"	665	Not Available	Not Available	Not Available	Not Available
+	"Arizona"	"04"	"Small Metro"	"4"	886	Not Available	Not Available	Not Available	Not Available
+	"Arizona"	"04"	"Micropolitan (Nonmetro)"	"5"	242	Not Available	Not Available	Not Available	Not Available
+	"Arizona"	"04"	"NonCore (Nonmetro)"	"6"	128	Not Available	Not Available	Not Available	Not Available
+	"Arkansas"	"05"	"Large Fringe Metro"	"2"	25	Not Available	Not Available	Not Available	Not Available
+	"Arkansas"	"05"	"Medium Metro"	"3"	778	Not Available	Not Available	Not Available	Not Available
+	"Arkansas"	"05"	"Small Metro"	"4"	236	Not Available	Not Available	Not Available	Not Available
+	"Arkansas"	"05"	"Micropolitan (Nonmetro)"	"5"	340	Not Available	Not Available	Not Available	Not Available
+	"Arkansas"	"05"	"NonCore (Nonmetro)"	"6"	384	Not Available	Not Available	Not Available	Not Available
+	"California"	"06"	"Large Central Metro"	"1"	7164	Not Available	Not Available	Not Available	Not Available
+	"California"	"06"	"Large Fringe Metro"	"2"	1713	Not Available	Not Available	Not Available	Not Available
+	"California"	"06"	"Medium Metro"	"3"	2572	Not Available	Not Available	Not Available	Not Available
+	"California"	"06"	"Small Metro"	"4"	469	Not Available	Not Available	Not Available	Not Available
+	"California"	"06"	"Micropolitan (Nonmetro)"	"5"	389	Not Available	Not Available	Not Available	Not Available
+	"California"	"06"	"NonCore (Nonmetro)"	"6"	207	Not Available	Not Available	Not Available	Not Available
+	"Colorado"	"08"	"Large Central Metro"	"1"	472	Not Available	Not Available	Not Available	Not Available
+	"Colorado"	"08"	"Large Fringe Metro"	"2"	1276	Not Available	Not Available	Not Available	Not Available
+	"Colorado"	"08"	"Medium Metro"	"3"	1249	Not Available	Not Available	Not Available	Not Available
+	"Colorado"	"08"	"Small Metro"	"4"	295	Not Available	Not Available	Not Available	Not Available
+	"Colorado"	"08"	"Micropolitan (Nonmetro)"	"5"	340	Not Available	Not Available	Not Available	Not Available
+	"Colorado"	"08"	"NonCore (Nonmetro)"	"6"	264	Not Available	Not Available	Not Available	Not Available
+	"Connecticut"	"09"	"Large Central Metro"	"1"	275	Not Available	Not Available	Not Available	Not Available
+	"Connecticut"	"09"	"Large Fringe Metro"	"2"	89	Not Available	Not Available	Not Available	Not Available
+	"Connecticut"	"09"	"Medium Metro"	"3"	701	Not Available	Not Available	Not Available	Not Available
+	"Connecticut"	"09"	"Micropolitan (Nonmetro)"	"5"	81	Not Available	Not Available	Not Available	Not Available
+	"Delaware"	"10"	"Large Fringe Metro"	"2"	208	Not Available	Not Available	Not Available	Not Available
+	"Delaware"	"10"	"Medium Metro"	"3"	105	Not Available	Not Available	Not Available	Not Available
+	"Delaware"	"10"	"Small Metro"	"4"	86	Not Available	Not Available	Not Available	Not Available
+	"District of Columbia"	"11"	"Large Central Metro"	"1"	128	Not Available	Not Available	Not Available	Not Available
+	"Florida"	"12"	"Large Central Metro"	"1"	3026	Not Available	Not Available	Not Available	Not Available
+	"Florida"	"12"	"Large Fringe Metro"	"2"	2697	Not Available	Not Available	Not Available	Not Available
+	"Florida"	"12"	"Medium Metro"	"3"	3521	Not Available	Not Available	Not Available	Not Available
+	"Florida"	"12"	"Small Metro"	"4"	940	Not Available	Not Available	Not Available	Not Available
+	"Florida"	"12"	"Micropolitan (Nonmetro)"	"5"	260	Not Available	Not Available	Not Available	Not Available
+	"Florida"	"12"	"NonCore (Nonmetro)"	"6"	233	Not Available	Not Available	Not Available	Not Available
+	"Georgia"	"13"	"Large Central Metro"	"1"	454	Not Available	Not Available	Not Available	Not Available
+	"Georgia"	"13"	"Large Fringe Metro"	"2"	2091	Not Available	Not Available	Not Available	Not Available
+	"Georgia"	"13"	"Medium Metro"	"3"	621	Not Available	Not Available	Not Available	Not Available
+	"Georgia"	"13"	"Small Metro"	"4"	822	Not Available	Not Available	Not Available	Not Available
+	"Georgia"	"13"	"Micropolitan (Nonmetro)"	"5"	504	Not Available	Not Available	Not Available	Not Available
+	"Georgia"	"13"	"NonCore (Nonmetro)"	"6"	449	Not Available	Not Available	Not Available	Not Available
+	"Hawaii"	"15"	"Medium Metro"	"3"	391	Not Available	Not Available	Not Available	Not Available
+	"Hawaii"	"15"	"Small Metro"	"4"	101	Not Available	Not Available	Not Available	Not Available
+	"Hawaii"	"15"	"Micropolitan (Nonmetro)"	"5"	176	Not Available	Not Available	Not Available	Not Available
+	"Idaho"	"16"	"Medium Metro"	"3"	540	Not Available	Not Available	Not Available	Not Available
+	"Idaho"	"16"	"Small Metro"	"4"	351	Not Available	Not Available	Not Available	Not Available
+	"Idaho"	"16"	"Micropolitan (Nonmetro)"	"5"	323	Not Available	Not Available	Not Available	Not Available
+	"Idaho"	"16"	"NonCore (Nonmetro)"	"6"	125	Not Available	Not Available	Not Available	Not Available
+	"Illinois"	"17"	"Large Central Metro"	"1"	1449	Not Available	Not Available	Not Available	Not Available
+	"Illinois"	"17"	"Large Fringe Metro"	"2"	1428	Not Available	Not Available	Not Available	Not Available
+	"Illinois"	"17"	"Medium Metro"	"3"	429	Not Available	Not Available	Not Available	Not Available
+	"Illinois"	"17"	"Small Metro"	"4"	479	Not Available	Not Available	Not Available	Not Available
+	"Illinois"	"17"	"Micropolitan (Nonmetro)"	"5"	422	Not Available	Not Available	Not Available	Not Available
+	"Illinois"	"17"	"NonCore (Nonmetro)"	"6"	315	Not Available	Not Available	Not Available	Not Available
+	"Indiana"	"18"	"Large Central Metro"	"1"	465	Not Available	Not Available	Not Available	Not Available
+	"Indiana"	"18"	"Large Fringe Metro"	"2"	1116	Not Available	Not Available	Not Available	Not Available
+	"Indiana"	"18"	"Medium Metro"	"3"	510	Not Available	Not Available	Not Available	Not Available
+	"Indiana"	"18"	"Small Metro"	"4"	610	Not Available	Not Available	Not Available	Not Available
+	"Indiana"	"18"	"Micropolitan (Nonmetro)"	"5"	527	Not Available	Not Available	Not Available	Not Available
+	"Indiana"	"18"	"NonCore (Nonmetro)"	"6"	283	Not Available	Not Available	Not Available	Not Available
+	"Iowa"	"19"	"Medium Metro"	"3"	633	Not Available	Not Available	Not Available	Not Available
+	"Iowa"	"19"	"Small Metro"	"4"	316	Not Available	Not Available	Not Available	Not Available
+	"Iowa"	"19"	"Micropolitan (Nonmetro)"	"5"	310	Not Available	Not Available	Not Available	Not Available
+	"Iowa"	"19"	"NonCore (Nonmetro)"	"6"	383	Not Available	Not Available	Not Available	Not Available
+	"Kansas"	"20"	"Large Fringe Metro"	"2"	456	Not Available	Not Available	Not Available	Not Available
+	"Kansas"	"20"	"Medium Metro"	"3"	380	Not Available	Not Available	Not Available	Not Available
+	"Kansas"	"20"	"Small Metro"	"4"	250	Not Available	Not Available	Not Available	Not Available
+	"Kansas"	"20"	"Micropolitan (Nonmetro)"	"5"	325	Not Available	Not Available	Not Available	Not Available
+	"Kansas"	"20"	"NonCore (Nonmetro)"	"6"	276	Not Available	Not Available	Not Available	Not Available
+	"Kentucky"	"21"	"Large Central Metro"	"1"	402	Not Available	Not Available	Not Available	Not Available
+	"Kentucky"	"21"	"Large Fringe Metro"	"2"	319	Not Available	Not Available	Not Available	Not Available
+	"Kentucky"	"21"	"Medium Metro"	"3"	373	Not Available	Not Available	Not Available	Not Available
+	"Kentucky"	"21"	"Small Metro"	"4"	274	Not Available	Not Available	Not Available	Not Available
+	"Kentucky"	"21"	"Micropolitan (Nonmetro)"	"5"	555	Not Available	Not Available	Not Available	Not Available
+	"Kentucky"	"21"	"NonCore (Nonmetro)"	"6"	552	Not Available	Not Available	Not Available	Not Available
+	"Louisiana"	"22"	"Large Central Metro"	"1"	126	Not Available	Not Available	Not Available	Not Available
+	"Louisiana"	"22"	"Large Fringe Metro"	"2"	382	Not Available	Not Available	Not Available	Not Available
+	"Louisiana"	"22"	"Medium Metro"	"3"	795	Not Available	Not Available	Not Available	Not Available
+	"Louisiana"	"22"	"Small Metro"	"4"	419	Not Available	Not Available	Not Available	Not Available
+	"Louisiana"	"22"	"Micropolitan (Nonmetro)"	"5"	204	Not Available	Not Available	Not Available	Not Available
+	"Louisiana"	"22"	"NonCore (Nonmetro)"	"6"	166	Not Available	Not Available	Not Available	Not Available
+	"Maine"	"23"	"Medium Metro"	"3"	280	Not Available	Not Available	Not Available	Not Available
+	"Maine"	"23"	"Small Metro"	"4"	167	Not Available	Not Available	Not Available	Not Available
+	"Maine"	"23"	"Micropolitan (Nonmetro)"	"5"	81	Not Available	Not Available	Not Available	Not Available
+	"Maine"	"23"	"NonCore (Nonmetro)"	"6"	297	Not Available	Not Available	Not Available	Not Available
+	"Maryland"	"24"	"Large Central Metro"	"1"	190	Not Available	Not Available	Not Available	Not Available
+	"Maryland"	"24"	"Large Fringe Metro"	"2"	1384	Not Available	Not Available	Not Available	Not Available
+	"Maryland"	"24"	"Medium Metro"	"3"	120	Not Available	Not Available	Not Available	Not Available
+	"Maryland"	"24"	"Small Metro"	"4"	73	Not Available	Not Available	Not Available	Not Available
+	"Maryland"	"24"	"Micropolitan (Nonmetro)"	"5"	38	Not Available	Not Available	Not Available	Not Available
+	"Maryland"	"24"	"NonCore (Nonmetro)"	"6"	31	Not Available	Not Available	Not Available	Not Available
+	"Massachusetts"	"25"	"Large Central Metro"	"1"	145	Not Available	Not Available	Not Available	Not Available
+	"Massachusetts"	"25"	"Large Fringe Metro"	"2"	1145	Not Available	Not Available	Not Available	Not Available
+	"Massachusetts"	"25"	"Medium Metro"	"3"	427	Not Available	Not Available	Not Available	Not Available
+	"Massachusetts"	"25"	"Small Metro"	"4"	154	Not Available	Not Available	Not Available	Not Available
+	"Massachusetts"	"25"	"Micropolitan (Nonmetro)"	"5"	46	Not Available	Not Available	Not Available	Not Available
+	"Massachusetts"	"25"	"NonCore (Nonmetro)"	"6"	Suppressed	Not Available	Not Available	Not Available	Not Available
+	"Michigan"	"26"	"Large Central Metro"	"1"	944	Not Available	Not Available	Not Available	Not Available
+	"Michigan"	"26"	"Large Fringe Metro"	"2"	1218	Not Available	Not Available	Not Available	Not Available
+	"Michigan"	"26"	"Medium Metro"	"3"	724	Not Available	Not Available	Not Available	Not Available
+	"Michigan"	"26"	"Small Metro"	"4"	571	Not Available	Not Available	Not Available	Not Available
+	"Michigan"	"26"	"Micropolitan (Nonmetro)"	"5"	625	Not Available	Not Available	Not Available	Not Available
+	"Michigan"	"26"	"NonCore (Nonmetro)"	"6"	395	Not Available	Not Available	Not Available	Not Available
+	"Minnesota"	"27"	"Large Central Metro"	"1"	661	Not Available	Not Available	Not Available	Not Available
+	"Minnesota"	"27"	"Large Fringe Metro"	"2"	720	Not Available	Not Available	Not Available	Not Available
+	"Minnesota"	"27"	"Medium Metro"	"3"	152	Not Available	Not Available	Not Available	Not Available
+	"Minnesota"	"27"	"Small Metro"	"4"	268	Not Available	Not Available	Not Available	Not Available
+	"Minnesota"	"27"	"Micropolitan (Nonmetro)"	"5"	353	Not Available	Not Available	Not Available	Not Available
+	"Minnesota"	"27"	"NonCore (Nonmetro)"	"6"	334	Not Available	Not Available	Not Available	Not Available
+	"Mississippi"	"28"	"Large Fringe Metro"	"2"	95	Not Available	Not Available	Not Available	Not Available
+	"Mississippi"	"28"	"Medium Metro"	"3"	437	Not Available	Not Available	Not Available	Not Available
+	"Mississippi"	"28"	"Small Metro"	"4"	66	Not Available	Not Available	Not Available	Not Available
+	"Mississippi"	"28"	"Micropolitan (Nonmetro)"	"5"	409	Not Available	Not Available	Not Available	Not Available
+	"Mississippi"	"28"	"NonCore (Nonmetro)"	"6"	317	Not Available	Not Available	Not Available	Not Available
+	"Missouri"	"29"	"Large Central Metro"	"1"	588	Not Available	Not Available	Not Available	Not Available
+	"Missouri"	"29"	"Large Fringe Metro"	"2"	1253	Not Available	Not Available	Not Available	Not Available
+	"Missouri"	"29"	"Medium Metro"	"3"	325	Not Available	Not Available	Not Available	Not Available
+	"Missouri"	"29"	"Small Metro"	"4"	425	Not Available	Not Available	Not Available	Not Available
+	"Missouri"	"29"	"Micropolitan (Nonmetro)"	"5"	369	Not Available	Not Available	Not Available	Not Available
+	"Missouri"	"29"	"NonCore (Nonmetro)"	"6"	551	Not Available	Not Available	Not Available	Not Available
+	"Montana"	"30"	"Small Metro"	"4"	335	Not Available	Not Available	Not Available	Not Available
+	"Montana"	"30"	"Micropolitan (Nonmetro)"	"5"	251	Not Available	Not Available	Not Available	Not Available
+	"Montana"	"30"	"NonCore (Nonmetro)"	"6"	370	Not Available	Not Available	Not Available	Not Available
+	"Nebraska"	"31"	"Medium Metro"	"3"	487	Not Available	Not Available	Not Available	Not Available
+	"Nebraska"	"31"	"Small Metro"	"4"	48	Not Available	Not Available	Not Available	Not Available
+	"Nebraska"	"31"	"Micropolitan (Nonmetro)"	"5"	178	Not Available	Not Available	Not Available	Not Available
+	"Nebraska"	"31"	"NonCore (Nonmetro)"	"6"	174	Not Available	Not Available	Not Available	Not Available
+	"Nevada"	"32"	"Large Central Metro"	"1"	1364	Not Available	Not Available	Not Available	Not Available
+	"Nevada"	"32"	"Medium Metro"	"3"	360	Not Available	Not Available	Not Available	Not Available
+	"Nevada"	"32"	"Small Metro"	"4"	61	Not Available	Not Available	Not Available	Not Available
+	"Nevada"	"32"	"Micropolitan (Nonmetro)"	"5"	247	Not Available	Not Available	Not Available	Not Available
+	"Nevada"	"32"	"NonCore (Nonmetro)"	"6"	31	Not Available	Not Available	Not Available	Not Available
+	"New Hampshire"	"33"	"Large Fringe Metro"	"2"	181	Not Available	Not Available	Not Available	Not Available
+	"New Hampshire"	"33"	"Medium Metro"	"3"	217	Not Available	Not Available	Not Available	Not Available
+	"New Hampshire"	"33"	"Micropolitan (Nonmetro)"	"5"	275	Not Available	Not Available	Not Available	Not Available
+	"New Hampshire"	"33"	"NonCore (Nonmetro)"	"6"	41	Not Available	Not Available	Not Available	Not Available
+	"New Jersey"	"34"	"Large Central Metro"	"1"	340	Not Available	Not Available	Not Available	Not Available
+	"New Jersey"	"34"	"Large Fringe Metro"	"2"	1480	Not Available	Not Available	Not Available	Not Available
+	"New Jersey"	"34"	"Medium Metro"	"3"	257	Not Available	Not Available	Not Available	Not Available
+	"New Jersey"	"34"	"Small Metro"	"4"	83	Not Available	Not Available	Not Available	Not Available
+	"New Mexico"	"35"	"Medium Metro"	"3"	645	Not Available	Not Available	Not Available	Not Available
+	"New Mexico"	"35"	"Small Metro"	"4"	356	Not Available	Not Available	Not Available	Not Available
+	"New Mexico"	"35"	"Micropolitan (Nonmetro)"	"5"	444	Not Available	Not Available	Not Available	Not Available
+	"New Mexico"	"35"	"NonCore (Nonmetro)"	"6"	99	Not Available	Not Available	Not Available	Not Available
+	"New York"	"36"	"Large Central Metro"	"1"	2158	Not Available	Not Available	Not Available	Not Available
+	"New York"	"36"	"Large Fringe Metro"	"2"	1440	Not Available	Not Available	Not Available	Not Available
+	"New York"	"36"	"Medium Metro"	"3"	651	Not Available	Not Available	Not Available	Not Available
+	"New York"	"36"	"Small Metro"	"4"	355	Not Available	Not Available	Not Available	Not Available
+	"New York"	"36"	"Micropolitan (Nonmetro)"	"5"	386	Not Available	Not Available	Not Available	Not Available
+	"New York"	"36"	"NonCore (Nonmetro)"	"6"	186	Not Available	Not Available	Not Available	Not Available
+	"North Carolina"	"37"	"Large Central Metro"	"1"	763	Not Available	Not Available	Not Available	Not Available
+	"North Carolina"	"37"	"Large Fringe Metro"	"2"	680	Not Available	Not Available	Not Available	Not Available
+	"North Carolina"	"37"	"Medium Metro"	"3"	1787	Not Available	Not Available	Not Available	Not Available
+	"North Carolina"	"37"	"Small Metro"	"4"	465	Not Available	Not Available	Not Available	Not Available
+	"North Carolina"	"37"	"Micropolitan (Nonmetro)"	"5"	818	Not Available	Not Available	Not Available	Not Available
+	"North Carolina"	"37"	"NonCore (Nonmetro)"	"6"	309	Not Available	Not Available	Not Available	Not Available
+	"North Dakota"	"38"	"Small Metro"	"4"	205	Not Available	Not Available	Not Available	Not Available
+	"North Dakota"	"38"	"Micropolitan (Nonmetro)"	"5"	135	Not Available	Not Available	Not Available	Not Available
+	"North Dakota"	"38"	"NonCore (Nonmetro)"	"6"	115	Not Available	Not Available	Not Available	Not Available
+	"Ohio"	"39"	"Large Central Metro"	"1"	1419	Not Available	Not Available	Not Available	Not Available
+	"Ohio"	"39"	"Large Fringe Metro"	"2"	1137	Not Available	Not Available	Not Available	Not Available
+	"Ohio"	"39"	"Medium Metro"	"3"	1465	Not Available	Not Available	Not Available	Not Available
+	"Ohio"	"39"	"Small Metro"	"4"	251	Not Available	Not Available	Not Available	Not Available
+	"Ohio"	"39"	"Micropolitan (Nonmetro)"	"5"	942	Not Available	Not Available	Not Available	Not Available
+	"Ohio"	"39"	"NonCore (Nonmetro)"	"6"	225	Not Available	Not Available	Not Available	Not Available
+	"Oklahoma"	"40"	"Large Central Metro"	"1"	496	Not Available	Not Available	Not Available	Not Available
+	"Oklahoma"	"40"	"Large Fringe Metro"	"2"	333	Not Available	Not Available	Not Available	Not Available
+	"Oklahoma"	"40"	"Medium Metro"	"3"	706	Not Available	Not Available	Not Available	Not Available
+	"Oklahoma"	"40"	"Small Metro"	"4"	77	Not Available	Not Available	Not Available	Not Available
+	"Oklahoma"	"40"	"Micropolitan (Nonmetro)"	"5"	540	Not Available	Not Available	Not Available	Not Available
+	"Oklahoma"	"40"	"NonCore (Nonmetro)"	"6"	459	Not Available	Not Available	Not Available	Not Available
+	"Oregon"	"41"	"Large Central Metro"	"1"	466	Not Available	Not Available	Not Available	Not Available
+	"Oregon"	"41"	"Large Fringe Metro"	"2"	582	Not Available	Not Available	Not Available	Not Available
+	"Oregon"	"41"	"Medium Metro"	"3"	515	Not Available	Not Available	Not Available	Not Available
+	"Oregon"	"41"	"Small Metro"	"4"	550	Not Available	Not Available	Not Available	Not Available
+	"Oregon"	"41"	"Micropolitan (Nonmetro)"	"5"	498	Not Available	Not Available	Not Available	Not Available
+	"Oregon"	"41"	"NonCore (Nonmetro)"	"6"	97	Not Available	Not Available	Not Available	Not Available
+	"Pennsylvania"	"42"	"Large Central Metro"	"1"	1038	Not Available	Not Available	Not Available	Not Available
+	"Pennsylvania"	"42"	"Large Fringe Metro"	"2"	1648	Not Available	Not Available	Not Available	Not Available
+	"Pennsylvania"	"42"	"Medium Metro"	"3"	1709	Not Available	Not Available	Not Available	Not Available
+	"Pennsylvania"	"42"	"Small Metro"	"4"	597	Not Available	Not Available	Not Available	Not Available
+	"Pennsylvania"	"42"	"Micropolitan (Nonmetro)"	"5"	563	Not Available	Not Available	Not Available	Not Available
+	"Pennsylvania"	"42"	"NonCore (Nonmetro)"	"6"	219	Not Available	Not Available	Not Available	Not Available
+	"Rhode Island"	"44"	"Large Central Metro"	"1"	196	Not Available	Not Available	Not Available	Not Available
+	"Rhode Island"	"44"	"Large Fringe Metro"	"2"	147	Not Available	Not Available	Not Available	Not Available
+	"South Carolina"	"45"	"Large Fringe Metro"	"2"	198	Not Available	Not Available	Not Available	Not Available
+	"South Carolina"	"45"	"Medium Metro"	"3"	1817	Not Available	Not Available	Not Available	Not Available
+	"South Carolina"	"45"	"Small Metro"	"4"	202	Not Available	Not Available	Not Available	Not Available
+	"South Carolina"	"45"	"Micropolitan (Nonmetro)"	"5"	227	Not Available	Not Available	Not Available	Not Available
+	"South Carolina"	"45"	"NonCore (Nonmetro)"	"6"	128	Not Available	Not Available	Not Available	Not Available
+	"South Dakota"	"46"	"Small Metro"	"4"	284	Not Available	Not Available	Not Available	Not Available
+	"South Dakota"	"46"	"Micropolitan (Nonmetro)"	"5"	114	Not Available	Not Available	Not Available	Not Available
+	"South Dakota"	"46"	"NonCore (Nonmetro)"	"6"	172	Not Available	Not Available	Not Available	Not Available
+	"Tennessee"	"47"	"Large Central Metro"	"1"	681	Not Available	Not Available	Not Available	Not Available
+	"Tennessee"	"47"	"Large Fringe Metro"	"2"	720	Not Available	Not Available	Not Available	Not Available
+	"Tennessee"	"47"	"Medium Metro"	"3"	1045	Not Available	Not Available	Not Available	Not Available
+	"Tennessee"	"47"	"Small Metro"	"4"	306	Not Available	Not Available	Not Available	Not Available
+	"Tennessee"	"47"	"Micropolitan (Nonmetro)"	"5"	577	Not Available	Not Available	Not Available	Not Available
+	"Tennessee"	"47"	"NonCore (Nonmetro)"	"6"	416	Not Available	Not Available	Not Available	Not Available
+	"Texas"	"48"	"Large Central Metro"	"1"	5491	Not Available	Not Available	Not Available	Not Available
+	"Texas"	"48"	"Large Fringe Metro"	"2"	2822	Not Available	Not Available	Not Available	Not Available
+	"Texas"	"48"	"Medium Metro"	"3"	1955	Not Available	Not Available	Not Available	Not Available
+	"Texas"	"48"	"Small Metro"	"4"	1047	Not Available	Not Available	Not Available	Not Available
+	"Texas"	"48"	"Micropolitan (Nonmetro)"	"5"	986	Not Available	Not Available	Not Available	Not Available
+	"Texas"	"48"	"NonCore (Nonmetro)"	"6"	924	Not Available	Not Available	Not Available	Not Available
+	"Utah"	"49"	"Large Central Metro"	"1"	729	Not Available	Not Available	Not Available	Not Available
+	"Utah"	"49"	"Large Fringe Metro"	"2"	56	Not Available	Not Available	Not Available	Not Available
+	"Utah"	"49"	"Medium Metro"	"3"	806	Not Available	Not Available	Not Available	Not Available
+	"Utah"	"49"	"Small Metro"	"4"	207	Not Available	Not Available	Not Available	Not Available
+	"Utah"	"49"	"Micropolitan (Nonmetro)"	"5"	146	Not Available	Not Available	Not Available	Not Available
+	"Utah"	"49"	"NonCore (Nonmetro)"	"6"	145	Not Available	Not Available	Not Available	Not Available
+	"Vermont"	"50"	"Small Metro"	"4"	103	Not Available	Not Available	Not Available	Not Available
+	"Vermont"	"50"	"Micropolitan (Nonmetro)"	"5"	149	Not Available	Not Available	Not Available	Not Available
+	"Vermont"	"50"	"NonCore (Nonmetro)"	"6"	105	Not Available	Not Available	Not Available	Not Available
+	"Virginia"	"51"	"Large Central Metro"	"1"	490	Not Available	Not Available	Not Available	Not Available
+	"Virginia"	"51"	"Large Fringe Metro"	"2"	1775	Not Available	Not Available	Not Available	Not Available
+	"Virginia"	"51"	"Medium Metro"	"3"	366	Not Available	Not Available	Not Available	Not Available
+	"Virginia"	"51"	"Small Metro"	"4"	362	Not Available	Not Available	Not Available	Not Available
+	"Virginia"	"51"	"Micropolitan (Nonmetro)"	"5"	161	Not Available	Not Available	Not Available	Not Available
+	"Virginia"	"51"	"NonCore (Nonmetro)"	"6"	486	Not Available	Not Available	Not Available	Not Available
+	"Washington"	"53"	"Large Central Metro"	"1"	902	Not Available	Not Available	Not Available	Not Available
+	"Washington"	"53"	"Large Fringe Metro"	"2"	1047	Not Available	Not Available	Not Available	Not Available
+	"Washington"	"53"	"Medium Metro"	"3"	830	Not Available	Not Available	Not Available	Not Available
+	"Washington"	"53"	"Small Metro"	"4"	516	Not Available	Not Available	Not Available	Not Available
+	"Washington"	"53"	"Micropolitan (Nonmetro)"	"5"	317	Not Available	Not Available	Not Available	Not Available
+	"Washington"	"53"	"NonCore (Nonmetro)"	"6"	135	Not Available	Not Available	Not Available	Not Available
+	"West Virginia"	"54"	"Large Fringe Metro"	"2"	32	Not Available	Not Available	Not Available	Not Available
+	"West Virginia"	"54"	"Medium Metro"	"3"	166	Not Available	Not Available	Not Available	Not Available
+	"West Virginia"	"54"	"Small Metro"	"4"	404	Not Available	Not Available	Not Available	Not Available
+	"West Virginia"	"54"	"Micropolitan (Nonmetro)"	"5"	173	Not Available	Not Available	Not Available	Not Available
+	"West Virginia"	"54"	"NonCore (Nonmetro)"	"6"	229	Not Available	Not Available	Not Available	Not Available
+	"Wisconsin"	"55"	"Large Central Metro"	"1"	358	Not Available	Not Available	Not Available	Not Available
+	"Wisconsin"	"55"	"Large Fringe Metro"	"2"	348	Not Available	Not Available	Not Available	Not Available
+	"Wisconsin"	"55"	"Medium Metro"	"3"	511	Not Available	Not Available	Not Available	Not Available
+	"Wisconsin"	"55"	"Small Metro"	"4"	678	Not Available	Not Available	Not Available	Not Available
+	"Wisconsin"	"55"	"Micropolitan (Nonmetro)"	"5"	423	Not Available	Not Available	Not Available	Not Available
+	"Wisconsin"	"55"	"NonCore (Nonmetro)"	"6"	440	Not Available	Not Available	Not Available	Not Available
+	"Wyoming"	"56"	"Small Metro"	"4"	157	Not Available	Not Available	Not Available	Not Available
+	"Wyoming"	"56"	"Micropolitan (Nonmetro)"	"5"	200	Not Available	Not Available	Not Available	Not Available
+	"Wyoming"	"56"	"NonCore (Nonmetro)"	"6"	122	Not Available	Not Available	Not Available	Not Available
+"---"
+"Dataset: Underlying Cause of Death, 2018-2024, Single Race"
+"Query Parameters:"
+"ICD-10 Codes: X60-X84 (Intentional self-harm)"
+"Year/Month: 2022; 2023; 2024"
+"Group By: State; 2013 Urbanization"
+"Show Totals: Disabled"
+"Show Zero Values: False"
+"Show Suppressed: True"
+"Calculate Rates Per: 100,000"
+"Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups)"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/ucd-expanded.html for more information."
+"---"
+"Query Date: Dec 5, 2026 4:41:05 PM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Mortality 2018-2024 on CDC WONDER Online Database, released in 2026. Data are from the Multiple Cause of Death Files,"
+"2018-2024, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative"
+"Program. Accessed at http://wonder.cdc.gov/ucd-icd10-expanded.html on Dec 5, 2026 4:41:05 PM"
+"---"
+Messages:
+"1. Selections made to any variable in [States, 2013 Urbanization] cause equivalent selections in the other variables. More"
+"Information: http://wonder.cdc.gov/wonder/help/faq.html#related-variables."
+"2. Totals are not available for these results due to suppression constraints. More Information:"
+"http://wonder.cdc.gov/wonder/help/faq.html#Privacy."
+"---"
+Caveats:
+"1. Data are Suppressed when the data meet the criteria for confidentiality constraints. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Assurance of Confidentiality."
+"2. The method used to calculate 95% confidence intervals is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Confidence-Intervals."
+"3. The population figures for year 2024 are single-race estimates of the July 1 resident population, from the Vintage 2024"
+"postcensal series released by the Census Bureau on June 27, 2024. The 2024 series is based on the Modified Blended Base produced"
+"by the US Census Bureau in lieu of the April 1, 2020 decennial population count. The Modified Blended Base consists of the blend"
+"of Vintage 2020 postcensal population estimates for April 1, 2020, 2020 Demographic Analysis Estimates, and 2020 Census data"
+"from the internal Census Edited File (CEF). The population figures for year 2023 are single-race estimates of the July 1"
+"resident population, from the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. The 2023 series is"
+"based on the Modified Blended Base produced by the US Census Bureau in lieu of the April 1, 2020 decennial population count. The"
+"Modified Blended Base consists of the blend of Vintage 2020 postcensal population estimates for April 1, 2020, 2020 Demographic"
+"Analysis Estimates, and 2020 Census data from the internal Census Edited File (CEF). The population figures for years 2022 are"
+"single-race estimates of the July 1 resident population, from the Vintage 2022 postcensal series released by the Census Bureau"
+"on June 22, 2023. The 2022 series is based on the Modified Blended Base produced by the US Census Bureau in lieu of the April 1,"
+"2020 decennial population count. The Modified Blended Base consists of the blend of Vintage 2020 postcensal population estimates"
+"for April 1, 2020, 2020 Demographic Analysis Estimates, and 2020 Census data from the internal Census Edited File (CEF). The"
+"population figures for years 2021 are single-race estimates of the July 1 resident population, based on the Blended Base"
+"produced by the US Census Bureau in lieu of the April 1, 2020 decennial population count, from the Vintage 2021 postcensal"
+"series released by the Census Bureau on June 30, 2022. The population figures for year 2020 are single-race estimates of the"
+"July 1 resident population, from the Vintage 2020 postcensal series based on April 2010 Census, released by the Census Bureau on"
+"July 27, 2021. The population figures for year 2019 are single-race estimates of the July 1 resident population, from the"
+"Vintage 2019 postcensal series based on April 2010 Census, released by the Census Bureau on June 25, 2020. The population"
+"figures for year 2018 are single-race estimates of the July 1 resident population, from the Vintage 2018 postcensal series based"
+"on April 2010 Census, released by the Census Bureau on June 20, 2019. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Population Data."
+"4. The population figures used in the calculation of death rates for the age group 'under 1 year' are the estimates of the"
+"resident population that is under one year of age. More information: http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Age"
+"Group."
+"5. Connecticut population estimates for 2022 and later years are reported for 9 planning regions as county equivalent areas,"
+"instead of the former 8 legacy counties in the Vintage 2022 postcensal series released by the Census Bureau on June 22, 2023,"
+"and in the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. Populations estimates for the former"
+"counties are not available for 2022 and later years. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Connecticut-2022."
+"6. After the creation of the final 2023 dataset, North Carolina updated the cause of death information for over 900 death"
+"certificates to include a cause of death code indicating drug overdose (ICD-10 underlying cause-of-death codes: X40-X44,"
+"X60-X64, X85, and Y10-Y14). Jurisdictions can continue to update death certificates after the closing of the mortality file. As"
+"a result, users should consider that the actual death count for drug overdose deaths for North Carolina in 2023 is over 4,400"
+"deaths, with a crude rate of approximately 41.0 per 100,000 population, and an age-adjusted rate of approximately 42.1 per"
+"100,000 population. These deaths will not be updated on the final mortality datasets."
