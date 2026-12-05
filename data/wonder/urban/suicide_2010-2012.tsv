@@ -1,0 +1,307 @@
+"Notes"	"State"	"State Code"	"2013 Urbanization"	"2013 Urbanization Code"	Deaths	Population	Crude Rate
+	"Alabama"	"01"	"Large Central Metro"	"1"	243	1977406	12.29
+	"Alabama"	"01"	"Large Fringe Metro"	"2"	255	1419555	17.96
+	"Alabama"	"01"	"Medium Metro"	"3"	534	3808944	14.02
+	"Alabama"	"01"	"Small Metro"	"4"	519	3696437	14.04
+	"Alabama"	"01"	"Micropolitan (Nonmetro)"	"5"	223	1595510	13.98
+	"Alabama"	"01"	"NonCore (Nonmetro)"	"6"	283	1906647	14.84
+	"Alaska"	"02"	"Medium Metro"	"3"	210	1160872	18.09
+	"Alaska"	"02"	"Small Metro"	"4"	47	297045	15.82
+	"Alaska"	"02"	"Micropolitan (Nonmetro)"	"5"	27	136844	19.73
+	"Alaska"	"02"	"NonCore (Nonmetro)"	"6"	191	569637	33.53
+	"Arizona"	"04"	"Large Central Metro"	"1"	1784	11639530	15.33
+	"Arizona"	"04"	"Large Fringe Metro"	"2"	180	1146127	15.71
+	"Arizona"	"04"	"Medium Metro"	"3"	552	2962226	18.63
+	"Arizona"	"04"	"Small Metro"	"4"	625	2639738	23.68
+	"Arizona"	"04"	"Micropolitan (Nonmetro)"	"5"	166	736008	22.55
+	"Arizona"	"04"	"NonCore (Nonmetro)"	"6"	96	304148	31.56
+	"Arkansas"	"05"	"Large Fringe Metro"	"2"	15	151448	Unreliable
+	"Arkansas"	"05"	"Medium Metro"	"3"	583	4043635	14.42
+	"Arkansas"	"05"	"Small Metro"	"4"	198	1124522	17.61
+	"Arkansas"	"05"	"Micropolitan (Nonmetro)"	"5"	274	1729965	15.84
+	"Arkansas"	"05"	"NonCore (Nonmetro)"	"6"	323	1753458	18.42
+	"California"	"06"	"Large Central Metro"	"1"	6780	71709376	9.45
+	"California"	"06"	"Large Fringe Metro"	"2"	1652	14710153	11.23
+	"California"	"06"	"Medium Metro"	"3"	2254	20490056	11.00
+	"California"	"06"	"Small Metro"	"4"	528	3553994	14.86
+	"California"	"06"	"Micropolitan (Nonmetro)"	"5"	381	1698780	22.43
+	"California"	"06"	"NonCore (Nonmetro)"	"6"	186	824939	22.55
+	"Colorado"	"08"	"Large Central Metro"	"1"	319	1854391	17.20
+	"Colorado"	"08"	"Large Fringe Metro"	"2"	1016	5933804	17.12
+	"Colorado"	"08"	"Medium Metro"	"3"	856	4564344	18.75
+	"Colorado"	"08"	"Small Metro"	"4"	227	922114	24.62
+	"Colorado"	"08"	"Micropolitan (Nonmetro)"	"5"	225	1143976	19.67
+	"Colorado"	"08"	"NonCore (Nonmetro)"	"6"	181	914945	19.78
+	"Connecticut"	"09"	"Large Central Metro"	"1"	276	2685978	10.28
+	"Connecticut"	"09"	"Large Fringe Metro"	"2"	134	954058	14.05
+	"Connecticut"	"09"	"Medium Metro"	"3"	599	6538871	9.16
+	"Connecticut"	"09"	"Micropolitan (Nonmetro)"	"5"	81	566246	14.30
+	"Delaware"	"10"	"Large Fringe Metro"	"2"	186	1626526	11.44
+	"Delaware"	"10"	"Medium Metro"	"3"	90	600865	14.98
+	"Delaware"	"10"	"Small Metro"	"4"	60	494770	12.13
+	"District of Columbia"	"11"	"Large Central Metro"	"1"	115	1852042	6.21
+	"Florida"	"12"	"Large Central Metro"	"1"	2500	20304113	12.31
+	"Florida"	"12"	"Large Fringe Metro"	"2"	2409	15757351	15.29
+	"Florida"	"12"	"Medium Metro"	"3"	2752	15807378	17.41
+	"Florida"	"12"	"Small Metro"	"4"	622	3190235	19.50
+	"Florida"	"12"	"Micropolitan (Nonmetro)"	"5"	189	1069301	17.68
+	"Florida"	"12"	"NonCore (Nonmetro)"	"6"	188	1048042	17.94
+	"Georgia"	"13"	"Large Central Metro"	"1"	316	2847953	11.10
+	"Georgia"	"13"	"Large Fringe Metro"	"2"	1486	13273772	11.20
+	"Georgia"	"13"	"Medium Metro"	"3"	408	3402429	11.99
+	"Georgia"	"13"	"Small Metro"	"4"	529	4570536	11.57
+	"Georgia"	"13"	"Micropolitan (Nonmetro)"	"5"	378	2954651	12.79
+	"Georgia"	"13"	"NonCore (Nonmetro)"	"6"	334	2373467	14.07
+	"Hawaii"	"15"	"Medium Metro"	"3"	355	2893186	12.27
+	"Hawaii"	"15"	"Small Metro"	"4"	84	470004	17.87
+	"Hawaii"	"15"	"Micropolitan (Nonmetro)"	"5"	138	764234	18.06
+	"Idaho"	"16"	"Medium Metro"	"3"	302	1882121	16.05
+	"Idaho"	"16"	"Small Metro"	"4"	268	1233342	21.73
+	"Idaho"	"16"	"Micropolitan (Nonmetro)"	"5"	198	1216133	16.28
+	"Idaho"	"16"	"NonCore (Nonmetro)"	"6"	100	416699	24.00
+	"Illinois"	"17"	"Large Central Metro"	"1"	1206	15643106	7.71
+	"Illinois"	"17"	"Large Fringe Metro"	"2"	1221	12327801	9.90
+	"Illinois"	"17"	"Medium Metro"	"3"	324	2825533	11.47
+	"Illinois"	"17"	"Small Metro"	"4"	338	3213704	10.52
+	"Illinois"	"17"	"Micropolitan (Nonmetro)"	"5"	332	2702676	12.28
+	"Illinois"	"17"	"NonCore (Nonmetro)"	"6"	268	1862324	14.39
+	"Indiana"	"18"	"Large Central Metro"	"1"	378	2733666	13.83
+	"Indiana"	"18"	"Large Fringe Metro"	"2"	833	6139918	13.57
+	"Indiana"	"18"	"Medium Metro"	"3"	423	2855613	14.81
+	"Indiana"	"18"	"Small Metro"	"4"	443	3377731	13.12
+	"Indiana"	"18"	"Micropolitan (Nonmetro)"	"5"	398	3035960	13.11
+	"Indiana"	"18"	"NonCore (Nonmetro)"	"6"	207	1395170	14.84
+	"Iowa"	"19"	"Medium Metro"	"3"	437	3389062	12.89
+	"Iowa"	"19"	"Small Metro"	"4"	201	1906101	10.55
+	"Iowa"	"19"	"Micropolitan (Nonmetro)"	"5"	231	1494109	15.46
+	"Iowa"	"19"	"NonCore (Nonmetro)"	"6"	307	2393578	12.83
+	"Kansas"	"20"	"Large Fringe Metro"	"2"	375	2489906	15.06
+	"Kansas"	"20"	"Medium Metro"	"3"	270	1900403	14.21
+	"Kansas"	"20"	"Small Metro"	"4"	183	1348184	13.57
+	"Kansas"	"20"	"Micropolitan (Nonmetro)"	"5"	270	1665446	16.21
+	"Kansas"	"20"	"NonCore (Nonmetro)"	"6"	199	1206322	16.50
+	"Kentucky"	"21"	"Large Central Metro"	"1"	344	2238830	15.37
+	"Kentucky"	"21"	"Large Fringe Metro"	"2"	251	1948005	12.88
+	"Kentucky"	"21"	"Medium Metro"	"3"	290	2100253	13.81
+	"Kentucky"	"21"	"Small Metro"	"4"	212	1277603	16.59
+	"Kentucky"	"21"	"Micropolitan (Nonmetro)"	"5"	409	2517068	16.25
+	"Kentucky"	"21"	"NonCore (Nonmetro)"	"6"	522	3007379	17.36
+	"Louisiana"	"22"	"Large Central Metro"	"1"	104	1073819	9.69
+	"Louisiana"	"22"	"Large Fringe Metro"	"2"	309	2556016	12.09
+	"Louisiana"	"22"	"Medium Metro"	"3"	618	5170041	11.95
+	"Louisiana"	"22"	"Small Metro"	"4"	350	2589158	13.52
+	"Louisiana"	"22"	"Micropolitan (Nonmetro)"	"5"	146	1224703	11.92
+	"Louisiana"	"22"	"NonCore (Nonmetro)"	"6"	168	1096364	15.32
+	"Maine"	"23"	"Medium Metro"	"3"	242	1548022	15.63
+	"Maine"	"23"	"Small Metro"	"4"	112	784164	14.28
+	"Maine"	"23"	"Micropolitan (Nonmetro)"	"5"	57	365939	15.58
+	"Maine"	"23"	"NonCore (Nonmetro)"	"6"	217	1287616	16.85
+	"Maryland"	"24"	"Large Central Metro"	"1"	162	1861796	8.70
+	"Maryland"	"24"	"Large Fringe Metro"	"2"	1237	13641127	9.07
+	"Maryland"	"24"	"Medium Metro"	"3"	119	976991	12.18
+	"Maryland"	"24"	"Small Metro"	"4"	74	545413	13.57
+	"Maryland"	"24"	"Micropolitan (Nonmetro)"	"5"	26	211714	12.28
+	"Maryland"	"24"	"NonCore (Nonmetro)"	"6"	22	249363	8.82
+	"Massachusetts"	"25"	"Large Central Metro"	"1"	151	2197381	6.87
+	"Massachusetts"	"25"	"Large Fringe Metro"	"2"	1032	11974855	8.62
+	"Massachusetts"	"25"	"Medium Metro"	"3"	426	4274835	9.97
+	"Massachusetts"	"25"	"Small Metro"	"4"	139	1038773	13.38
+	"Massachusetts"	"25"	"Micropolitan (Nonmetro)"	"5"	32	264853	12.08
+	"Massachusetts"	"25"	"NonCore (Nonmetro)"	"6"	Suppressed	30612	Suppressed
+	"Michigan"	"26"	"Large Central Metro"	"1"	757	7240582	10.45
+	"Michigan"	"26"	"Large Fringe Metro"	"2"	1124	8624904	13.03
+	"Michigan"	"26"	"Medium Metro"	"3"	566	4846234	11.68
+	"Michigan"	"26"	"Small Metro"	"4"	465	3496102	13.30
+	"Michigan"	"26"	"Micropolitan (Nonmetro)"	"5"	487	3406012	14.30
+	"Michigan"	"26"	"NonCore (Nonmetro)"	"6"	342	2029353	16.85
+	"Minnesota"	"27"	"Large Central Metro"	"1"	537	5048920	10.64
+	"Minnesota"	"27"	"Large Fringe Metro"	"2"	583	4732289	12.32
+	"Minnesota"	"27"	"Medium Metro"	"3"	113	706989	15.98
+	"Minnesota"	"27"	"Small Metro"	"4"	227	1816723	12.50
+	"Minnesota"	"27"	"Micropolitan (Nonmetro)"	"5"	232	1970670	11.77
+	"Minnesota"	"27"	"NonCore (Nonmetro)"	"6"	247	1752334	14.10
+	"Mississippi"	"28"	"Large Fringe Metro"	"2"	110	746248	14.74
+	"Mississippi"	"28"	"Medium Metro"	"3"	389	2843076	13.68
+	"Mississippi"	"28"	"Small Metro"	"4"	51	435036	11.72
+	"Mississippi"	"28"	"Micropolitan (Nonmetro)"	"5"	353	2880380	12.26
+	"Mississippi"	"28"	"NonCore (Nonmetro)"	"6"	284	2025995	14.02
+	"Missouri"	"29"	"Large Central Metro"	"1"	445	2983430	14.92
+	"Missouri"	"29"	"Large Fringe Metro"	"2"	993	6869437	14.46
+	"Missouri"	"29"	"Medium Metro"	"3"	211	1390407	15.18
+	"Missouri"	"29"	"Small Metro"	"4"	289	2099369	13.77
+	"Missouri"	"29"	"Micropolitan (Nonmetro)"	"5"	343	2153328	15.93
+	"Missouri"	"29"	"NonCore (Nonmetro)"	"6"	421	2525632	16.67
+	"Montana"	"30"	"Small Metro"	"4"	242	1058045	22.87
+	"Montana"	"30"	"Micropolitan (Nonmetro)"	"5"	191	877129	21.78
+	"Montana"	"30"	"NonCore (Nonmetro)"	"6"	257	1057581	24.30
+	"Nebraska"	"31"	"Medium Metro"	"3"	314	3178305	9.88
+	"Nebraska"	"31"	"Small Metro"	"4"	41	328686	12.47
+	"Nebraska"	"31"	"Micropolitan (Nonmetro)"	"5"	124	980775	12.64
+	"Nebraska"	"31"	"NonCore (Nonmetro)"	"6"	136	1036741	13.12
+	"Nevada"	"32"	"Large Central Metro"	"1"	1073	5922003	18.12
+	"Nevada"	"32"	"Medium Metro"	"3"	266	1288866	20.64
+	"Nevada"	"32"	"Small Metro"	"4"	41	165551	24.77
+	"Nevada"	"32"	"Micropolitan (Nonmetro)"	"5"	173	706009	24.50
+	"Nevada"	"32"	"NonCore (Nonmetro)"	"6"	33	100375	32.88
+	"New Hampshire"	"33"	"Large Fringe Metro"	"2"	160	1260369	12.69
+	"New Hampshire"	"33"	"Medium Metro"	"3"	173	1205339	14.35
+	"New Hampshire"	"33"	"Micropolitan (Nonmetro)"	"5"	230	1346648	17.08
+	"New Hampshire"	"33"	"NonCore (Nonmetro)"	"6"	32	143026	22.37
+	"New Jersey"	"34"	"Large Central Metro"	"1"	338	5904611	5.72
+	"New Jersey"	"34"	"Large Fringe Metro"	"2"	1443	17560208	8.22
+	"New Jersey"	"34"	"Medium Metro"	"3"	226	2250872	10.04
+	"New Jersey"	"34"	"Small Metro"	"4"	77	761948	10.11
+	"New Mexico"	"35"	"Medium Metro"	"3"	518	2687419	19.27
+	"New Mexico"	"35"	"Small Metro"	"4"	292	1460242	20.00
+	"New Mexico"	"35"	"Micropolitan (Nonmetro)"	"5"	382	1786057	21.39
+	"New Mexico"	"35"	"NonCore (Nonmetro)"	"6"	78	293223	26.60
+	"New York"	"36"	"Large Central Metro"	"1"	2008	29750676	6.75
+	"New York"	"36"	"Large Fringe Metro"	"2"	1398	16302689	8.58
+	"New York"	"36"	"Medium Metro"	"3"	602	5498812	10.95
+	"New York"	"36"	"Small Metro"	"4"	336	2610283	12.87
+	"New York"	"36"	"Micropolitan (Nonmetro)"	"5"	375	3039077	12.34
+	"New York"	"36"	"NonCore (Nonmetro)"	"6"	179	1212023	14.77
+	"North Carolina"	"37"	"Large Central Metro"	"1"	515	5615956	9.17
+	"North Carolina"	"37"	"Large Fringe Metro"	"2"	502	3722235	13.49
+	"North Carolina"	"37"	"Medium Metro"	"3"	1438	10266791	14.01
+	"North Carolina"	"37"	"Small Metro"	"4"	310	2720633	11.39
+	"North Carolina"	"37"	"Micropolitan (Nonmetro)"	"5"	629	4688662	13.42
+	"North Carolina"	"37"	"NonCore (Nonmetro)"	"6"	274	1929680	14.20
+	"North Dakota"	"38"	"Small Metro"	"4"	141	1011061	13.95
+	"North Dakota"	"38"	"Micropolitan (Nonmetro)"	"5"	81	476248	17.01
+	"North Dakota"	"38"	"NonCore (Nonmetro)"	"6"	90	568842	15.82
+	"Ohio"	"39"	"Large Central Metro"	"1"	1131	9758051	11.59
+	"Ohio"	"39"	"Large Fringe Metro"	"2"	900	7108981	12.66
+	"Ohio"	"39"	"Medium Metro"	"3"	1186	9075023	13.07
+	"Ohio"	"39"	"Small Metro"	"4"	221	1518602	14.55
+	"Ohio"	"39"	"Micropolitan (Nonmetro)"	"5"	803	5796226	13.85
+	"Ohio"	"39"	"NonCore (Nonmetro)"	"6"	194	1368797	14.17
+	"Oklahoma"	"40"	"Large Central Metro"	"1"	383	2192785	17.47
+	"Oklahoma"	"40"	"Large Fringe Metro"	"2"	229	1634820	14.01
+	"Oklahoma"	"40"	"Medium Metro"	"3"	593	3113335	19.05
+	"Oklahoma"	"40"	"Small Metro"	"4"	60	394830	15.20
+	"Oklahoma"	"40"	"Micropolitan (Nonmetro)"	"5"	412	2382721	17.29
+	"Oklahoma"	"40"	"NonCore (Nonmetro)"	"6"	298	1639188	18.18
+	"Oregon"	"41"	"Large Central Metro"	"1"	353	2242621	15.74
+	"Oregon"	"41"	"Large Fringe Metro"	"2"	510	3205335	15.91
+	"Oregon"	"41"	"Medium Metro"	"3"	375	2241614	16.73
+	"Oregon"	"41"	"Small Metro"	"4"	385	1954509	19.70
+	"Oregon"	"41"	"Micropolitan (Nonmetro)"	"5"	361	1665161	21.68
+	"Oregon"	"41"	"NonCore (Nonmetro)"	"6"	77	293046	26.28
+	"Pennsylvania"	"42"	"Large Central Metro"	"1"	904	8289836	10.90
+	"Pennsylvania"	"42"	"Large Fringe Metro"	"2"	1472	11048761	13.32
+	"Pennsylvania"	"42"	"Medium Metro"	"3"	1437	10803281	13.30
+	"Pennsylvania"	"42"	"Small Metro"	"4"	465	3548465	13.10
+	"Pennsylvania"	"42"	"Micropolitan (Nonmetro)"	"5"	467	3262184	14.32
+	"Pennsylvania"	"42"	"NonCore (Nonmetro)"	"6"	220	1256274	17.51
+	"Rhode Island"	"44"	"Large Central Metro"	"1"	186	1881699	9.88
+	"Rhode Island"	"44"	"Large Fringe Metro"	"2"	147	1272462	11.55
+	"South Carolina"	"45"	"Large Fringe Metro"	"2"	122	1023487	11.92
+	"South Carolina"	"45"	"Medium Metro"	"3"	1390	9213803	15.09
+	"South Carolina"	"45"	"Small Metro"	"4"	158	1511553	10.45
+	"South Carolina"	"45"	"Micropolitan (Nonmetro)"	"5"	195	1329410	14.67
+	"South Carolina"	"45"	"NonCore (Nonmetro)"	"6"	103	950064	10.84
+	"South Dakota"	"46"	"Small Metro"	"4"	191	1151885	16.58
+	"South Dakota"	"46"	"Micropolitan (Nonmetro)"	"5"	95	671022	14.16
+	"South Dakota"	"46"	"NonCore (Nonmetro)"	"6"	123	648709	18.96
+	"Tennessee"	"47"	"Large Central Metro"	"1"	494	4713947	10.48
+	"Tennessee"	"47"	"Large Fringe Metro"	"2"	492	3485447	14.12
+	"Tennessee"	"47"	"Medium Metro"	"3"	781	4854407	16.09
+	"Tennessee"	"47"	"Small Metro"	"4"	264	1683686	15.68
+	"Tennessee"	"47"	"Micropolitan (Nonmetro)"	"5"	460	2516691	18.28
+	"Tennessee"	"47"	"NonCore (Nonmetro)"	"6"	381	1951523	19.52
+	"Texas"	"48"	"Large Central Metro"	"1"	3796	36172870	10.49
+	"Texas"	"48"	"Large Fringe Metro"	"2"	1586	13598529	11.66
+	"Texas"	"48"	"Medium Metro"	"3"	1270	13001747	9.77
+	"Texas"	"48"	"Small Metro"	"4"	745	5059850	14.72
+	"Texas"	"48"	"Micropolitan (Nonmetro)"	"5"	728	4834802	15.06
+	"Texas"	"48"	"NonCore (Nonmetro)"	"6"	677	4211647	16.07
+	"Utah"	"49"	"Large Central Metro"	"1"	615	3142482	19.57
+	"Utah"	"49"	"Large Fringe Metro"	"2"	25	177414	14.09
+	"Utah"	"49"	"Medium Metro"	"3"	504	3434295	14.68
+	"Utah"	"49"	"Small Metro"	"4"	143	767465	18.63
+	"Utah"	"49"	"Micropolitan (Nonmetro)"	"5"	103	489036	21.06
+	"Utah"	"49"	"NonCore (Nonmetro)"	"6"	130	425702	30.54
+	"Vermont"	"50"	"Small Metro"	"4"	85	637497	13.33
+	"Vermont"	"50"	"Micropolitan (Nonmetro)"	"5"	132	748453	17.64
+	"Vermont"	"50"	"NonCore (Nonmetro)"	"6"	96	492233	19.50
+	"Virginia"	"51"	"Large Central Metro"	"1"	429	3754228	11.43
+	"Virginia"	"51"	"Large Fringe Metro"	"2"	1459	13094433	11.14
+	"Virginia"	"51"	"Medium Metro"	"3"	310	1977057	15.68
+	"Virginia"	"51"	"Small Metro"	"4"	294	2251698	13.06
+	"Virginia"	"51"	"Micropolitan (Nonmetro)"	"5"	156	837444	18.63
+	"Virginia"	"51"	"NonCore (Nonmetro)"	"6"	428	2368635	18.07
+	"Washington"	"53"	"Large Central Metro"	"1"	747	5908411	12.64
+	"Washington"	"53"	"Large Fringe Metro"	"2"	956	5914039	16.16
+	"Washington"	"53"	"Medium Metro"	"3"	565	3903859	14.47
+	"Washington"	"53"	"Small Metro"	"4"	370	2599239	14.23
+	"Washington"	"53"	"Micropolitan (Nonmetro)"	"5"	271	1667864	16.25
+	"Washington"	"53"	"NonCore (Nonmetro)"	"6"	104	458178	22.70
+	"West Virginia"	"54"	"Large Fringe Metro"	"2"	17	162227	Unreliable
+	"West Virginia"	"54"	"Medium Metro"	"3"	146	966045	15.11
+	"West Virginia"	"54"	"Small Metro"	"4"	365	2278497	16.02
+	"West Virginia"	"54"	"Micropolitan (Nonmetro)"	"5"	162	919386	17.62
+	"West Virginia"	"54"	"NonCore (Nonmetro)"	"6"	221	1237616	17.86
+	"Wisconsin"	"55"	"Large Central Metro"	"1"	314	2855472	11.00
+	"Wisconsin"	"55"	"Large Fringe Metro"	"2"	338	2708492	12.48
+	"Wisconsin"	"55"	"Medium Metro"	"3"	376	2898428	12.97
+	"Wisconsin"	"55"	"Small Metro"	"4"	573	4139936	13.84
+	"Wisconsin"	"55"	"Micropolitan (Nonmetro)"	"5"	323	2338103	13.81
+	"Wisconsin"	"55"	"NonCore (Nonmetro)"	"6"	334	2184720	15.29
+	"Wyoming"	"56"	"Small Metro"	"4"	139	509338	27.29
+	"Wyoming"	"56"	"Micropolitan (Nonmetro)"	"5"	184	721745	25.49
+	"Wyoming"	"56"	"NonCore (Nonmetro)"	"6"	110	477113	23.06
+"---"
+"Dataset: Underlying Cause of Death, 1999-2020"
+"Query Parameters:"
+"ICD-10 Codes: X60-X84 (Intentional self-harm)"
+"Year/Month: 2010; 2011; 2012"
+"Group By: State; 2013 Urbanization"
+"Show Totals: Disabled"
+"Show Zero Values: False"
+"Show Suppressed: True"
+"Calculate Rates Per: 100,000"
+"Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups)"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/ucd.html for more information."
+"---"
+"Query Date: Dec 5, 2026 4:43:00 PM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Mortality 1999-2020 on CDC WONDER Online Database, released in 2021. Data are from the Multiple Cause of Death Files,"
+"1999-2020, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative"
+"Program. Accessed at http://wonder.cdc.gov/ucd-icd10.html on Dec 5, 2026 4:43:00 PM"
+"---"
+Messages:
+"1. Selections made to any variable in [States, 2013 Urbanization] cause equivalent selections in the other variables. More"
+"Information: http://wonder.cdc.gov/wonder/help/faq.html#related-variables."
+"2. Totals are not available for these results due to suppression constraints. More Information:"
+"http://wonder.cdc.gov/wonder/help/faq.html#Privacy."
+"---"
+Caveats:
+"1. Data are Suppressed when the data meet the criteria for confidentiality constraints. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd.html#Assurance of Confidentiality."
+"2. Death rates are flagged as Unreliable when the rate is calculated with a numerator of 20 or less. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd.html#Unreliable."
+"3. The population figures for year 2020 are bridged-race estimates of the July 1 resident population, from the Vintage 2020"
+"postcensal series released by NCHS on September 22, 2021. The population figures for year 2019 are bridged-race estimates of the"
+"July 1 resident population, from the Vintage 2019 postcensal series released by NCHS on July 9, 2020. The population figures for"
+"year 2018 are bridged-race estimates of the July 1 resident population, from the Vintage 2018 postcensal series released by NCHS"
+"on June 25, 2019. The population figures for year 2017 are bridged-race estimates of the July 1 resident population, from the"
+"Vintage 2017 postcensal series released by NCHS on June 27, 2018. The population figures for year 2016 are bridged-race"
+"estimates of the July 1 resident population, from the Vintage 2016 postcensal series released by NCHS on June 26, 2017. The"
+"population figures for year 2015 are bridged-race estimates of the July 1 resident population, from the Vintage 2015 postcensal"
+"series released by NCHS on June 28, 2016. The population figures for year 2014 are bridged-race estimates of the July 1 resident"
+"population, from the Vintage 2014 postcensal series released by NCHS on June 30, 2015. The population figures for year 2013 are"
+"bridged-race estimates of the July 1 resident population, from the Vintage 2013 postcensal series released by NCHS on June 26,"
+"2014. The population figures for year 2012 are bridged-race estimates of the July 1 resident population, from the Vintage 2012"
+"postcensal series released by NCHS on June 13, 2013. The population figures for year 2011 are bridged-race estimates of the July"
+"1 resident population, from the Vintage 2011 postcensal series released by NCHS on July 18, 2012. Population figures for 2010"
+"are April 1 Census counts. The population figures for years 2001 - 2009 are bridged-race estimates of the July 1 resident"
+"population, from the revised intercensal county-level 2000 - 2009 series released by NCHS on October 26, 2012. Population"
+"figures for 2000 are April 1 Census counts. Population figures for 1999 are from the 1990-1999 intercensal series of July 1"
+"estimates. Population figures for the infant age groups are the number of live births. <br/><b>Note:</b> Rates and population"
+"figures for years 2001 - 2009 differ slightly from previously published reports, due to use of the population estimates which"
+"were available at the time of release."
+"4. The population figures used in the calculation of death rates for the age group 'under 1 year' are the estimates of the"
+"resident population that is under one year of age. More information: http://wonder.cdc.gov/wonder/help/ucd.html#Age Group."

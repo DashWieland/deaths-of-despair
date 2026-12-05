@@ -53,12 +53,18 @@ Everything here regenerates from the repository; see [Reproducing](#reproducing)
    tripled from 1999 to 2013 while the Black rate rose by about a third. From
    2015 the Black and American Indian rates rose faster, passing the white rate
    in 2020 and 2019 respectively (2022: 47.5 and 63.5 against 35.6 per 100,000).
-8. **The split happened between states, not inside them.** Within states,
-   counties with more suicide than the rest of their state kept having more
-   overdose through the trough (0.39–0.42 on the panel, against 0.54 at the
-   peak); the correlation between state averages fell from 0.72 in 2007–09 to
-   about zero in 2016–21. Whatever pulled overdose away from suicide worked on
-   whole regions.
+8. **The split happened between states.** The correlation between state
+   averages fell from 0.72 in 2007–09 to about zero in 2016–21. Within states,
+   among the counties large enough to measure, those with more suicide kept
+   having more overdose through the trough (0.39–0.42 on the panel, against
+   0.54 at the peak); across a state's urban and rural classes they did not.
+   Whatever pulled overdose away from suicide worked on whole regions.
+9. **With every county included, the life cycle holds and the trough goes
+   below zero.** On units of state × urban–rural class, which leave no county
+   out, the correlation rose to 0.40 in 2007–09, fell to −0.25 in 2019–21 and
+   recovered to −0.11 in 2022–24. In the most rural units it was high from the
+   start (0.64 in 1999–2000) and fell steadily; in large cities it rose to its
+   peak in 2007–09.
 
 ---
 
@@ -245,7 +251,8 @@ have opposite signs.
   Three-year windows cannot separate those two steps.
 * **Trough.** In 2019–21 the window-sample Moran's I is 0.002 (p = 0.45) and the
   both-high ratio is 1.11: close to what unrelated maps would produce. Counted
-  by people rather than counties the trough is shallower (panel ρ_w 0.30).
+  by people rather than counties the trough is shallower (panel ρ_w 0.30); with
+  every county included it is below zero (§4.10).
 * **Rebound.** In 2022–24 every statistic rises again (panel Moran's I 0.18,
   p = 0.001), but weighted by population the rise is slight (ρ_w 0.30 → 0.32 on
   the panel, 0.18 → 0.23 on all counties): it lies mostly in smaller counties.
@@ -286,6 +293,7 @@ North Carolina and Virginia in 2022–24.
 | American Indian / Alaska Native counties | suicide × liver stays 0.41–0.54 without counties ≥5% AIAN, 0.40–0.54 with the share held constant (vs 0.47–0.61 all counties) | `r03_aian.csv` |
 | Database switch in 2019 | the same years (2018–20) from both databases: identical suppression in all 3,061 counties, identical deaths in the 1,988 with published counts, identical populations | calibration exports |
 | NCHS smoothed county overdose model | cannot resolve annual timing (county ranks move in three-year blocks); set aside | `r08_annual.csv` |
+| Every county included (state × urban–rural units) | the same rise, fall and partial rebound, at lower levels, with the trough below zero (−0.25 in 2019–21) | `r17_urbanization.csv` |
 | Unnamed drugs on death certificates (state drug waves) | how often states named a drug is unrelated to their suicide rates (ρ −0.20 to 0.01 every year); on states naming one in ≥ 80% of deaths the drug-by-drug correlations hold or strengthen | `r15_corr.csv` |
 
 Two details worth knowing. Case & Deaton's "poisonings" include alcohol
@@ -394,16 +402,18 @@ fentanyl −0.30 to −0.52 in 2015–19 (`r15_specification.csv`, `r15_corr.csv
 
 ### 4.7 Who died
 
-National age-adjusted rates, non-Hispanic groups (`r10_race.csv`; overdose uses
-CDC's standard definition so it can be checked against CDC's published figures,
-which it matches for 2022: Black 47.5, white 35.6). Race is bridged race through
-2017 (D77) and single race from 2018 (D158), as in CDC's own series.
+National age-adjusted rates, non-Hispanic people of each race and Hispanic
+people of any race (`r10_race.csv`; overdose uses CDC's standard definition so
+it can be checked against CDC's published figures, which it matches for 2022:
+Black 47.5, white 35.6). Race is bridged race through 2017 (D77) and single race
+from 2018 (D158), as in CDC's own series.
 
 | Overdose per 100,000 | 1999 | 2013 | 2017 | 2019 | 2020 | 2022 | 2024 |
 |---|---|---|---|---|---|---|---|
 | Non-Hispanic white | 6.0 | 17.6 | 27.5 | 26.0 | 33.0 | 35.6 | 24.7 |
 | Non-Hispanic Black | 7.3 | 9.5 | 20.5 | 24.7 | 35.7 | 47.5 | 33.7 |
 | Non-Hispanic American Indian / Alaska Native | 3.6 | 16.8 | 23.7 | 28.6 | 41.3 | 63.5 | 50.2 |
+| Hispanic, any race | 5.3 | 6.6 | 10.5 | 12.7 | 17.5 | 22.6 | 17.0 |
 
 * **During Case & Deaton's window (1999–2013)** the white overdose rate nearly
   tripled while the Black rate rose by about a third: the rise they described
@@ -412,10 +422,38 @@ which it matches for 2022: Black 47.5, white 35.6). Race is bridged race through
   rate, and then passed it: the American Indian rate in 2019 (the two had been
   roughly level in 2012–14) and the Black rate in 2020. By 2022 they were 1.3
   and 1.8 times the white rate.
+* **Hispanic Americans'** rate barely moved in Case & Deaton's window (5.3 to
+  6.6) and more than tripled from 2015 (7.6) to 2022 (22.6), staying below the
+  white rate throughout.
 * American Indian and Alaska Native people also have the highest suicide rate
   (2021: 27.1 against 17.3 for white) and far higher alcoholic liver disease
   (2021: 62.3 against 9.3). Their rates are undercounts: death certificates
   misclassify many American Indian decedents as another race.
+
+**Who died where** (`r16_race_region.csv`: national WONDER tables by census
+region, race and Hispanic origin, with WONDER's age-adjusted rates). The share
+of each region's overdose deaths in each group, 2013 and 2023 (of the deaths in
+these four groups, which are nearly all of them):
+
+| Region | white | Black | Hispanic | American Indian |
+|---|---|---|---|---|
+| Northeast | 83% → 60% | 9% → 23% | 8% → 17% | 0% → 0% |
+| Midwest | 85% → 66% | 11% → 26% | 4% → 7% | 1% → 2% |
+| South | 84% → 65% | 10% → 24% | 5% → 9% | 1% → 1% |
+| West | 77% → 58% | 6% → 11% | 15% → 27% | 2% → 4% |
+
+* **In the eastern fentanyl wave the largest gain was among Black Americans**:
+  their share of overdose deaths more than doubled in the Northeast, Midwest
+  and South (from 9–11% to 23–26%).
+* **In the western wave the largest gain was among Hispanic Americans** (15% to
+  27% of the West's overdose deaths, against 6% to 11% for Black and 2% to 4%
+  for American Indian Westerners). In 2022 the West's rates were American
+  Indian 73.4, Black 53.7, white 32.2 and Hispanic 24.9 per 100,000.
+* **The West's Black rate rose furthest**, from 27.4 in 2019 to 65.4 in 2023,
+  before falling to 54.4 in 2024.
+* So the return of overdose to the suicide map's region (§4.4, §4.8) did not
+  bring back the population of the pill years: white Americans are a smaller
+  share of the dead in every region.
 
 ### 4.8 Which maps move
 
@@ -471,8 +509,44 @@ within states and the part between them (`r13_scale.csv`):
 
 Read together with §4.6: what pulled overdose away from suicide (heroin and
 then fentanyl arriving in the East) worked on whole regions. What keeps the
-two together within states is not identified here; anything that varies from
-county to county inside a state could do it.
+two together within states is not identified here, and §4.10 limits it: it
+holds among the counties large enough to measure, not across a state's urban
+and rural classes.
+
+### 4.10 Rural America put back
+
+Every county result uses counties with ≥ 10 deaths of both causes, which leaves
+out most small rural counties, early windows most of all. Here the units are
+state × NCHS 2013 urban–rural class (six classes, large central metro to
+noncore): 218–244 units covering 98–100% of the population, almost none
+suppressed (`r17_urbanization.csv`). Rates are crude; WONDER gives no
+age-adjusted rates by urbanization, nor any populations by urbanization after
+2021, so 2022–24 uses Census county estimates mapped to WONDER's own county
+classes (checked on 2019–21: median ratio to WONDER's populations 1.003), with
+Connecticut left out as in the county analysis.
+
+| Suicide × overdose | 1999–00 | 01–03 | 04–06 | 07–09 | 10–12 | 13–15 | 16–18 | 19–21 | 22–24 |
+|---|---|---|---|---|---|---|---|---|---|
+| ρ, all units | 0.16 | 0.25 | 0.28 | **0.40** | 0.30 | 0.08 | −0.17 | **−0.25** | −0.11 |
+| between states (r, log rates) | 0.26 | 0.29 | 0.28 | 0.40 | 0.28 | 0.03 | −0.21 | −0.31 | −0.16 |
+| within states, across classes | −0.07 | −0.05 | 0.09 | 0.22 | 0.22 | 0.17 | −0.12 | −0.10 | −0.04 |
+| ρ, noncore units only | 0.64 | 0.62 | 0.63 | 0.40 | 0.38 | 0.24 | 0.18 | −0.12 | 0.05 |
+| ρ, large central metro units only | 0.08 | 0.06 | 0.30 | 0.54 | 0.50 | 0.25 | 0.04 | −0.04 | 0.11 |
+| suicide × liver, ρ all units | 0.45 | 0.51 | 0.53 | 0.56 | 0.57 | 0.58 | 0.63 | 0.65 | 0.63 |
+
+* **The life cycle holds with nothing left out**: a rise to 2007–09, a fall,
+  a trough in 2019–21 and a partial rebound. The levels are lower than in the
+  county samples, and the trough is below zero: in 2016–21, places with more
+  suicide had less overdose.
+* **Rural and urban America had different timelines.** Across the most rural
+  units (noncore counties), suicide and overdose were already strongly related
+  in 1999–2006 (0.62–0.64) and the relationship weakened from then on. Across
+  large cities it rose from near zero to 0.54 at the 2007–09 peak.
+* **The between-state collapse is the same as in §4.9** (0.40 to −0.31). The
+  within-state part is different: across a state's urban and rural classes,
+  suicide and overdose were related only in the pill years (0.22).
+* **Suicide and liver disease stay together** on these units too (0.45–0.65,
+  within states and between them).
 
 ---
 
@@ -496,8 +570,6 @@ county to county inside a state could do it.
 * **Final 2025 county data** (expected around the end of 2026) will show
   whether the 2022–24 rebound continues; the provisional state data in §4.4
   suggest it might.
-* **Hispanic people of all races** have no age-adjusted series here; that needs
-  its own WONDER query (the tables are grouped by race within Hispanic origin).
 * **County-level drug types** are too heavily suppressed to map by window; the
   drug waves are state-level only.
 
@@ -516,7 +588,10 @@ and whether it depends on one window.
 | The rebound lies mostly in smaller counties. | §4.1 population-weighted statistics | tentative (one window) |
 | The rise to 2007–09 is not an artifact of small counts. | §4.2 noise correction | strong |
 | Suicide's county map has not moved beyond chance since 1999; liver disease's drifted slowly; overdose's moved away and partly back. | §4.8 | strong |
-| The decoupling happened between states; within states, counties with more suicide kept more overdose. | §4.9, panel and all counties | strong |
+| The decoupling happened between states. | §4.9 and §4.10, counties and urban–rural units | strong |
+| Within states, the counties with more suicide kept more overdose. | §4.9; not across urban–rural classes (§4.10) | moderate (larger counties only) |
+| The life cycle holds with every county included, and the trough was an inverse relationship. | §4.10 | strong (rise, fall, trough); tentative (rebound) |
+| In rural America the overlap was high from 1999 and declined; in cities it peaked in 2007–09. | §4.10, one class at a time across states | moderate |
 | Suicide and alcoholic liver disease share geography in every window. | §4.1–4.2 | strong |
 | In 2007–09 all three causes co-located. | overdose × liver peaks then | moderate |
 | Overdose geography tracked pill shipments most in the pill era. | §4.3 | moderate (association; the causal case rests on the literature) |
@@ -539,7 +614,7 @@ and whether it depends on one window.
   can differ from those across people.
 * **Suppression.** Counties below 10 deaths are excluded, so the smallest
   counties, many in the Plains and Mountain West, are missing; the panel leans
-  toward larger counties.
+  toward larger counties. §4.10 puts them back on coarser units.
 * **Measurement.** K70 undercounts alcohol deaths (alcohol elsewhere on the
   certificate is missed); states code undetermined-intent deaths differently;
   American Indian and Alaska Native deaths are misclassified as other races on
@@ -573,6 +648,8 @@ uv run python r12_map_memory.py    # which maps move
 uv run python r13_scale.py         # within states and between them
 uv run python r14_noise.py         # small-count noise
 uv run python r15_specification.py # death certificates that name no drug
+uv run python r16_race_region.py   # who died where
+uv run python r17_urbanization.py  # state x urban-rural units, no county left out
 uv run python figures.py
 ```
 

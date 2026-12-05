@@ -1,0 +1,355 @@
+"Notes"	"Census Region"	"Census Region Code"	"Year"	"Year Code"	"Hispanic Origin"	"Hispanic Origin Code"	Deaths	Population	Crude Rate	Age Adjusted Rate	Age Adjusted Rate Lower 95% Confidence Interval	Age Adjusted Rate Upper 95% Confidence Interval
+	"Census Region 1: Northeast"	"CENS-R1"	"1999"	"1999"	"Hispanic or Latino"	"2135-2"	343	5116937	6.70	6.89	6.13	7.64
+	"Census Region 1: Northeast"	"CENS-R1"	"1999"	"1999"	"Not Hispanic or Latino"	"2186-2"	3104	48226838	6.44	6.33	6.10	6.55
+	"Census Region 1: Northeast"	"CENS-R1"	"1999"	"1999"	"Not Stated"	"NS"	65	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2000"	"2000"	"Hispanic or Latino"	"2135-2"	354	5254087	6.74	6.86	6.11	7.60
+	"Census Region 1: Northeast"	"CENS-R1"	"2000"	"2000"	"Not Hispanic or Latino"	"2186-2"	3146	48340291	6.51	6.43	6.20	6.65
+	"Census Region 1: Northeast"	"CENS-R1"	"2000"	"2000"	"Not Stated"	"NS"	56	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2001"	"2001"	"Hispanic or Latino"	"2135-2"	396	5477181	7.23	7.33	6.59	8.07
+	"Census Region 1: Northeast"	"CENS-R1"	"2001"	"2001"	"Not Hispanic or Latino"	"2186-2"	3588	48438341	7.41	7.30	7.06	7.54
+	"Census Region 1: Northeast"	"CENS-R1"	"2001"	"2001"	"Not Stated"	"NS"	72	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2002"	"2002"	"Hispanic or Latino"	"2135-2"	369	5646427	6.54	6.85	6.12	7.57
+	"Census Region 1: Northeast"	"CENS-R1"	"2002"	"2002"	"Not Hispanic or Latino"	"2186-2"	3862	48497488	7.96	7.91	7.66	8.16
+	"Census Region 1: Northeast"	"CENS-R1"	"2002"	"2002"	"Not Stated"	"NS"	57	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2003"	"2003"	"Hispanic or Latino"	"2135-2"	441	5809159	7.59	7.93	7.16	8.70
+	"Census Region 1: Northeast"	"CENS-R1"	"2003"	"2003"	"Not Hispanic or Latino"	"2186-2"	4169	48525294	8.59	8.53	8.27	8.79
+	"Census Region 1: Northeast"	"CENS-R1"	"2003"	"2003"	"Not Stated"	"NS"	57	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2004"	"2004"	"Hispanic or Latino"	"2135-2"	356	5957202	5.98	6.41	5.72	7.10
+	"Census Region 1: Northeast"	"CENS-R1"	"2004"	"2004"	"Not Hispanic or Latino"	"2186-2"	3997	48466331	8.25	8.21	7.95	8.46
+	"Census Region 1: Northeast"	"CENS-R1"	"2004"	"2004"	"Not Stated"	"NS"	34	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2005"	"2005"	"Hispanic or Latino"	"2135-2"	447	6098818	7.33	7.69	6.96	8.43
+	"Census Region 1: Northeast"	"CENS-R1"	"2005"	"2005"	"Not Hispanic or Latino"	"2186-2"	4492	48352412	9.29	9.19	8.92	9.46
+	"Census Region 1: Northeast"	"CENS-R1"	"2005"	"2005"	"Not Stated"	"NS"	30	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2006"	"2006"	"Hispanic or Latino"	"2135-2"	499	6254250	7.98	8.37	7.62	9.12
+	"Census Region 1: Northeast"	"CENS-R1"	"2006"	"2006"	"Not Hispanic or Latino"	"2186-2"	5574	48268409	11.55	11.43	11.13	11.73
+	"Census Region 1: Northeast"	"CENS-R1"	"2006"	"2006"	"Not Stated"	"NS"	27	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2007"	"2007"	"Hispanic or Latino"	"2135-2"	451	6426323	7.02	7.37	6.67	8.06
+	"Census Region 1: Northeast"	"CENS-R1"	"2007"	"2007"	"Not Hispanic or Latino"	"2186-2"	5604	48227039	11.62	11.43	11.12	11.73
+	"Census Region 1: Northeast"	"CENS-R1"	"2007"	"2007"	"Not Stated"	"NS"	14	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2008"	"2008"	"Hispanic or Latino"	"2135-2"	454	6623445	6.85	7.31	6.62	8.00
+	"Census Region 1: Northeast"	"CENS-R1"	"2008"	"2008"	"Not Hispanic or Latino"	"2186-2"	5474	48252481	11.34	11.16	10.86	11.46
+	"Census Region 1: Northeast"	"CENS-R1"	"2008"	"2008"	"Not Stated"	"NS"	33	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2009"	"2009"	"Hispanic or Latino"	"2135-2"	387	6834231	5.66	6.07	5.46	6.69
+	"Census Region 1: Northeast"	"CENS-R1"	"2009"	"2009"	"Not Hispanic or Latino"	"2186-2"	5123	48298870	10.61	10.42	10.13	10.71
+	"Census Region 1: Northeast"	"CENS-R1"	"2009"	"2009"	"Not Stated"	"NS"	20	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2010"	"2010"	"Hispanic or Latino"	"2135-2"	405	6991969	5.79	6.17	5.56	6.79
+	"Census Region 1: Northeast"	"CENS-R1"	"2010"	"2010"	"Not Hispanic or Latino"	"2186-2"	5526	48325271	11.44	11.27	10.97	11.57
+	"Census Region 1: Northeast"	"CENS-R1"	"2010"	"2010"	"Not Stated"	"NS"	36	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2011"	"2011"	"Hispanic or Latino"	"2135-2"	473	7192169	6.58	6.74	6.12	7.36
+	"Census Region 1: Northeast"	"CENS-R1"	"2011"	"2011"	"Not Hispanic or Latino"	"2186-2"	6614	48329429	13.69	13.50	13.16	13.83
+	"Census Region 1: Northeast"	"CENS-R1"	"2011"	"2011"	"Not Stated"	"NS"	60	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2012"	"2012"	"Hispanic or Latino"	"2135-2"	570	7367346	7.74	8.00	7.33	8.66
+	"Census Region 1: Northeast"	"CENS-R1"	"2012"	"2012"	"Not Hispanic or Latino"	"2186-2"	6918	48393745	14.30	14.20	13.86	14.54
+	"Census Region 1: Northeast"	"CENS-R1"	"2012"	"2012"	"Not Stated"	"NS"	92	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2013"	"2013"	"Hispanic or Latino"	"2135-2"	674	7544644	8.93	9.27	8.56	9.98
+	"Census Region 1: Northeast"	"CENS-R1"	"2013"	"2013"	"Not Hispanic or Latino"	"2186-2"	7658	48398429	15.82	15.66	15.30	16.02
+	"Census Region 1: Northeast"	"CENS-R1"	"2013"	"2013"	"Not Stated"	"NS"	71	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"Hispanic or Latino"	"2135-2"	717	7736058	9.27	9.52	8.81	10.22
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"Not Hispanic or Latino"	"2186-2"	8291	48416275	17.12	17.12	16.75	17.50
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"Not Stated"	"NS"	69	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2015"	"2015"	"Hispanic or Latino"	"2135-2"	966	7904498	12.22	12.49	11.69	13.29
+	"Census Region 1: Northeast"	"CENS-R1"	"2015"	"2015"	"Not Hispanic or Latino"	"2186-2"	9989	48379393	20.65	20.85	20.43	21.27
+	"Census Region 1: Northeast"	"CENS-R1"	"2015"	"2015"	"Not Stated"	"NS"	141	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"Hispanic or Latino"	"2135-2"	1400	8014795	17.47	17.79	16.84	18.73
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"Not Hispanic or Latino"	"2186-2"	13259	48194715	27.51	28.04	27.55	28.53
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"Not Stated"	"NS"	145	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"Hispanic or Latino"	"2135-2"	1644	8232878	19.97	20.43	19.43	21.43
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"Not Hispanic or Latino"	"2186-2"	14783	48237703	30.65	31.37	30.85	31.89
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"Not Stated"	"NS"	152	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Hispanic or Latino"	"2135-2"	1766	8263053	21.37	21.90	20.87	22.93
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Not Hispanic or Latino"	"2186-2"	13683	47848026	28.60	29.24	28.73	29.75
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Not Stated"	"NS"	140	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Hispanic or Latino"	"2135-2"	1963	8327566	23.57	24.03	22.96	25.10
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Not Hispanic or Latino"	"2186-2"	13365	47655237	28.05	28.49	27.99	28.99
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Not Stated"	"NS"	113	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Hispanic or Latino"	"2135-2"	2337	8399080	27.82	28.35	27.19	29.51
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Not Hispanic or Latino"	"2186-2"	15638	47450789	32.96	33.65	33.10	34.19
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Not Stated"	"NS"	147	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"1999"	"1999"	"Hispanic or Latino"	"2135-2"	114	2940681	3.88	4.56	3.63	5.49
+	"Census Region 2: Midwest"	"CENS-R2"	"1999"	"1999"	"Not Hispanic or Latino"	"2186-2"	2647	61159380	4.33	4.32	4.16	4.49
+	"Census Region 2: Midwest"	"CENS-R2"	"1999"	"1999"	"Not Stated"	"NS"	16	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2000"	"2000"	"Hispanic or Latino"	"2135-2"	108	3124532	3.46	3.88	3.09	4.66
+	"Census Region 2: Midwest"	"CENS-R2"	"2000"	"2000"	"Not Hispanic or Latino"	"2186-2"	3023	61268244	4.93	4.92	4.75	5.10
+	"Census Region 2: Midwest"	"CENS-R2"	"2000"	"2000"	"Not Stated"	"NS"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2001"	"2001"	"Hispanic or Latino"	"2135-2"	124	3324145	3.73	4.22	3.42	5.02
+	"Census Region 2: Midwest"	"CENS-R2"	"2001"	"2001"	"Not Hispanic or Latino"	"2186-2"	3524	61452386	5.73	5.72	5.53	5.91
+	"Census Region 2: Midwest"	"CENS-R2"	"2001"	"2001"	"Not Stated"	"NS"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2002"	"2002"	"Hispanic or Latino"	"2135-2"	132	3477052	3.80	4.24	3.43	5.04
+	"Census Region 2: Midwest"	"CENS-R2"	"2002"	"2002"	"Not Hispanic or Latino"	"2186-2"	4130	61541241	6.71	6.71	6.50	6.91
+	"Census Region 2: Midwest"	"CENS-R2"	"2002"	"2002"	"Not Stated"	"NS"	22	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2003"	"2003"	"Hispanic or Latino"	"2135-2"	119	3626957	3.28	3.59	2.90	4.28
+	"Census Region 2: Midwest"	"CENS-R2"	"2003"	"2003"	"Not Hispanic or Latino"	"2186-2"	4211	61649997	6.83	6.85	6.64	7.05
+	"Census Region 2: Midwest"	"CENS-R2"	"2003"	"2003"	"Not Stated"	"NS"	23	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2004"	"2004"	"Hispanic or Latino"	"2135-2"	147	3772068	3.90	5.03	4.07	5.98
+	"Census Region 2: Midwest"	"CENS-R2"	"2004"	"2004"	"Not Hispanic or Latino"	"2186-2"	5112	61760237	8.28	8.30	8.07	8.53
+	"Census Region 2: Midwest"	"CENS-R2"	"2004"	"2004"	"Not Stated"	"NS"	21	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2005"	"2005"	"Hispanic or Latino"	"2135-2"	184	3924212	4.69	5.17	4.35	5.98
+	"Census Region 2: Midwest"	"CENS-R2"	"2005"	"2005"	"Not Hispanic or Latino"	"2186-2"	5633	61827660	9.11	9.14	8.90	9.38
+	"Census Region 2: Midwest"	"CENS-R2"	"2005"	"2005"	"Not Stated"	"NS"	16	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2006"	"2006"	"Hispanic or Latino"	"2135-2"	193	4083219	4.73	5.10	4.30	5.89
+	"Census Region 2: Midwest"	"CENS-R2"	"2006"	"2006"	"Not Hispanic or Latino"	"2186-2"	6818	61945336	11.01	11.04	10.78	11.31
+	"Census Region 2: Midwest"	"CENS-R2"	"2006"	"2006"	"Not Stated"	"NS"	18	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"Hispanic or Latino"	"2135-2"	191	4240332	4.50	4.95	4.20	5.69
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"Not Hispanic or Latino"	"2186-2"	6888	62053357	11.10	11.07	10.81	11.34
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"Not Stated"	"NS"	16	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2008"	"2008"	"Hispanic or Latino"	"2135-2"	205	4397421	4.66	5.08	4.35	5.81
+	"Census Region 2: Midwest"	"CENS-R2"	"2008"	"2008"	"Not Hispanic or Latino"	"2186-2"	7307	62126514	11.76	11.79	11.51	12.06
+	"Census Region 2: Midwest"	"CENS-R2"	"2008"	"2008"	"Not Stated"	"NS"	20	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2009"	"2009"	"Hispanic or Latino"	"2135-2"	205	4548328	4.51	5.18	4.41	5.96
+	"Census Region 2: Midwest"	"CENS-R2"	"2009"	"2009"	"Not Hispanic or Latino"	"2186-2"	7328	62200109	11.78	11.81	11.53	12.08
+	"Census Region 2: Midwest"	"CENS-R2"	"2009"	"2009"	"Not Stated"	"NS"	15	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2010"	"2010"	"Hispanic or Latino"	"2135-2"	245	4661678	5.26	5.99	5.20	6.78
+	"Census Region 2: Midwest"	"CENS-R2"	"2010"	"2010"	"Not Hispanic or Latino"	"2186-2"	7916	62265323	12.71	12.70	12.41	12.98
+	"Census Region 2: Midwest"	"CENS-R2"	"2010"	"2010"	"Not Stated"	"NS"	15	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"Hispanic or Latino"	"2135-2"	260	4809029	5.41	5.98	5.21	6.76
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"Not Hispanic or Latino"	"2186-2"	8411	62349806	13.49	13.59	13.29	13.88
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"Not Stated"	"NS"	27	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2012"	"2012"	"Hispanic or Latino"	"2135-2"	296	4895277	6.05	6.67	5.87	7.47
+	"Census Region 2: Midwest"	"CENS-R2"	"2012"	"2012"	"Not Hispanic or Latino"	"2186-2"	8649	62421020	13.86	14.06	13.76	14.37
+	"Census Region 2: Midwest"	"CENS-R2"	"2012"	"2012"	"Not Stated"	"NS"	29	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2013"	"2013"	"Hispanic or Latino"	"2135-2"	339	4994265	6.79	7.40	6.58	8.21
+	"Census Region 2: Midwest"	"CENS-R2"	"2013"	"2013"	"Not Hispanic or Latino"	"2186-2"	9368	62553625	14.98	15.15	14.84	15.47
+	"Census Region 2: Midwest"	"CENS-R2"	"2013"	"2013"	"Not Stated"	"NS"	38	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2014"	"2014"	"Hispanic or Latino"	"2135-2"	318	5102755	6.23	6.82	6.04	7.60
+	"Census Region 2: Midwest"	"CENS-R2"	"2014"	"2014"	"Not Hispanic or Latino"	"2186-2"	10296	62642353	16.44	16.75	16.41	17.08
+	"Census Region 2: Midwest"	"CENS-R2"	"2014"	"2014"	"Not Stated"	"NS"	33	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2015"	"2015"	"Hispanic or Latino"	"2135-2"	373	5201956	7.17	7.59	6.80	8.38
+	"Census Region 2: Midwest"	"CENS-R2"	"2015"	"2015"	"Not Hispanic or Latino"	"2186-2"	11348	62705447	18.10	18.54	18.19	18.89
+	"Census Region 2: Midwest"	"CENS-R2"	"2015"	"2015"	"Not Stated"	"NS"	64	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2016"	"2016"	"Hispanic or Latino"	"2135-2"	552	5259995	10.49	11.18	10.23	12.14
+	"Census Region 2: Midwest"	"CENS-R2"	"2016"	"2016"	"Not Hispanic or Latino"	"2186-2"	13994	62681434	22.33	23.10	22.71	23.49
+	"Census Region 2: Midwest"	"CENS-R2"	"2016"	"2016"	"Not Stated"	"NS"	77	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"Hispanic or Latino"	"2135-2"	678	5389879	12.58	13.43	12.40	14.46
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"Not Hispanic or Latino"	"2186-2"	15914	62789472	25.35	26.29	25.87	26.71
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"Not Stated"	"NS"	87	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Hispanic or Latino"	"2135-2"	608	5473196	11.11	11.85	10.88	12.81
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Not Hispanic or Latino"	"2186-2"	14478	62835548	23.04	23.85	23.45	24.25
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Not Stated"	"NS"	58	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Hispanic or Latino"	"2135-2"	685	5548099	12.35	13.13	12.12	14.14
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Not Hispanic or Latino"	"2186-2"	15022	62780905	23.93	24.67	24.26	25.08
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Not Stated"	"NS"	78	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Hispanic or Latino"	"2135-2"	1023	5642570	18.13	19.26	18.05	20.46
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Not Hispanic or Latino"	"2186-2"	18516	62674174	29.54	30.79	30.34	31.25
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Not Stated"	"NS"	83	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"1999"	"1999"	"Hispanic or Latino"	"2135-2"	290	11016492	2.63	2.72	2.39	3.05
+	"Census Region 3: South"	"CENS-R3"	"1999"	"1999"	"Not Hispanic or Latino"	"2186-2"	5013	88147968	5.69	5.65	5.49	5.81
+	"Census Region 3: South"	"CENS-R3"	"1999"	"1999"	"Not Stated"	"NS"	21	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2000"	"2000"	"Hispanic or Latino"	"2135-2"	252	11586696	2.17	2.34	2.04	2.65
+	"Census Region 3: South"	"CENS-R3"	"2000"	"2000"	"Not Hispanic or Latino"	"2186-2"	5868	88650124	6.62	6.58	6.41	6.74
+	"Census Region 3: South"	"CENS-R3"	"2000"	"2000"	"Not Stated"	"NS"	25	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2001"	"2001"	"Hispanic or Latino"	"2135-2"	375	12323309	3.04	3.23	2.88	3.57
+	"Census Region 3: South"	"CENS-R3"	"2001"	"2001"	"Not Hispanic or Latino"	"2186-2"	7286	89526266	8.14	8.08	7.90	8.27
+	"Census Region 3: South"	"CENS-R3"	"2001"	"2001"	"Not Stated"	"NS"	38	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2002"	"2002"	"Hispanic or Latino"	"2135-2"	420	12940521	3.25	3.48	3.12	3.83
+	"Census Region 3: South"	"CENS-R3"	"2002"	"2002"	"Not Hispanic or Latino"	"2186-2"	8205	90210266	9.10	9.11	8.91	9.30
+	"Census Region 3: South"	"CENS-R3"	"2002"	"2002"	"Not Stated"	"NS"	25	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2003"	"2003"	"Hispanic or Latino"	"2135-2"	446	13544033	3.29	3.50	3.16	3.85
+	"Census Region 3: South"	"CENS-R3"	"2003"	"2003"	"Not Hispanic or Latino"	"2186-2"	9496	90836155	10.45	10.44	10.23	10.65
+	"Census Region 3: South"	"CENS-R3"	"2003"	"2003"	"Not Stated"	"NS"	35	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2004"	"2004"	"Hispanic or Latino"	"2135-2"	477	14191375	3.36	3.53	3.20	3.86
+	"Census Region 3: South"	"CENS-R3"	"2004"	"2004"	"Not Hispanic or Latino"	"2186-2"	10214	91692602	11.14	11.14	10.92	11.35
+	"Census Region 3: South"	"CENS-R3"	"2004"	"2004"	"Not Stated"	"NS"	20	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"Hispanic or Latino"	"2135-2"	557	14893931	3.74	3.95	3.61	4.30
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"Not Hispanic or Latino"	"2186-2"	10857	92585840	11.73	11.71	11.49	11.93
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"Not Stated"	"NS"	41	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2006"	"2006"	"Hispanic or Latino"	"2135-2"	658	15636592	4.21	4.46	4.10	4.82
+	"Census Region 3: South"	"CENS-R3"	"2006"	"2006"	"Not Hispanic or Latino"	"2186-2"	12455	93440341	13.33	13.30	13.07	13.54
+	"Census Region 3: South"	"CENS-R3"	"2006"	"2006"	"Not Stated"	"NS"	37	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2007"	"2007"	"Hispanic or Latino"	"2135-2"	611	16379342	3.73	3.89	3.57	4.21
+	"Census Region 3: South"	"CENS-R3"	"2007"	"2007"	"Not Hispanic or Latino"	"2186-2"	13190	94309400	13.99	13.93	13.69	14.17
+	"Census Region 3: South"	"CENS-R3"	"2007"	"2007"	"Not Stated"	"NS"	56	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2008"	"2008"	"Hispanic or Latino"	"2135-2"	658	17077990	3.85	4.09	3.77	4.42
+	"Census Region 3: South"	"CENS-R3"	"2008"	"2008"	"Not Hispanic or Latino"	"2186-2"	13227	95106940	13.91	13.84	13.60	14.08
+	"Census Region 3: South"	"CENS-R3"	"2008"	"2008"	"Not Stated"	"NS"	60	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"Hispanic or Latino"	"2135-2"	715	17741089	4.03	4.26	3.93	4.58
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"Not Hispanic or Latino"	"2186-2"	13652	95807526	14.25	14.14	13.90	14.38
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"Not Stated"	"NS"	138	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2010"	"2010"	"Hispanic or Latino"	"2135-2"	704	18227508	3.86	4.04	3.73	4.35
+	"Census Region 3: South"	"CENS-R3"	"2010"	"2010"	"Not Hispanic or Latino"	"2186-2"	14060	96328236	14.60	14.50	14.26	14.75
+	"Census Region 3: South"	"CENS-R3"	"2010"	"2010"	"Not Stated"	"NS"	90	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2011"	"2011"	"Hispanic or Latino"	"2135-2"	814	18893534	4.31	4.54	4.22	4.86
+	"Census Region 3: South"	"CENS-R3"	"2011"	"2011"	"Not Hispanic or Latino"	"2186-2"	14602	97153202	15.03	15.02	14.78	15.27
+	"Census Region 3: South"	"CENS-R3"	"2011"	"2011"	"Not Stated"	"NS"	78	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2012"	"2012"	"Hispanic or Latino"	"2135-2"	790	19321511	4.09	4.40	4.08	4.71
+	"Census Region 3: South"	"CENS-R3"	"2012"	"2012"	"Not Hispanic or Latino"	"2186-2"	14244	97935710	14.54	14.46	14.22	14.70
+	"Census Region 3: South"	"CENS-R3"	"2012"	"2012"	"Not Stated"	"NS"	82	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"Hispanic or Latino"	"2135-2"	831	19775543	4.20	4.45	4.14	4.76
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"Not Hispanic or Latino"	"2186-2"	14617	98607910	14.82	14.75	14.50	14.99
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"Not Stated"	"NS"	71	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"Hispanic or Latino"	"2135-2"	870	20347535	4.28	4.46	4.16	4.76
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"Not Hispanic or Latino"	"2186-2"	15798	99424399	15.89	15.86	15.61	16.11
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"Not Stated"	"NS"	109	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"Hispanic or Latino"	"2135-2"	1042	20916627	4.98	5.17	4.85	5.49
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"Not Hispanic or Latino"	"2186-2"	17473	100266220	17.43	17.56	17.30	17.83
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"Not Stated"	"NS"	98	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2016"	"2016"	"Hispanic or Latino"	"2135-2"	1478	21388477	6.91	7.08	6.72	7.45
+	"Census Region 3: South"	"CENS-R3"	"2016"	"2016"	"Not Hispanic or Latino"	"2186-2"	21482	100931097	21.28	21.50	21.20	21.79
+	"Census Region 3: South"	"CENS-R3"	"2016"	"2016"	"Not Stated"	"NS"	79	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"Hispanic or Latino"	"2135-2"	1594	22123233	7.21	7.38	7.01	7.75
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"Not Hispanic or Latino"	"2186-2"	23578	101535391	23.22	23.55	23.24	23.86
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"Not Stated"	"NS"	100	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Hispanic or Latino"	"2135-2"	1587	22678259	7.00	7.18	6.83	7.54
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Not Hispanic or Latino"	"2186-2"	22623	102075689	22.16	22.45	22.15	22.75
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Not Stated"	"NS"	87	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Hispanic or Latino"	"2135-2"	1842	23064573	7.99	8.17	7.80	8.55
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Not Hispanic or Latino"	"2186-2"	23756	102515875	23.17	23.55	23.24	23.85
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Not Stated"	"NS"	70	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Hispanic or Latino"	"2135-2"	2620	23460479	11.17	11.35	10.91	11.79
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Not Hispanic or Latino"	"2186-2"	32679	103202275	31.66	32.55	32.18	32.91
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Not Stated"	"NS"	50	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"Hispanic or Latino"	"2135-2"	922	14863685	6.20	7.26	6.76	7.76
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"Not Hispanic or Latino"	"2186-2"	4253	47568187	8.94	8.64	8.38	8.90
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"Not Stated"	"NS"	61	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"Hispanic or Latino"	"2135-2"	729	15340503	4.75	5.66	5.22	6.10
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"Not Hispanic or Latino"	"2186-2"	3776	47857429	7.89	7.61	7.36	7.85
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"Not Stated"	"NS"	66	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2001"	"2001"	"Hispanic or Latino"	"2135-2"	588	16019461	3.67	4.40	4.02	4.77
+	"Census Region 4: West"	"CENS-R4"	"2001"	"2001"	"Not Hispanic or Latino"	"2186-2"	3370	48407866	6.96	6.70	6.48	6.93
+	"Census Region 4: West"	"CENS-R4"	"2001"	"2001"	"Not Stated"	"NS"	14	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"Hispanic or Latino"	"2135-2"	910	16553620	5.50	6.58	6.13	7.03
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"Not Hispanic or Latino"	"2186-2"	5366	48758578	11.01	10.57	10.28	10.85
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"Not Stated"	"NS"	20	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"Hispanic or Latino"	"2135-2"	1003	17069280	5.88	6.99	6.54	7.45
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"Not Hispanic or Latino"	"2186-2"	5761	49047058	11.75	11.28	10.99	11.58
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"Not Stated"	"NS"	24	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"Hispanic or Latino"	"2135-2"	932	17580730	5.30	6.31	5.88	6.74
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"Not Hispanic or Latino"	"2186-2"	6090	49384753	12.33	11.81	11.51	12.10
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"Not Stated"	"NS"	24	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"Hispanic or Latino"	"2135-2"	1032	18106653	5.70	6.70	6.27	7.13
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"Not Hispanic or Latino"	"2186-2"	6488	49727073	13.05	12.40	12.10	12.71
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"Not Stated"	"NS"	36	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"Hispanic or Latino"	"2135-2"	1169	18632244	6.27	7.34	6.90	7.78
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"Not Hispanic or Latino"	"2186-2"	6943	50119521	13.85	13.15	12.84	13.46
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"Not Stated"	"NS"	34	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"Hispanic or Latino"	"2135-2"	1234	19150856	6.44	7.40	6.97	7.83
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"Not Hispanic or Latino"	"2186-2"	7731	50444558	15.33	14.50	14.17	14.83
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"Not Stated"	"NS"	24	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"Hispanic or Latino"	"2135-2"	1219	19694929	6.19	7.03	6.62	7.44
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"Not Hispanic or Latino"	"2186-2"	7766	50814246	15.28	14.46	14.14	14.79
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"Not Stated"	"NS"	27	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"Hispanic or Latino"	"2135-2"	1294	20203841	6.40	7.32	6.91	7.73
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"Not Hispanic or Latino"	"2186-2"	8102	51137535	15.84	15.03	14.70	15.36
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"Not Stated"	"NS"	25	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"Hispanic or Latino"	"2135-2"	1229	20596439	5.97	6.80	6.40	7.20
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"Not Hispanic or Latino"	"2186-2"	8073	51349114	15.72	14.83	14.50	15.16
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"Not Stated"	"NS"	30	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"Hispanic or Latino"	"2135-2"	1394	21150545	6.59	7.39	6.99	7.79
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"Not Hispanic or Latino"	"2186-2"	8574	51714203	16.58	15.73	15.39	16.07
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"Not Stated"	"NS"	33	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"Hispanic or Latino"	"2135-2"	1399	21443574	6.52	7.30	6.91	7.69
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"Not Hispanic or Latino"	"2186-2"	8385	52135857	16.08	15.20	14.86	15.53
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"Not Stated"	"NS"	48	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2013"	"2013"	"Hispanic or Latino"	"2135-2"	1501	21756918	6.90	7.61	7.21	8.00
+	"Census Region 4: West"	"CENS-R4"	"2013"	"2013"	"Not Hispanic or Latino"	"2186-2"	8767	52497505	16.70	15.72	15.38	16.05
+	"Census Region 4: West"	"CENS-R4"	"2013"	"2013"	"Not Stated"	"NS"	47	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"Hispanic or Latino"	"2135-2"	1599	22201191	7.20	7.87	7.47	8.26
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"Not Hispanic or Latino"	"2186-2"	8882	52986490	16.76	15.74	15.40	16.07
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"Not Stated"	"NS"	73	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"Hispanic or Latino"	"2135-2"	1736	22569712	7.69	8.26	7.86	8.66
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"Not Hispanic or Latino"	"2186-2"	9081	53474967	16.98	15.97	15.63	16.31
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"Not Stated"	"NS"	93	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"Hispanic or Latino"	"2135-2"	1800	22807020	7.89	8.34	7.95	8.73
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"Not Hispanic or Latino"	"2186-2"	9224	53849980	17.13	16.13	15.79	16.47
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"Not Stated"	"NS"	142	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"Hispanic or Latino"	"2135-2"	2072	23200739	8.93	9.41	8.99	9.82
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"Not Hispanic or Latino"	"2186-2"	9501	54209883	17.53	16.49	16.15	16.83
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"Not Stated"	"NS"	134	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Hispanic or Latino"	"2135-2"	2371	23457238	10.11	10.58	10.15	11.01
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Not Hispanic or Latino"	"2186-2"	9833	54536425	18.03	16.95	16.61	17.30
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Not Stated"	"NS"	133	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Hispanic or Latino"	"2135-2"	2983	23631999	12.62	12.92	12.45	13.39
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Not Hispanic or Latino"	"2186-2"	10571	54715269	19.32	18.28	17.92	18.64
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Not Stated"	"NS"	182	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Hispanic or Latino"	"2135-2"	4626	23810750	19.43	19.41	18.84	19.97
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Not Hispanic or Latino"	"2186-2"	13841	54844006	25.24	24.47	24.05	24.89
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Not Stated"	"NS"	239	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+"---"
+"Dataset: Multiple Cause of Death, 1999-2020"
+"Query Parameters:"
+"UCD - ICD-10 Codes: X40 (Accidental poisoning by and exposure to nonopioid analgesics, antipyretics and antirheumatics); X41"
+"(Accidental poisoning by and exposure to antiepileptic, sedative-hypnotic, antiparkinsonism and psychotropic drugs, not"
+"elsewhere classified); X42 (Accidental poisoning by and exposure to narcotics and psychodysleptics [hallucinogens], not"
+"elsewhere classified); X43 (Accidental poisoning by and exposure to other drugs acting on the autonomic nervous system); X44"
+"(Accidental poisoning by and exposure to other and unspecified drugs, medicaments and biological substances); X60 (Intentional"
+"self-poisoning by and exposure to nonopioid analgesics, antipyretics and antirheumatics); X61 (Intentional self-poisoning by and"
+"exposure to antiepileptic, sedative-hypnotic, antiparkinsonism and psychotropic drugs, not elsewhere classified); X62"
+"(Intentional self-poisoning by and exposure to narcotics and psychodysleptics [hallucinogens], not elsewhere classified); X63"
+"(Intentional self-poisoning by and exposure to other drugs acting on the autonomic nervous system); X64 (Intentional"
+"self-poisoning by and exposure to other and unspecified drugs, medicaments and biological substances); X85 (Assault by drugs,"
+"medicaments and biological substances); Y10 (Poisoning by and exposure to nonopioid analgesics, antipyretics and antirheumatics,"
+"undetermined intent); Y11 (Poisoning by and exposure to antiepileptic, sedative-hypnotic, antiparkinsonism and psychotropic"
+"drugs, not elsewhere classified, undetermined intent); Y12 (Poisoning by and exposure to narcotics and psychodysleptics"
+"[hallucinogens], not elsewhere classified, undetermined intent); Y13 (Poisoning by and exposure to other drugs acting on the"
+"autonomic nervous system, undetermined intent); Y14 (Poisoning by and exposure to other and unspecified drugs, medicaments and"
+"biological substances, undetermined intent)"
+"Group By: Census Region; Year; Hispanic Origin"
+"Show Totals: False"
+"Show Zero Values: False"
+"Show Suppressed: True"
+"Standard Population: 2000 U.S. Std. Population"
+"Calculate Rates Per: 100,000"
+"Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups)"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/mcd.html for more information."
+"---"
+"Query Date: Dec 5, 2026 2:55:10 PM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Mortality 1999-2020 on CDC WONDER Online Database, released in 2021. Data are from the Multiple Cause of Death Files,"
+"1999-2020, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative"
+"Program. Accessed at http://wonder.cdc.gov/mcd-icd10.html on Dec 5, 2026 2:55:10 PM"
+"---"
+Caveats:
+"1. As of April 3, 2017, the underlying cause of death has been revised for 125 deaths in 2014. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#2014-Revision."
+"2. Circumstances in Georgia for the years 2008 and 2009 have resulted in unusually high death counts for the ICD-10 cause of"
+"death code R99, ""Other ill-defined and unspecified causes of mortality."" Caution should be used in interpreting these data."
+"More information: http://wonder.cdc.gov/wonder/help/mcd.html#Georgia-Reporting-Anomalies."
+"3. Circumstances in New Jersey for the year 2009 have resulted in unusually high death counts for the ICD-10 cause of death code"
+"R99, ""Other ill-defined and unspecified causes of mortality"" and therefore unusually low death counts in other ICD-10 codes,"
+"most notably R95, ""Sudden Infant Death Syndrome"" and X40-X49, ""Unintentional poisoning."" Caution should be used in"
+"interpreting these data. More information: http://wonder.cdc.gov/wonder/help/mcd.html#New-Jersey-Reporting-Anomalies."
+"4. Circumstances in California resulted in unusually high death counts for the ICD-10 cause of death code R99, ""Other"
+"ill-defined and unspecified causes of mortality"" for deaths occurring in years 2000 and 2001. Caution should be used in"
+"interpreting these data. More information: http://wonder.cdc.gov/wonder/help/mcd.html#California-Reporting-Anomalies."
+"5. Death rates are flagged as Unreliable when the rate is calculated with a numerator of 20 or less. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#Unreliable."
+"6. The populations used to calculate standard age-adjusted rates are documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#2000 Standard Population."
+"7. The method used to calculate age-adjusted rates is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#Age-Adjusted Rates."
+"8. Deaths for persons of unknown age are included in counts and crude rates, but are not included in age-adjusted rates."
+"9. Deaths of persons with Hispanic origin ""Not Stated"" are included in ""All"" counts and rates, but are not distributed among"
+"Hispanic Origin groups, so are not included in the Hispanic Origin specific counts and rates. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#Not Stated."
+"10. Information included on the death certificate about the race and Hispanic ethnicity of the decedent is reported by the"
+"funeral director as provided by an informant, often the surviving next of kin, or, in the absence of an informant, on the basis"
+"of observation. Race and ethnicity information from the census is by self-report. To the extent that race and Hispanic origin"
+"are inconsistent between these two data sources, death rates will be biased. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#Racial Differences."
+"11. The method used to calculate 95% confidence intervals is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#Confidence-Intervals."
+"12. The population figures for year 2020 are bridged-race estimates of the July 1 resident population, from the Vintage 2020"
+"postcensal series released by NCHS on September 22, 2021. The population figures for year 2019 are bridged-race estimates of the"
+"July 1 resident population, from the Vintage 2019 postcensal series released by NCHS on July 9, 2020. The population figures for"
+"year 2018 are bridged-race estimates of the July 1 resident population, from the Vintage 2018 postcensal series released by NCHS"
+"on June 25, 2019. The population figures for year 2017 are bridged-race estimates of the July 1 resident population, from the"
+"Vintage 2017 postcensal series released by NCHS on June 27, 2018. The population figures for year 2016 are bridged-race"
+"estimates of the July 1 resident population, from the Vintage 2016 postcensal series released by NCHS on June 26, 2017. The"
+"population figures for year 2015 are bridged-race estimates of the July 1 resident population, from the Vintage 2015 postcensal"
+"series released by NCHS on June 28, 2016. The population figures for year 2014 are bridged-race estimates of the July 1 resident"
+"population, from the Vintage 2014 postcensal series released by NCHS on June 30, 2015. The population figures for year 2013 are"
+"bridged-race estimates of the July 1 resident population, from the Vintage 2013 postcensal series released by NCHS on June 26,"
+"2014. The population figures for year 2012 are bridged-race estimates of the July 1 resident population, from the Vintage 2012"
+"postcensal series released by NCHS on June 13, 2013. Population figures for 2011 are bridged-race estimates of the July 1"
+"resident population, from the county-level postcensal Vintage 2011 series released by NCHS on July 18, 2012. Population figures"
+"for 2010 are April 1 Census counts. The population figures for years 2001 - 2009, are bridged-race estimates of the July 1"
+"resident population, from the revised intercensal county-level 2000 - 2009 series released by NCHS on October 26, 2012."
+"Population figures for 2000 are April 1 Census counts. Population figures for 1999 are from the 1990-1999 intercensal series of"
+"July 1 estimates. Population figures for Infant Age Groups are the number of live births. <br/><b>Note:</b> Rates and population"
+"figures for years 2001 - 2009 differ slightly from previously published reports, due to use of the population estimates which"
+"were available at the time of release."
+"13. The population figures used in the calculation of death rates for the age group 'under 1 year' are the estimates of the"
+"resident population that is under one year of age. More information: http://wonder.cdc.gov/wonder/help/mcd.html#Age Group."
+"14. Changes to cause of death classification affect reporting trends. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#ICD-10 Changes."

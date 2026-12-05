@@ -125,7 +125,37 @@ by **State**, **Year**. Divided by `state/overdose_ucd_*` deaths, this is the
 share of overdose deaths naming at least one drug. Files:
 `state/specified_{d77,d157}.tsv`.
 
-**Total: 75 exports** (73 in the first round, 2 in the review round so far).
+## J. National rates by Hispanic origin — 2 exports
+
+Hispanic people of any race (age-adjusted rates do not add across races, so F
+cannot give them). D77 and D158, group by **Year**, **Hispanic Origin**,
+**ICD-10 Codes**, with Age Adjusted Rate; codes as in E. Files:
+`national/hispanic_{d77,d158}.tsv`.
+
+## K. Overdose by census region, race and Hispanic origin — 4 exports
+
+D77 and D158, underlying cause `overdose_cdc`, with Age Adjusted Rate; Section 2
+location set to **Census Region**. Group by **Census Region**, **Year**,
+**Race** (D77 bridged; D158 Single Race 6), **Hispanic Origin**; and separately
+by **Census Region**, **Year**, **Hispanic Origin** for Hispanic people of any
+race. Files: `national/region_race_{d77,d158}.tsv`,
+`national/region_hispanic_{d77,d158}.tsv`.
+
+## L. State × urban–rural class — 27 exports
+
+The county life cycle again, on units that leave no county out. Group by
+**State**, **2013 Urbanization** (NCHS's six classes, from large central metro
+to noncore). Crude rates only: WONDER gives no age-adjusted rates when results
+are grouped by urbanization. Causes `suicide`, `overdose`, `k70`; the nine
+windows and databases of A. Files: `urban/{cause}_{window}.tsv`.
+
+WONDER prints "Not Available" for every population grouped by urbanization
+after 2021 (under the 2013 and the 2023 classifications alike), so 2022–24
+takes its denominators from the Census county estimates: one more export maps
+each county to its 2013 class, D76, all causes, 2018–2020, group by **County**,
+**2013 Urbanization** (`urban/county_classes.tsv`, 3,141 counties).
+
+**Total: 109 exports** (73 in the first round, 36 in the review round, I–L).
 The machine-readable list is `queries.json`; `tools/wonder_runner.js` runs it.
 WONDER limits request rates: about 60 queries in 15 minutes from four tabs at
 once brought HTTP 429 on every request for over half an hour. Run one tab at a

@@ -2255,5 +2255,836 @@
    "T50.8"
   ],
   "aar": false
+ },
+ {
+  "file": "national/hispanic_d77.tsv",
+  "db": "D77",
+  "groupBy": [
+   "year",
+   "hispanic",
+   "icd"
+  ],
+  "years": [
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "X45",
+   "X60-X84",
+   "X85",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14",
+   "Y15",
+   "Y45",
+   "Y47",
+   "Y49",
+   "K70",
+   "K73",
+   "K74"
+  ],
+  "aar": true
+ },
+ {
+  "file": "national/hispanic_d158.tsv",
+  "db": "D158",
+  "groupBy": [
+   "year",
+   "hispanic",
+   "icd"
+  ],
+  "years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "X45",
+   "X60-X84",
+   "X85",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14",
+   "Y15",
+   "Y45",
+   "Y47",
+   "Y49",
+   "K70",
+   "K73",
+   "K74"
+  ],
+  "aar": true
+ },
+ {
+  "file": "national/region_race_d77.tsv",
+  "db": "D77",
+  "groupBy": [
+   "region",
+   "year",
+   "race",
+   "hispanic"
+  ],
+  "years": [
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "X60",
+   "X61",
+   "X62",
+   "X63",
+   "X64",
+   "X85",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14"
+  ],
+  "aar": true
+ },
+ {
+  "file": "national/region_hispanic_d77.tsv",
+  "db": "D77",
+  "groupBy": [
+   "region",
+   "year",
+   "hispanic"
+  ],
+  "years": [
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "X60",
+   "X61",
+   "X62",
+   "X63",
+   "X64",
+   "X85",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14"
+  ],
+  "aar": true
+ },
+ {
+  "file": "national/region_race_d158.tsv",
+  "db": "D158",
+  "groupBy": [
+   "region",
+   "year",
+   "race",
+   "hispanic"
+  ],
+  "years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "X60",
+   "X61",
+   "X62",
+   "X63",
+   "X64",
+   "X85",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14"
+  ],
+  "aar": true
+ },
+ {
+  "file": "national/region_hispanic_d158.tsv",
+  "db": "D158",
+  "groupBy": [
+   "region",
+   "year",
+   "hispanic"
+  ],
+  "years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "X60",
+   "X61",
+   "X62",
+   "X63",
+   "X64",
+   "X85",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14"
+  ],
+  "aar": true
+ },
+ {
+  "file": "urban/suicide_1999-2000.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   1999,
+   2000
+  ],
+  "ucd": [
+   "X60-X84"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/overdose_1999-2000.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   1999,
+   2000
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/k70_1999-2000.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   1999,
+   2000
+  ],
+  "ucd": [
+   "K70"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/suicide_2001-2003.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2001,
+   2002,
+   2003
+  ],
+  "ucd": [
+   "X60-X84"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/overdose_2001-2003.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2001,
+   2002,
+   2003
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/k70_2001-2003.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2001,
+   2002,
+   2003
+  ],
+  "ucd": [
+   "K70"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/suicide_2004-2006.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2004,
+   2005,
+   2006
+  ],
+  "ucd": [
+   "X60-X84"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/overdose_2004-2006.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2004,
+   2005,
+   2006
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/k70_2004-2006.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2004,
+   2005,
+   2006
+  ],
+  "ucd": [
+   "K70"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/suicide_2007-2009.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2007,
+   2008,
+   2009
+  ],
+  "ucd": [
+   "X60-X84"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/overdose_2007-2009.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2007,
+   2008,
+   2009
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/k70_2007-2009.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2007,
+   2008,
+   2009
+  ],
+  "ucd": [
+   "K70"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/suicide_2010-2012.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2010,
+   2011,
+   2012
+  ],
+  "ucd": [
+   "X60-X84"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/overdose_2010-2012.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2010,
+   2011,
+   2012
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/k70_2010-2012.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2010,
+   2011,
+   2012
+  ],
+  "ucd": [
+   "K70"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/suicide_2013-2015.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2013,
+   2014,
+   2015
+  ],
+  "ucd": [
+   "X60-X84"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/overdose_2013-2015.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2013,
+   2014,
+   2015
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/k70_2013-2015.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2013,
+   2014,
+   2015
+  ],
+  "ucd": [
+   "K70"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/suicide_2016-2018.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2016,
+   2017,
+   2018
+  ],
+  "ucd": [
+   "X60-X84"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/overdose_2016-2018.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2016,
+   2017,
+   2018
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/k70_2016-2018.tsv",
+  "db": "D76",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2016,
+   2017,
+   2018
+  ],
+  "ucd": [
+   "K70"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/suicide_2019-2021.tsv",
+  "db": "D158",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2019,
+   2020,
+   2021
+  ],
+  "ucd": [
+   "X60-X84"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/overdose_2019-2021.tsv",
+  "db": "D158",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2019,
+   2020,
+   2021
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/k70_2019-2021.tsv",
+  "db": "D158",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2019,
+   2020,
+   2021
+  ],
+  "ucd": [
+   "K70"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/suicide_2022-2024.tsv",
+  "db": "D158",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2022,
+   2023,
+   2024
+  ],
+  "ucd": [
+   "X60-X84"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/overdose_2022-2024.tsv",
+  "db": "D158",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2022,
+   2023,
+   2024
+  ],
+  "ucd": [
+   "X40",
+   "X41",
+   "X42",
+   "X43",
+   "X44",
+   "Y10",
+   "Y11",
+   "Y12",
+   "Y13",
+   "Y14"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/k70_2022-2024.tsv",
+  "db": "D158",
+  "groupBy": [
+   "state",
+   "urbanization"
+  ],
+  "years": [
+   2022,
+   2023,
+   2024
+  ],
+  "ucd": [
+   "K70"
+  ],
+  "aar": false
+ },
+ {
+  "file": "urban/county_classes.tsv",
+  "db": "D76",
+  "groupBy": [
+   "county",
+   "urbanization"
+  ],
+  "years": [
+   2018,
+   2019,
+   2020
+  ],
+  "ucd": [
+   "*All*"
+  ],
+  "aar": false
  }
 ]

@@ -1,0 +1,577 @@
+region,year,group,deaths,population,aar,suppressed
+Midwest,1999,Hispanic,114.0,2940681.0,4.56,False
+Midwest,2000,Hispanic,108.0,3124532.0,3.88,False
+Midwest,2001,Hispanic,124.0,3324145.0,4.22,False
+Midwest,2002,Hispanic,132.0,3477052.0,4.24,False
+Midwest,2003,Hispanic,119.0,3626957.0,3.59,False
+Midwest,2004,Hispanic,147.0,3772068.0,5.03,False
+Midwest,2005,Hispanic,184.0,3924212.0,5.17,False
+Midwest,2006,Hispanic,193.0,4083219.0,5.1,False
+Midwest,2007,Hispanic,191.0,4240332.0,4.95,False
+Midwest,2008,Hispanic,205.0,4397421.0,5.08,False
+Midwest,2009,Hispanic,205.0,4548328.0,5.18,False
+Midwest,2010,Hispanic,245.0,4661678.0,5.99,False
+Midwest,2011,Hispanic,260.0,4809029.0,5.98,False
+Midwest,2012,Hispanic,296.0,4895277.0,6.67,False
+Midwest,2013,Hispanic,339.0,4994265.0,7.4,False
+Midwest,2014,Hispanic,318.0,5102755.0,6.82,False
+Midwest,2015,Hispanic,373.0,5201956.0,7.59,False
+Midwest,2016,Hispanic,552.0,5259995.0,11.18,False
+Midwest,2017,Hispanic,678.0,5389879.0,13.43,False
+Midwest,2018,Hispanic,608.0,5473196.0,11.85,False
+Midwest,2019,Hispanic,685.0,5548099.0,13.13,False
+Midwest,2020,Hispanic,1023.0,5642570.0,19.26,False
+Midwest,2021,Hispanic,1173.0,5838927.0,20.96,False
+Midwest,2022,Hispanic,1272.0,5959977.0,22.32,False
+Midwest,2023,Hispanic,1276.0,6319897.0,21.28,False
+Midwest,2024,Hispanic,857.0,6615228.0,13.74,False
+Midwest,1999,NH American Indian or Alaska Native,20.0,398191.0,5.18,False
+Midwest,2000,NH American Indian or Alaska Native,21.0,416519.0,5.26,False
+Midwest,2001,NH American Indian or Alaska Native,26.0,418032.0,6.71,False
+Midwest,2002,NH American Indian or Alaska Native,39.0,421684.0,9.34,False
+Midwest,2003,NH American Indian or Alaska Native,45.0,425389.0,10.87,False
+Midwest,2004,NH American Indian or Alaska Native,46.0,430066.0,11.0,False
+Midwest,2005,NH American Indian or Alaska Native,63.0,433808.0,14.87,False
+Midwest,2006,NH American Indian or Alaska Native,54.0,438014.0,13.2,False
+Midwest,2007,NH American Indian or Alaska Native,73.0,442279.0,16.79,False
+Midwest,2008,NH American Indian or Alaska Native,64.0,446518.0,15.06,False
+Midwest,2009,NH American Indian or Alaska Native,78.0,450563.0,18.4,False
+Midwest,2010,NH American Indian or Alaska Native,77.0,454125.0,17.09,False
+Midwest,2011,NH American Indian or Alaska Native,92.0,458220.0,21.72,False
+Midwest,2012,NH American Indian or Alaska Native,95.0,462070.0,21.72,False
+Midwest,2013,NH American Indian or Alaska Native,95.0,466269.0,21.57,False
+Midwest,2014,NH American Indian or Alaska Native,110.0,469863.0,25.23,False
+Midwest,2015,NH American Indian or Alaska Native,134.0,473650.0,30.33,False
+Midwest,2016,NH American Indian or Alaska Native,144.0,476897.0,31.7,False
+Midwest,2017,NH American Indian or Alaska Native,189.0,479894.0,41.4,False
+Midwest,2018,NH American Indian or Alaska Native,133.0,413754.0,33.57,False
+Midwest,2019,NH American Indian or Alaska Native,177.0,416965.0,44.51,False
+Midwest,2020,NH American Indian or Alaska Native,234.0,413436.0,59.11,False
+Midwest,2021,NH American Indian or Alaska Native,284.0,419591.0,71.03,False
+Midwest,2022,NH American Indian or Alaska Native,344.0,411459.0,86.77,False
+Midwest,2023,NH American Indian or Alaska Native,309.0,412112.0,77.69,False
+Midwest,2024,NH American Indian or Alaska Native,215.0,413682.0,53.77,False
+Midwest,2018,NH Asian,64.0,2348566.0,2.51,False
+Midwest,2019,NH Asian,72.0,2364413.0,2.78,False
+Midwest,2020,NH Asian,110.0,2418109.0,4.13,False
+Midwest,2021,NH Asian,118.0,2459041.0,4.46,False
+Midwest,2022,NH Asian,128.0,2520935.0,4.58,False
+Midwest,2023,NH Asian,125.0,2551475.0,4.65,False
+Midwest,2024,NH Asian,106.0,2787963.0,3.64,False
+Midwest,1999,NH Asian or Pacific Islander,11.0,1230261.0,,False
+Midwest,2000,NH Asian or Pacific Islander,,1294728.0,,True
+Midwest,2001,NH Asian or Pacific Islander,16.0,1371524.0,,False
+Midwest,2002,NH Asian or Pacific Islander,,1433441.0,,True
+Midwest,2003,NH Asian or Pacific Islander,19.0,1494850.0,,False
+Midwest,2004,NH Asian or Pacific Islander,13.0,1552023.0,,False
+Midwest,2005,NH Asian or Pacific Islander,20.0,1608991.0,1.18,False
+Midwest,2006,NH Asian or Pacific Islander,22.0,1666298.0,1.25,False
+Midwest,2007,NH Asian or Pacific Islander,19.0,1723083.0,,False
+Midwest,2008,NH Asian or Pacific Islander,19.0,1775728.0,,False
+Midwest,2009,NH Asian or Pacific Islander,28.0,1828298.0,1.55,False
+Midwest,2010,NH Asian or Pacific Islander,28.0,1867146.0,1.43,False
+Midwest,2011,NH Asian or Pacific Islander,33.0,1925347.0,1.63,False
+Midwest,2012,NH Asian or Pacific Islander,39.0,1998189.0,1.93,False
+Midwest,2013,NH Asian or Pacific Islander,42.0,2076530.0,1.85,False
+Midwest,2014,NH Asian or Pacific Islander,41.0,2182629.0,1.82,False
+Midwest,2015,NH Asian or Pacific Islander,49.0,2281071.0,1.97,False
+Midwest,2016,NH Asian or Pacific Islander,70.0,2334054.0,2.82,False
+Midwest,2017,NH Asian or Pacific Islander,85.0,2429619.0,3.26,False
+Midwest,1999,NH Black or African American,585.0,6593022.0,9.81,False
+Midwest,2000,NH Black or African American,604.0,6660659.0,10.07,False
+Midwest,2001,NH Black or African American,621.0,6748636.0,10.19,False
+Midwest,2002,NH Black or African American,653.0,6807444.0,10.56,False
+Midwest,2003,NH Black or African American,621.0,6863312.0,9.98,False
+Midwest,2004,NH Black or African American,729.0,6918778.0,11.59,False
+Midwest,2005,NH Black or African American,753.0,6969812.0,11.75,False
+Midwest,2006,NH Black or African American,1017.0,7032947.0,15.63,False
+Midwest,2007,NH Black or African American,869.0,7089727.0,13.16,False
+Midwest,2008,NH Black or African American,819.0,7140970.0,12.34,False
+Midwest,2009,NH Black or African American,822.0,7191263.0,12.19,False
+Midwest,2010,NH Black or African American,773.0,7233428.0,11.21,False
+Midwest,2011,NH Black or African American,869.0,7284089.0,12.64,False
+Midwest,2012,NH Black or African American,868.0,7326684.0,12.45,False
+Midwest,2013,NH Black or African American,1040.0,7371889.0,14.72,False
+Midwest,2014,NH Black or African American,1170.0,7428471.0,16.39,False
+Midwest,2015,NH Black or African American,1302.0,7477459.0,18.18,False
+Midwest,2016,NH Black or African American,1909.0,7516262.0,26.54,False
+Midwest,2017,NH Black or African American,2512.0,7585399.0,34.7,False
+Midwest,2018,NH Black or African American,2526.0,7149981.0,35.29,False
+Midwest,2019,NH Black or African American,2931.0,7180508.0,40.93,False
+Midwest,2020,NH Black or African American,3940.0,7207349.0,54.95,False
+Midwest,2021,NH Black or African American,4886.0,7297033.0,66.63,False
+Midwest,2022,NH Black or African American,5106.0,7299115.0,69.53,False
+Midwest,2023,NH Black or African American,5010.0,7314127.0,67.83,False
+Midwest,2024,NH Black or African American,3309.0,7429713.0,43.82,False
+Midwest,2018,NH More than one race,119.0,1360011.0,13.22,False
+Midwest,2019,NH More than one race,139.0,1388961.0,15.09,False
+Midwest,2020,NH More than one race,179.0,1445729.0,16.4,False
+Midwest,2021,NH More than one race,218.0,1494627.0,21.27,False
+Midwest,2022,NH More than one race,245.0,1531943.0,21.37,False
+Midwest,2023,NH More than one race,214.0,1566194.0,19.38,False
+Midwest,2024,NH More than one race,156.0,1618395.0,14.02,False
+Midwest,2018,NH Native Hawaiian or Other Pacific Islander,,34834.0,,True
+Midwest,2019,NH Native Hawaiian or Other Pacific Islander,,36648.0,,True
+Midwest,2020,NH Native Hawaiian or Other Pacific Islander,,38842.0,,True
+Midwest,2021,NH Native Hawaiian or Other Pacific Islander,10.0,41035.0,,False
+Midwest,2022,NH Native Hawaiian or Other Pacific Islander,,43918.0,,True
+Midwest,2023,NH Native Hawaiian or Other Pacific Islander,,47140.0,,True
+Midwest,2024,NH Native Hawaiian or Other Pacific Islander,,52057.0,,True
+Midwest,1999,NH White,2031.0,52937906.0,3.79,False
+Midwest,2000,NH White,2391.0,52896338.0,4.48,False
+Midwest,2001,NH White,2861.0,52914194.0,5.37,False
+Midwest,2002,NH White,3430.0,52878672.0,6.46,False
+Midwest,2003,NH White,3526.0,52866446.0,6.65,False
+Midwest,2004,NH White,4324.0,52859370.0,8.19,False
+Midwest,2005,NH White,4797.0,52815049.0,9.11,False
+Midwest,2006,NH White,5725.0,52808077.0,10.92,False
+Midwest,2007,NH White,5927.0,52798268.0,11.24,False
+Midwest,2008,NH White,6405.0,52763298.0,12.21,False
+Midwest,2009,NH White,6400.0,52729985.0,12.21,False
+Midwest,2010,NH White,7038.0,52710624.0,13.42,False
+Midwest,2011,NH White,7417.0,52682150.0,14.26,False
+Midwest,2012,NH White,7647.0,52634077.0,14.89,False
+Midwest,2013,NH White,8191.0,52638937.0,15.88,False
+Midwest,2014,NH White,8975.0,52561390.0,17.63,False
+Midwest,2015,NH White,9863.0,52473267.0,19.52,False
+Midwest,2016,NH White,11871.0,52354221.0,23.9,False
+Midwest,2017,NH White,13128.0,52294560.0,26.57,False
+Midwest,2018,NH White,11633.0,51528402.0,23.93,False
+Midwest,2019,NH White,11700.0,51393410.0,24.02,False
+Midwest,2020,NH White,14049.0,51150709.0,29.35,False
+Midwest,2021,NH White,15153.0,51291190.0,31.21,False
+Midwest,2022,NH White,14417.0,51020248.0,29.78,False
+Midwest,2023,NH White,12815.0,50698338.0,26.39,False
+Midwest,2024,NH White,9538.0,50679546.0,19.32,False
+Northeast,1999,Hispanic,343.0,5116937.0,6.89,False
+Northeast,2000,Hispanic,354.0,5254087.0,6.86,False
+Northeast,2001,Hispanic,396.0,5477181.0,7.33,False
+Northeast,2002,Hispanic,369.0,5646427.0,6.85,False
+Northeast,2003,Hispanic,441.0,5809159.0,7.93,False
+Northeast,2004,Hispanic,356.0,5957202.0,6.41,False
+Northeast,2005,Hispanic,447.0,6098818.0,7.69,False
+Northeast,2006,Hispanic,499.0,6254250.0,8.37,False
+Northeast,2007,Hispanic,451.0,6426323.0,7.37,False
+Northeast,2008,Hispanic,454.0,6623445.0,7.31,False
+Northeast,2009,Hispanic,387.0,6834231.0,6.07,False
+Northeast,2010,Hispanic,405.0,6991969.0,6.17,False
+Northeast,2011,Hispanic,473.0,7192169.0,6.74,False
+Northeast,2012,Hispanic,570.0,7367346.0,8.0,False
+Northeast,2013,Hispanic,674.0,7544644.0,9.27,False
+Northeast,2014,Hispanic,717.0,7736058.0,9.52,False
+Northeast,2015,Hispanic,966.0,7904498.0,12.49,False
+Northeast,2016,Hispanic,1400.0,8014795.0,17.79,False
+Northeast,2017,Hispanic,1644.0,8232878.0,20.43,False
+Northeast,2018,Hispanic,1766.0,8263053.0,21.9,False
+Northeast,2019,Hispanic,1963.0,8327566.0,24.03,False
+Northeast,2020,Hispanic,2337.0,8399080.0,28.35,False
+Northeast,2021,Hispanic,2889.0,8769071.0,33.53,False
+Northeast,2022,Hispanic,3180.0,8884297.0,36.5,False
+Northeast,2023,Hispanic,3115.0,9063947.0,35.09,False
+Northeast,2024,Hispanic,2185.0,9522937.0,23.73,False
+Northeast,1999,NH American Indian or Alaska Native,,140992.0,,True
+Northeast,2000,NH American Indian or Alaska Native,,147011.0,,True
+Northeast,2001,NH American Indian or Alaska Native,,146940.0,,True
+Northeast,2002,NH American Indian or Alaska Native,,148217.0,,True
+Northeast,2003,NH American Indian or Alaska Native,10.0,149377.0,,False
+Northeast,2004,NH American Indian or Alaska Native,,149759.0,,True
+Northeast,2005,NH American Indian or Alaska Native,,150256.0,,True
+Northeast,2006,NH American Indian or Alaska Native,16.0,150642.0,,False
+Northeast,2007,NH American Indian or Alaska Native,11.0,150829.0,,False
+Northeast,2008,NH American Indian or Alaska Native,14.0,151766.0,,False
+Northeast,2009,NH American Indian or Alaska Native,11.0,152774.0,,False
+Northeast,2010,NH American Indian or Alaska Native,12.0,152773.0,,False
+Northeast,2011,NH American Indian or Alaska Native,17.0,154448.0,,False
+Northeast,2012,NH American Indian or Alaska Native,13.0,154746.0,,False
+Northeast,2013,NH American Indian or Alaska Native,13.0,156312.0,,False
+Northeast,2014,NH American Indian or Alaska Native,23.0,157357.0,15.39,False
+Northeast,2015,NH American Indian or Alaska Native,25.0,157831.0,15.76,False
+Northeast,2016,NH American Indian or Alaska Native,45.0,157420.0,29.28,False
+Northeast,2017,NH American Indian or Alaska Native,40.0,157834.0,25.9,False
+Northeast,2018,NH American Indian or Alaska Native,37.0,126621.0,29.69,False
+Northeast,2019,NH American Indian or Alaska Native,50.0,127236.0,41.21,False
+Northeast,2020,NH American Indian or Alaska Native,47.0,128716.0,39.45,False
+Northeast,2021,NH American Indian or Alaska Native,61.0,133051.0,47.39,False
+Northeast,2022,NH American Indian or Alaska Native,66.0,131570.0,53.65,False
+Northeast,2023,NH American Indian or Alaska Native,61.0,131330.0,48.39,False
+Northeast,2024,NH American Indian or Alaska Native,39.0,132424.0,30.16,False
+Northeast,2018,NH Asian,126.0,3807421.0,3.07,False
+Northeast,2019,NH Asian,144.0,3824452.0,3.51,False
+Northeast,2020,NH Asian,159.0,3902741.0,3.84,False
+Northeast,2021,NH Asian,189.0,4048264.0,4.45,False
+Northeast,2022,NH Asian,207.0,4155767.0,4.62,False
+Northeast,2023,NH Asian,180.0,4198002.0,4.06,False
+Northeast,2024,NH Asian,176.0,4463106.0,3.74,False
+Northeast,1999,NH Asian or Pacific Islander,16.0,2180534.0,,False
+Northeast,2000,NH Asian or Pacific Islander,24.0,2266090.0,0.94,False
+Northeast,2001,NH Asian or Pacific Islander,25.0,2399278.0,0.89,False
+Northeast,2002,NH Asian or Pacific Islander,15.0,2505239.0,,False
+Northeast,2003,NH Asian or Pacific Islander,23.0,2603327.0,0.82,False
+Northeast,2004,NH Asian or Pacific Islander,28.0,2691990.0,0.98,False
+Northeast,2005,NH Asian or Pacific Islander,33.0,2781931.0,1.14,False
+Northeast,2006,NH Asian or Pacific Islander,37.0,2870051.0,1.22,False
+Northeast,2007,NH Asian or Pacific Islander,41.0,2963535.0,1.31,False
+Northeast,2008,NH Asian or Pacific Islander,30.0,3063816.0,0.97,False
+Northeast,2009,NH Asian or Pacific Islander,28.0,3160462.0,0.91,False
+Northeast,2010,NH Asian or Pacific Islander,30.0,3229666.0,0.94,False
+Northeast,2011,NH Asian or Pacific Islander,48.0,3316375.0,1.41,False
+Northeast,2012,NH Asian or Pacific Islander,62.0,3437292.0,1.7,False
+Northeast,2013,NH Asian or Pacific Islander,57.0,3541851.0,1.48,False
+Northeast,2014,NH Asian or Pacific Islander,73.0,3694316.0,1.84,False
+Northeast,2015,NH Asian or Pacific Islander,82.0,3823153.0,1.95,False
+Northeast,2016,NH Asian or Pacific Islander,122.0,3868678.0,2.84,False
+Northeast,2017,NH Asian or Pacific Islander,142.0,4002822.0,3.22,False
+Northeast,1999,NH Black or African American,551.0,6022819.0,9.62,False
+Northeast,2000,NH Black or African American,540.0,6085686.0,9.28,False
+Northeast,2001,NH Black or African American,591.0,6136199.0,10.06,False
+Northeast,2002,NH Black or African American,588.0,6175356.0,9.89,False
+Northeast,2003,NH Black or African American,599.0,6208320.0,10.03,False
+Northeast,2004,NH Black or African American,527.0,6226652.0,8.78,False
+Northeast,2005,NH Black or African American,703.0,6238309.0,11.55,False
+Northeast,2006,NH Black or African American,799.0,6254608.0,13.1,False
+Northeast,2007,NH Black or African American,689.0,6273908.0,11.07,False
+Northeast,2008,NH Black or African American,593.0,6309939.0,9.44,False
+Northeast,2009,NH Black or African American,536.0,6358893.0,8.44,False
+Northeast,2010,NH Black or African American,575.0,6397212.0,8.91,False
+Northeast,2011,NH Black or African American,645.0,6446306.0,9.81,False
+Northeast,2012,NH Black or African American,689.0,6494158.0,10.52,False
+Northeast,2013,NH Black or African American,750.0,6542240.0,11.13,False
+Northeast,2014,NH Black or African American,779.0,6611367.0,11.5,False
+Northeast,2015,NH Black or African American,938.0,6649326.0,13.74,False
+Northeast,2016,NH Black or African American,1461.0,6660075.0,21.29,False
+Northeast,2017,NH Black or African American,1872.0,6714058.0,26.84,False
+Northeast,2018,NH Black or African American,1855.0,6349059.0,27.33,False
+Northeast,2019,NH Black or African American,2121.0,6346284.0,31.43,False
+Northeast,2020,NH Black or African American,2950.0,6330854.0,43.72,False
+Northeast,2021,NH Black or African American,3607.0,6507581.0,50.99,False
+Northeast,2022,NH Black or African American,4144.0,6487433.0,59.09,False
+Northeast,2023,NH Black or African American,4215.0,6471480.0,59.76,False
+Northeast,2024,NH Black or African American,2695.0,6594257.0,36.81,False
+Northeast,2018,NH More than one race,85.0,965418.0,11.42,False
+Northeast,2019,NH More than one race,70.0,983874.0,8.77,False
+Northeast,2020,NH More than one race,118.0,1012030.0,14.98,False
+Northeast,2021,NH More than one race,127.0,1058524.0,15.51,False
+Northeast,2022,NH More than one race,149.0,1080556.0,17.88,False
+Northeast,2023,NH More than one race,153.0,1102371.0,18.2,False
+Northeast,2024,NH More than one race,89.0,1142492.0,9.96,False
+Northeast,2018,NH Native Hawaiian or Other Pacific Islander,,21885.0,,True
+Northeast,2019,NH Native Hawaiian or Other Pacific Islander,,21971.0,,True
+Northeast,2020,NH Native Hawaiian or Other Pacific Islander,,22646.0,,True
+Northeast,2021,NH Native Hawaiian or Other Pacific Islander,,23208.0,,True
+Northeast,2022,NH Native Hawaiian or Other Pacific Islander,,23492.0,,True
+Northeast,2023,NH Native Hawaiian or Other Pacific Islander,,24063.0,,True
+Northeast,2024,NH Native Hawaiian or Other Pacific Islander,,24967.0,,True
+Northeast,1999,NH White,2531.0,39882493.0,6.27,False
+Northeast,2000,NH White,2576.0,39841504.0,6.42,False
+Northeast,2001,NH White,2965.0,39755924.0,7.41,False
+Northeast,2002,NH White,3250.0,39668676.0,8.23,False
+Northeast,2003,NH White,3537.0,39564270.0,9.0,False
+Northeast,2004,NH White,3434.0,39397930.0,8.81,False
+Northeast,2005,NH White,3748.0,39181916.0,9.64,False
+Northeast,2006,NH White,4722.0,38993108.0,12.22,False
+Northeast,2007,NH White,4863.0,38838767.0,12.56,False
+Northeast,2008,NH White,4837.0,38726960.0,12.51,False
+Northeast,2009,NH White,4548.0,38626741.0,11.78,False
+Northeast,2010,NH White,4909.0,38545620.0,12.83,False
+Northeast,2011,NH White,5904.0,38412300.0,15.51,False
+Northeast,2012,NH White,6154.0,38307549.0,16.32,False
+Northeast,2013,NH White,6838.0,38158026.0,18.21,False
+Northeast,2014,NH White,7416.0,37953235.0,20.14,False
+Northeast,2015,NH White,8944.0,37749083.0,24.77,False
+Northeast,2016,NH White,11631.0,37508542.0,32.84,False
+Northeast,2017,NH White,12729.0,37362989.0,36.43,False
+Northeast,2018,NH White,11579.0,36577622.0,33.83,False
+Northeast,2019,NH White,10979.0,36351420.0,32.02,False
+Northeast,2020,NH White,12360.0,36053802.0,36.55,False
+Northeast,2021,NH White,13188.0,36620139.0,37.58,False
+Northeast,2022,NH White,12526.0,36277291.0,35.74,False
+Northeast,2023,NH White,11233.0,35992324.0,31.91,False
+Northeast,2024,NH White,8214.0,35952752.0,23.1,False
+South,1999,Hispanic,290.0,11016492.0,2.72,False
+South,2000,Hispanic,252.0,11586696.0,2.34,False
+South,2001,Hispanic,375.0,12323309.0,3.23,False
+South,2002,Hispanic,420.0,12940521.0,3.48,False
+South,2003,Hispanic,446.0,13544033.0,3.5,False
+South,2004,Hispanic,477.0,14191375.0,3.53,False
+South,2005,Hispanic,557.0,14893931.0,3.95,False
+South,2006,Hispanic,658.0,15636592.0,4.46,False
+South,2007,Hispanic,611.0,16379342.0,3.89,False
+South,2008,Hispanic,658.0,17077990.0,4.09,False
+South,2009,Hispanic,715.0,17741089.0,4.26,False
+South,2010,Hispanic,704.0,18227508.0,4.04,False
+South,2011,Hispanic,814.0,18893534.0,4.54,False
+South,2012,Hispanic,790.0,19321511.0,4.4,False
+South,2013,Hispanic,831.0,19775543.0,4.45,False
+South,2014,Hispanic,870.0,20347535.0,4.46,False
+South,2015,Hispanic,1042.0,20916627.0,5.17,False
+South,2016,Hispanic,1478.0,21388477.0,7.08,False
+South,2017,Hispanic,1594.0,22123233.0,7.38,False
+South,2018,Hispanic,1587.0,22678259.0,7.18,False
+South,2019,Hispanic,1842.0,23064573.0,8.17,False
+South,2020,Hispanic,2620.0,23460479.0,11.35,False
+South,2021,Hispanic,3237.0,23914911.0,13.71,False
+South,2022,Hispanic,3712.0,24556209.0,15.33,False
+South,2023,Hispanic,3757.0,25499467.0,14.94,False
+South,2024,Hispanic,2902.0,26952517.0,10.98,False
+South,1999,NH American Indian or Alaska Native,19.0,682233.0,,False
+South,2000,NH American Indian or Alaska Native,21.0,715227.0,3.17,False
+South,2001,NH American Indian or Alaska Native,37.0,723353.0,5.43,False
+South,2002,NH American Indian or Alaska Native,34.0,734779.0,4.62,False
+South,2003,NH American Indian or Alaska Native,49.0,745890.0,6.65,False
+South,2004,NH American Indian or Alaska Native,68.0,758226.0,9.03,False
+South,2005,NH American Indian or Alaska Native,79.0,770538.0,10.56,False
+South,2006,NH American Indian or Alaska Native,106.0,783284.0,13.63,False
+South,2007,NH American Indian or Alaska Native,96.0,796586.0,12.47,False
+South,2008,NH American Indian or Alaska Native,101.0,809902.0,12.55,False
+South,2009,NH American Indian or Alaska Native,124.0,823065.0,15.4,False
+South,2010,NH American Indian or Alaska Native,121.0,832915.0,14.69,False
+South,2011,NH American Indian or Alaska Native,118.0,845744.0,13.78,False
+South,2012,NH American Indian or Alaska Native,133.0,853758.0,15.63,False
+South,2013,NH American Indian or Alaska Native,128.0,862617.0,15.32,False
+South,2014,NH American Indian or Alaska Native,141.0,872493.0,16.49,False
+South,2015,NH American Indian or Alaska Native,136.0,882031.0,15.47,False
+South,2016,NH American Indian or Alaska Native,185.0,888616.0,21.12,False
+South,2017,NH American Indian or Alaska Native,146.0,895960.0,16.82,False
+South,2018,NH American Indian or Alaska Native,177.0,803219.0,22.43,False
+South,2019,NH American Indian or Alaska Native,161.0,810628.0,20.12,False
+South,2020,NH American Indian or Alaska Native,246.0,817740.0,30.89,False
+South,2021,NH American Indian or Alaska Native,323.0,825271.0,39.67,False
+South,2022,NH American Indian or Alaska Native,358.0,816453.0,45.48,False
+South,2023,NH American Indian or Alaska Native,333.0,819273.0,42.31,False
+South,2024,NH American Indian or Alaska Native,251.0,825840.0,31.75,False
+South,2018,NH Asian,133.0,4467367.0,2.68,False
+South,2019,NH Asian,137.0,4523004.0,2.78,False
+South,2020,NH Asian,213.0,4694418.0,4.33,False
+South,2021,NH Asian,190.0,4781986.0,3.79,False
+South,2022,NH Asian,226.0,5015677.0,4.28,False
+South,2023,NH Asian,234.0,5200199.0,4.25,False
+South,2024,NH Asian,213.0,5645164.0,3.58,False
+South,1999,NH Asian or Pacific Islander,16.0,1983868.0,,False
+South,2000,NH Asian or Pacific Islander,25.0,2097613.0,1.08,False
+South,2001,NH Asian or Pacific Islander,23.0,2254940.0,1.06,False
+South,2002,NH Asian or Pacific Islander,29.0,2388215.0,1.14,False
+South,2003,NH Asian or Pacific Islander,28.0,2518743.0,1.06,False
+South,2004,NH Asian or Pacific Islander,34.0,2658321.0,1.48,False
+South,2005,NH Asian or Pacific Islander,45.0,2805842.0,1.71,False
+South,2006,NH Asian or Pacific Islander,53.0,2957557.0,1.79,False
+South,2007,NH Asian or Pacific Islander,45.0,3106025.0,1.35,False
+South,2008,NH Asian or Pacific Islander,44.0,3249858.0,1.38,False
+South,2009,NH Asian or Pacific Islander,57.0,3387704.0,1.7,False
+South,2010,NH Asian or Pacific Islander,49.0,3491722.0,1.48,False
+South,2011,NH Asian or Pacific Islander,76.0,3631217.0,1.99,False
+South,2012,NH Asian or Pacific Islander,72.0,3803914.0,1.76,False
+South,2013,NH Asian or Pacific Islander,77.0,3966437.0,1.9,False
+South,2014,NH Asian or Pacific Islander,84.0,4177730.0,1.86,False
+South,2015,NH Asian or Pacific Islander,106.0,4385432.0,2.28,False
+South,2016,NH Asian or Pacific Islander,129.0,4499339.0,2.65,False
+South,2017,NH Asian or Pacific Islander,142.0,4697035.0,2.76,False
+South,1999,NH Black or African American,922.0,18937520.0,5.19,False
+South,2000,NH Black or African American,945.0,19136085.0,5.24,False
+South,2001,NH Black or African American,1068.0,19489521.0,5.83,False
+South,2002,NH Black or African American,1074.0,19764935.0,5.74,False
+South,2003,NH Black or African American,1191.0,20021129.0,6.27,False
+South,2004,NH Black or African American,1194.0,20336939.0,6.17,False
+South,2005,NH Black or African American,1315.0,20660953.0,6.64,False
+South,2006,NH Black or African American,1552.0,20985564.0,7.66,False
+South,2007,NH Black or African American,1461.0,21339109.0,7.07,False
+South,2008,NH Black or African American,1213.0,21674561.0,5.71,False
+South,2009,NH Black or African American,1317.0,21982949.0,6.1,False
+South,2010,NH Black or African American,1250.0,22206716.0,5.69,False
+South,2011,NH Black or African American,1353.0,22545354.0,6.08,False
+South,2012,NH Black or African American,1419.0,22851459.0,6.28,False
+South,2013,NH Black or African American,1577.0,23119354.0,6.88,False
+South,2014,NH Black or African American,1774.0,23439889.0,7.65,False
+South,2015,NH Black or African American,2168.0,23753923.0,9.18,False
+South,2016,NH Black or African American,3159.0,24038627.0,13.09,False
+South,2017,NH Black or African American,3671.0,24342680.0,14.98,False
+South,2018,NH Black or African American,3781.0,23829330.0,15.51,False
+South,2019,NH Black or African American,4413.0,24011254.0,17.97,False
+South,2020,NH Black or African American,6746.0,24258803.0,27.34,False
+South,2021,NH Black or African American,8653.0,24414916.0,34.7,False
+South,2022,NH Black or African American,9348.0,24633419.0,37.25,False
+South,2023,NH Black or African American,9692.0,24838836.0,38.0,False
+South,2024,NH Black or African American,6998.0,25185855.0,26.98,False
+South,2018,NH More than one race,123.0,2366497.0,7.07,False
+South,2019,NH More than one race,150.0,2431972.0,8.33,False
+South,2020,NH More than one race,240.0,2531375.0,12.44,False
+South,2021,NH More than one race,289.0,2615408.0,14.65,False
+South,2022,NH More than one race,289.0,2723448.0,13.8,False
+South,2023,NH More than one race,321.0,2806658.0,14.84,False
+South,2024,NH More than one race,229.0,2913698.0,10.13,False
+South,2018,NH Native Hawaiian or Other Pacific Islander,,93355.0,,True
+South,2019,NH Native Hawaiian or Other Pacific Islander,,97029.0,,True
+South,2020,NH Native Hawaiian or Other Pacific Islander,,101100.0,,True
+South,2021,NH Native Hawaiian or Other Pacific Islander,11.0,103599.0,10.25,False
+South,2022,NH Native Hawaiian or Other Pacific Islander,17.0,108155.0,14.9,False
+South,2023,NH Native Hawaiian or Other Pacific Islander,17.0,111948.0,14.52,False
+South,2024,NH Native Hawaiian or Other Pacific Islander,18.0,117419.0,14.9,False
+South,1999,NH White,4056.0,66544347.0,6.01,False
+South,2000,NH White,4877.0,66701199.0,7.25,False
+South,2001,NH White,6158.0,67058452.0,9.09,False
+South,2002,NH White,7068.0,67322337.0,10.5,False
+South,2003,NH White,8228.0,67550393.0,12.21,False
+South,2004,NH White,8918.0,67939116.0,13.18,False
+South,2005,NH White,9418.0,68348507.0,13.85,False
+South,2006,NH White,10744.0,68713936.0,15.77,False
+South,2007,NH White,11588.0,69067680.0,16.91,False
+South,2008,NH White,11869.0,69372619.0,17.17,False
+South,2009,NH White,12154.0,69613808.0,17.47,False
+South,2010,NH White,12640.0,69796883.0,18.19,False
+South,2011,NH White,13055.0,70130887.0,18.83,False
+South,2012,NH White,12620.0,70426579.0,18.0,False
+South,2013,NH White,12835.0,70659502.0,18.26,False
+South,2014,NH White,13799.0,70934287.0,19.63,False
+South,2015,NH White,15063.0,71244834.0,21.66,False
+South,2016,NH White,18009.0,71504515.0,26.11,False
+South,2017,NH White,19619.0,71599716.0,28.56,False
+South,2018,NH White,18405.0,70515921.0,27.14,False
+South,2019,NH White,18889.0,70641988.0,27.89,False
+South,2020,NH White,25226.0,70798839.0,37.63,False
+South,2021,NH White,28939.0,70569238.0,43.04,False
+South,2022,NH White,28213.0,70862831.0,41.73,False
+South,2023,NH White,25864.0,70848909.0,37.87,False
+South,2024,NH White,18954.0,71025200.0,27.27,False
+West,1999,Hispanic,922.0,14863685.0,7.26,False
+West,2000,Hispanic,729.0,15340503.0,5.66,False
+West,2001,Hispanic,588.0,16019461.0,4.4,False
+West,2002,Hispanic,910.0,16553620.0,6.58,False
+West,2003,Hispanic,1003.0,17069280.0,6.99,False
+West,2004,Hispanic,932.0,17580730.0,6.31,False
+West,2005,Hispanic,1032.0,18106653.0,6.7,False
+West,2006,Hispanic,1169.0,18632244.0,7.34,False
+West,2007,Hispanic,1234.0,19150856.0,7.4,False
+West,2008,Hispanic,1219.0,19694929.0,7.03,False
+West,2009,Hispanic,1294.0,20203841.0,7.32,False
+West,2010,Hispanic,1229.0,20596439.0,6.8,False
+West,2011,Hispanic,1394.0,21150545.0,7.39,False
+West,2012,Hispanic,1399.0,21443574.0,7.3,False
+West,2013,Hispanic,1501.0,21756918.0,7.61,False
+West,2014,Hispanic,1599.0,22201191.0,7.87,False
+West,2015,Hispanic,1736.0,22569712.0,8.26,False
+West,2016,Hispanic,1800.0,22807020.0,8.34,False
+West,2017,Hispanic,2072.0,23200739.0,9.41,False
+West,2018,Hispanic,2371.0,23457238.0,10.58,False
+West,2019,Hispanic,2983.0,23631999.0,12.92,False
+West,2020,Hispanic,4626.0,23810750.0,19.41,False
+West,2021,Hispanic,5687.0,24124135.0,23.74,False
+West,2022,Hispanic,5967.0,24263863.0,24.9,False
+West,2023,Hispanic,6372.0,24335834.0,26.64,False
+West,2024,Hispanic,5295.0,24995471.0,21.65,False
+West,1999,NH American Indian or Alaska Native,86.0,1047260.0,8.63,False
+West,2000,NH American Indian or Alaska Native,78.0,1065285.0,7.42,False
+West,2001,NH American Indian or Alaska Native,87.0,1072296.0,8.43,False
+West,2002,NH American Indian or Alaska Native,118.0,1078623.0,11.32,False
+West,2003,NH American Indian or Alaska Native,145.0,1083820.0,14.24,False
+West,2004,NH American Indian or Alaska Native,172.0,1090448.0,16.64,False
+West,2005,NH American Indian or Alaska Native,160.0,1098368.0,15.47,False
+West,2006,NH American Indian or Alaska Native,161.0,1105780.0,15.44,False
+West,2007,NH American Indian or Alaska Native,165.0,1112839.0,15.68,False
+West,2008,NH American Indian or Alaska Native,214.0,1120284.0,19.64,False
+West,2009,NH American Indian or Alaska Native,220.0,1125749.0,20.6,False
+West,2010,NH American Indian or Alaska Native,210.0,1129754.0,19.62,False
+West,2011,NH American Indian or Alaska Native,226.0,1140380.0,21.06,False
+West,2012,NH American Indian or Alaska Native,241.0,1149927.0,21.89,False
+West,2013,NH American Indian or Alaska Native,241.0,1157802.0,21.58,False
+West,2014,NH American Indian or Alaska Native,260.0,1167584.0,23.41,False
+West,2015,NH American Indian or Alaska Native,258.0,1176194.0,22.77,False
+West,2016,NH American Indian or Alaska Native,264.0,1188134.0,23.04,False
+West,2017,NH American Indian or Alaska Native,297.0,1195487.0,26.4,False
+West,2018,NH American Indian or Alaska Native,277.0,1073777.0,27.2,False
+West,2019,NH American Indian or Alaska Native,335.0,1080079.0,32.02,False
+West,2020,NH American Indian or Alaska Native,482.0,1072446.0,45.4,False
+West,2021,NH American Indian or Alaska Native,690.0,1074003.0,65.06,False
+West,2022,NH American Indian or Alaska Native,775.0,1061490.0,73.36,False
+West,2023,NH American Indian or Alaska Native,845.0,1070006.0,79.25,False
+West,2024,NH American Indian or Alaska Native,732.0,1070482.0,68.17,False
+West,2018,NH Asian,287.0,8105321.0,3.3,False
+West,2019,NH Asian,326.0,8194010.0,3.68,False
+West,2020,NH Asian,453.0,8351929.0,5.12,False
+West,2021,NH Asian,474.0,8396610.0,5.35,False
+West,2022,NH Asian,581.0,8583646.0,6.28,False
+West,2023,NH Asian,571.0,8735749.0,6.11,False
+West,2024,NH Asian,549.0,9184611.0,5.56,False
+West,1999,NH Asian or Pacific Islander,86.0,5562680.0,1.52,False
+West,2000,NH Asian or Pacific Islander,69.0,5697122.0,1.18,False
+West,2001,NH Asian or Pacific Islander,79.0,5957436.0,1.29,False
+West,2002,NH Asian or Pacific Islander,121.0,6145489.0,1.96,False
+West,2003,NH Asian or Pacific Islander,121.0,6325417.0,1.82,False
+West,2004,NH Asian or Pacific Islander,125.0,6504196.0,1.87,False
+West,2005,NH Asian or Pacific Islander,136.0,6691531.0,1.98,False
+West,2006,NH Asian or Pacific Islander,155.0,6882090.0,2.18,False
+West,2007,NH Asian or Pacific Islander,172.0,7062058.0,2.35,False
+West,2008,NH Asian or Pacific Islander,175.0,7246779.0,2.29,False
+West,2009,NH Asian or Pacific Islander,196.0,7417531.0,2.5,False
+West,2010,NH Asian or Pacific Islander,215.0,7545338.0,2.66,False
+West,2011,NH Asian or Pacific Islander,245.0,7706770.0,3.01,False
+West,2012,NH Asian or Pacific Islander,230.0,7936201.0,2.75,False
+West,2013,NH Asian or Pacific Islander,248.0,8109052.0,2.9,False
+West,2014,NH Asian or Pacific Islander,267.0,8382233.0,3.02,False
+West,2015,NH Asian or Pacific Islander,311.0,8626901.0,3.36,False
+West,2016,NH Asian or Pacific Islander,323.0,8777659.0,3.4,False
+West,2017,NH Asian or Pacific Islander,387.0,9048643.0,4.04,False
+West,1999,NH Black or African American,371.0,3168875.0,12.6,False
+West,2000,NH Black or African American,302.0,3209379.0,10.16,False
+West,2001,NH Black or African American,239.0,3264033.0,7.86,False
+West,2002,NH Black or African American,469.0,3302169.0,14.99,False
+West,2003,NH Black or African American,411.0,3329444.0,12.94,False
+West,2004,NH Black or African American,445.0,3366622.0,13.68,False
+West,2005,NH Black or African American,551.0,3401662.0,16.69,False
+West,2006,NH Black or African American,544.0,3446376.0,16.22,False
+West,2007,NH Black or African American,555.0,3481955.0,16.16,False
+West,2008,NH Black or African American,522.0,3526263.0,15.0,False
+West,2009,NH Black or African American,485.0,3571710.0,13.63,False
+West,2010,NH Black or African American,524.0,3599777.0,14.49,False
+West,2011,NH Black or African American,518.0,3669147.0,13.87,False
+West,2012,NH Black or African American,512.0,3719087.0,13.53,False
+West,2013,NH Black or African American,561.0,3768603.0,14.73,False
+West,2014,NH Black or African American,600.0,3836792.0,15.38,False
+West,2015,NH Black or African American,662.0,3896775.0,16.77,False
+West,2016,NH Black or African American,691.0,3926705.0,17.16,False
+West,2017,NH Black or African American,777.0,3982225.0,19.07,False
+West,2018,NH Black or African American,865.0,3573853.0,22.21,False
+West,2019,NH Black or African American,1052.0,3609442.0,27.43,False
+West,2020,NH Black or African American,1620.0,3630335.0,41.38,False
+West,2021,NH Black or African American,2066.0,3639006.0,52.16,False
+West,2022,NH Black or African American,2127.0,3650504.0,53.67,False
+West,2023,NH Black or African American,2630.0,3688645.0,65.43,False
+West,2024,NH Black or African American,2226.0,3741770.0,54.38,False
+West,2018,NH More than one race,321.0,2422740.0,17.1,False
+West,2019,NH More than one race,334.0,2468474.0,16.83,False
+West,2020,NH More than one race,539.0,2568337.0,26.65,False
+West,2021,NH More than one race,634.0,2622112.0,29.71,False
+West,2022,NH More than one race,728.0,2657902.0,34.01,False
+West,2023,NH More than one race,755.0,2707525.0,35.29,False
+West,2024,NH More than one race,703.0,2767338.0,32.96,False
+West,2018,NH Native Hawaiian or Other Pacific Islander,63.0,436272.0,14.5,False
+West,2019,NH Native Hawaiian or Other Pacific Islander,48.0,440260.0,10.54,False
+West,2020,NH Native Hawaiian or Other Pacific Islander,70.0,450919.0,15.33,False
+West,2021,NH Native Hawaiian or Other Pacific Islander,103.0,458404.0,22.18,False
+West,2022,NH Native Hawaiian or Other Pacific Islander,103.0,460363.0,21.28,False
+West,2023,NH Native Hawaiian or Other Pacific Islander,145.0,466033.0,30.28,False
+West,2024,NH Native Hawaiian or Other Pacific Islander,118.0,480378.0,23.8,False
+West,1999,NH White,3710.0,37789372.0,9.41,False
+West,2000,NH White,3327.0,37885643.0,8.39,False
+West,2001,NH White,2965.0,38114101.0,7.43,False
+West,2002,NH White,4658.0,38232297.0,11.63,False
+West,2003,NH White,5084.0,38308377.0,12.69,False
+West,2004,NH White,5348.0,38423487.0,13.29,False
+West,2005,NH White,5641.0,38535512.0,13.85,False
+West,2006,NH White,6083.0,38685275.0,14.9,False
+West,2007,NH White,6839.0,38787706.0,16.7,False
+West,2008,NH White,6855.0,38920920.0,16.7,False
+West,2009,NH White,7201.0,39022545.0,17.51,False
+West,2010,NH White,7124.0,39074245.0,17.25,False
+West,2011,NH White,7585.0,39197906.0,18.45,False
+West,2012,NH White,7402.0,39330642.0,17.81,False
+West,2013,NH White,7717.0,39462048.0,18.49,False
+West,2014,NH White,7755.0,39599881.0,18.46,False
+West,2015,NH White,7850.0,39775097.0,18.67,False
+West,2016,NH White,7946.0,39957482.0,18.92,False
+West,2017,NH White,8040.0,39983528.0,19.07,False
+West,2018,NH White,8020.0,38924462.0,19.38,False
+West,2019,NH White,8476.0,38923004.0,20.68,False
+West,2020,NH White,10677.0,38770040.0,26.88,False
+West,2021,NH White,12841.0,38352864.0,32.16,False
+West,2022,NH White,12818.0,38065596.0,32.23,False
+West,2023,NH White,13747.0,37893013.0,34.39,False
+West,2024,NH White,11730.0,37775726.0,28.82,False

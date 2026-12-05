@@ -1,0 +1,996 @@
+"Notes"	"Census Region"	"Census Region Code"	"Year"	"Year Code"	"Race"	"Race Code"	"Hispanic Origin"	"Hispanic Origin Code"	Deaths	Population	Crude Rate	Age Adjusted Rate	Age Adjusted Rate Lower 95% Confidence Interval	Age Adjusted Rate Upper 95% Confidence Interval
+	"Census Region 1: Northeast"	"CENS-R1"	"1999"	"1999"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	Suppressed	140992	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"1999"	"1999"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	16	2180534	Unreliable	Unreliable	0.38	1.12
+	"Census Region 1: Northeast"	"CENS-R1"	"1999"	"1999"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"1999"	"1999"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	10	741756	Unreliable	Unreliable	0.78	2.99
+	"Census Region 1: Northeast"	"CENS-R1"	"1999"	"1999"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	551	6022819	9.15	9.62	8.81	10.43
+	"Census Region 1: Northeast"	"CENS-R1"	"1999"	"1999"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	28	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"1999"	"1999"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	333	4247293	7.84	7.96	7.07	8.84
+	"Census Region 1: Northeast"	"CENS-R1"	"1999"	"1999"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	2531	39882493	6.35	6.27	6.03	6.52
+	"Census Region 1: Northeast"	"CENS-R1"	"1999"	"1999"	"White"	"2106-3"	"Not Stated"	"NS"	33	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2000"	"2000"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	Suppressed	147011	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2000"	"2000"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	24	2266090	1.06	0.94	0.60	1.41
+	"Census Region 1: Northeast"	"CENS-R1"	"2000"	"2000"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	747144	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2000"	"2000"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	540	6085686	8.87	9.28	8.49	10.07
+	"Census Region 1: Northeast"	"CENS-R1"	"2000"	"2000"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	17	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2000"	"2000"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	345	4368688	7.90	7.97	7.10	8.84
+	"Census Region 1: Northeast"	"CENS-R1"	"2000"	"2000"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	2576	39841504	6.47	6.42	6.17	6.67
+	"Census Region 1: Northeast"	"CENS-R1"	"2000"	"2000"	"White"	"2106-3"	"Not Stated"	"NS"	39	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2001"	"2001"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	Suppressed	146940	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2001"	"2001"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	25	2399278	1.04	0.89	0.57	1.33
+	"Census Region 1: Northeast"	"CENS-R1"	"2001"	"2001"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2001"	"2001"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	16	782450	Unreliable	Unreliable	1.26	3.72
+	"Census Region 1: Northeast"	"CENS-R1"	"2001"	"2001"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	591	6136199	9.63	10.06	9.25	10.88
+	"Census Region 1: Northeast"	"CENS-R1"	"2001"	"2001"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	26	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2001"	"2001"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	380	4532383	8.38	8.42	7.55	9.29
+	"Census Region 1: Northeast"	"CENS-R1"	"2001"	"2001"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	2965	39755924	7.46	7.41	7.14	7.68
+	"Census Region 1: Northeast"	"CENS-R1"	"2001"	"2001"	"White"	"2106-3"	"Not Stated"	"NS"	44	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2002"	"2002"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	Suppressed	148217	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2002"	"2002"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	15	2505239	Unreliable	Unreliable	0.31	0.96
+	"Census Region 1: Northeast"	"CENS-R1"	"2002"	"2002"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	11	807264	Unreliable	Unreliable	0.71	2.54
+	"Census Region 1: Northeast"	"CENS-R1"	"2002"	"2002"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	588	6175356	9.52	9.89	9.09	10.69
+	"Census Region 1: Northeast"	"CENS-R1"	"2002"	"2002"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	16	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2002"	"2002"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	358	4657076	7.69	8.00	7.14	8.86
+	"Census Region 1: Northeast"	"CENS-R1"	"2002"	"2002"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	3250	39668676	8.19	8.23	7.94	8.51
+	"Census Region 1: Northeast"	"CENS-R1"	"2002"	"2002"	"White"	"2106-3"	"Not Stated"	"NS"	41	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2003"	"2003"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	10	149377	Unreliable	Unreliable	3.35	12.84
+	"Census Region 1: Northeast"	"CENS-R1"	"2003"	"2003"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	23	2603327	0.88	0.82	0.51	1.25
+	"Census Region 1: Northeast"	"CENS-R1"	"2003"	"2003"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2003"	"2003"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	11	832375	Unreliable	Unreliable	0.78	3.24
+	"Census Region 1: Northeast"	"CENS-R1"	"2003"	"2003"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	599	6208320	9.65	10.03	9.23	10.84
+	"Census Region 1: Northeast"	"CENS-R1"	"2003"	"2003"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2003"	"2003"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	430	4774565	9.01	9.29	8.38	10.20
+	"Census Region 1: Northeast"	"CENS-R1"	"2003"	"2003"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	3537	39564270	8.94	9.00	8.70	9.30
+	"Census Region 1: Northeast"	"CENS-R1"	"2003"	"2003"	"White"	"2106-3"	"Not Stated"	"NS"	36	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2004"	"2004"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	Suppressed	149759	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2004"	"2004"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	28	2691990	1.04	0.98	0.62	1.47
+	"Census Region 1: Northeast"	"CENS-R1"	"2004"	"2004"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2004"	"2004"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	14	857300	Unreliable	Unreliable	0.97	3.11
+	"Census Region 1: Northeast"	"CENS-R1"	"2004"	"2004"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	527	6226652	8.46	8.78	8.03	9.54
+	"Census Region 1: Northeast"	"CENS-R1"	"2004"	"2004"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2004"	"2004"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	342	4876259	7.01	7.43	6.62	8.25
+	"Census Region 1: Northeast"	"CENS-R1"	"2004"	"2004"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	3434	39397930	8.72	8.81	8.52	9.11
+	"Census Region 1: Northeast"	"CENS-R1"	"2004"	"2004"	"White"	"2106-3"	"Not Stated"	"NS"	21	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2005"	"2005"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	Suppressed	150256	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2005"	"2005"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	83366	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2005"	"2005"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	33	2781931	1.19	1.14	0.77	1.63
+	"Census Region 1: Northeast"	"CENS-R1"	"2005"	"2005"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	26	886513	2.93	3.48	2.21	5.22
+	"Census Region 1: Northeast"	"CENS-R1"	"2005"	"2005"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	703	6238309	11.27	11.55	10.70	12.41
+	"Census Region 1: Northeast"	"CENS-R1"	"2005"	"2005"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	20	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2005"	"2005"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	420	4967027	8.46	8.74	7.88	9.60
+	"Census Region 1: Northeast"	"CENS-R1"	"2005"	"2005"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	3748	39181916	9.57	9.64	9.32	9.95
+	"Census Region 1: Northeast"	"CENS-R1"	"2005"	"2005"	"White"	"2106-3"	"Not Stated"	"NS"	10	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2006"	"2006"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	16	150642	Unreliable	Unreliable	5.69	16.16
+	"Census Region 1: Northeast"	"CENS-R1"	"2006"	"2006"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	88860	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2006"	"2006"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	37	2870051	1.29	1.22	0.85	1.69
+	"Census Region 1: Northeast"	"CENS-R1"	"2006"	"2006"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	10	919059	Unreliable	Unreliable	0.53	2.03
+	"Census Region 1: Northeast"	"CENS-R1"	"2006"	"2006"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	799	6254608	12.77	13.10	12.19	14.01
+	"Census Region 1: Northeast"	"CENS-R1"	"2006"	"2006"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	11	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2006"	"2006"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	488	5067794	9.63	10.02	9.12	10.93
+	"Census Region 1: Northeast"	"CENS-R1"	"2006"	"2006"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	4722	38993108	12.11	12.22	11.87	12.58
+	"Census Region 1: Northeast"	"CENS-R1"	"2006"	"2006"	"White"	"2106-3"	"Not Stated"	"NS"	16	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2007"	"2007"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	11	150829	Unreliable	Unreliable	3.53	12.64
+	"Census Region 1: Northeast"	"CENS-R1"	"2007"	"2007"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	94597	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2007"	"2007"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	41	2963535	1.38	1.31	0.92	1.81
+	"Census Region 1: Northeast"	"CENS-R1"	"2007"	"2007"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	954432	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2007"	"2007"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	689	6273908	10.98	11.07	10.24	11.90
+	"Census Region 1: Northeast"	"CENS-R1"	"2007"	"2007"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2007"	"2007"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	442	5180982	8.53	8.82	7.98	9.66
+	"Census Region 1: Northeast"	"CENS-R1"	"2007"	"2007"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	4863	38838767	12.52	12.56	12.20	12.92
+	"Census Region 1: Northeast"	"CENS-R1"	"2007"	"2007"	"White"	"2106-3"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2008"	"2008"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	215267	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2008"	"2008"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	14	151766	Unreliable	Unreliable	4.91	15.06
+	"Census Region 1: Northeast"	"CENS-R1"	"2008"	"2008"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	30	3063816	0.98	0.97	0.64	1.41
+	"Census Region 1: Northeast"	"CENS-R1"	"2008"	"2008"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	14	990722	Unreliable	Unreliable	0.90	2.76
+	"Census Region 1: Northeast"	"CENS-R1"	"2008"	"2008"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	593	6309939	9.40	9.44	8.67	10.20
+	"Census Region 1: Northeast"	"CENS-R1"	"2008"	"2008"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2008"	"2008"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	439	5316006	8.26	8.64	7.81	9.47
+	"Census Region 1: Northeast"	"CENS-R1"	"2008"	"2008"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	4837	38726960	12.49	12.51	12.15	12.87
+	"Census Region 1: Northeast"	"CENS-R1"	"2008"	"2008"	"White"	"2106-3"	"Not Stated"	"NS"	21	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2009"	"2009"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	11	152774	Unreliable	Unreliable	3.45	12.35
+	"Census Region 1: Northeast"	"CENS-R1"	"2009"	"2009"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	108694	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2009"	"2009"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	28	3160462	0.89	0.91	0.59	1.34
+	"Census Region 1: Northeast"	"CENS-R1"	"2009"	"2009"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	11	1026751	Unreliable	Unreliable	0.46	1.75
+	"Census Region 1: Northeast"	"CENS-R1"	"2009"	"2009"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	536	6358893	8.43	8.44	7.72	9.16
+	"Census Region 1: Northeast"	"CENS-R1"	"2009"	"2009"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2009"	"2009"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	375	5462944	6.86	7.27	6.52	8.02
+	"Census Region 1: Northeast"	"CENS-R1"	"2009"	"2009"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	4548	38626741	11.77	11.78	11.43	12.13
+	"Census Region 1: Northeast"	"CENS-R1"	"2009"	"2009"	"White"	"2106-3"	"Not Stated"	"NS"	15	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2010"	"2010"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	12	152773	Unreliable	Unreliable	3.87	13.07
+	"Census Region 1: Northeast"	"CENS-R1"	"2010"	"2010"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	114645	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2010"	"2010"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	30	3229666	0.93	0.94	0.62	1.36
+	"Census Region 1: Northeast"	"CENS-R1"	"2010"	"2010"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2010"	"2010"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	11	1054174	Unreliable	Unreliable	0.59	2.26
+	"Census Region 1: Northeast"	"CENS-R1"	"2010"	"2010"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	575	6397212	8.99	8.91	8.17	9.64
+	"Census Region 1: Northeast"	"CENS-R1"	"2010"	"2010"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2010"	"2010"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	392	5572160	7.03	7.34	6.60	8.09
+	"Census Region 1: Northeast"	"CENS-R1"	"2010"	"2010"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	4909	38545620	12.74	12.83	12.46	13.20
+	"Census Region 1: Northeast"	"CENS-R1"	"2010"	"2010"	"White"	"2106-3"	"Not Stated"	"NS"	25	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2011"	"2011"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	254882	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2011"	"2011"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	17	154448	Unreliable	Unreliable	6.65	18.89
+	"Census Region 1: Northeast"	"CENS-R1"	"2011"	"2011"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	118991	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2011"	"2011"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	48	3316375	1.45	1.41	1.03	1.88
+	"Census Region 1: Northeast"	"CENS-R1"	"2011"	"2011"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	18	1080679	Unreliable	Unreliable	1.01	2.79
+	"Census Region 1: Northeast"	"CENS-R1"	"2011"	"2011"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	645	6446306	10.01	9.81	9.05	10.58
+	"Census Region 1: Northeast"	"CENS-R1"	"2011"	"2011"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	15	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2011"	"2011"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	452	5737617	7.88	8.00	7.25	8.75
+	"Census Region 1: Northeast"	"CENS-R1"	"2011"	"2011"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	5904	38412300	15.37	15.51	15.10	15.91
+	"Census Region 1: Northeast"	"CENS-R1"	"2011"	"2011"	"White"	"2106-3"	"Not Stated"	"NS"	45	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2012"	"2012"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	260897	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2012"	"2012"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	13	154746	Unreliable	Unreliable	4.34	13.93
+	"Census Region 1: Northeast"	"CENS-R1"	"2012"	"2012"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	121887	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2012"	"2012"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	62	3437292	1.80	1.70	1.28	2.20
+	"Census Region 1: Northeast"	"CENS-R1"	"2012"	"2012"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	23	1113887	2.06	2.14	1.32	3.26
+	"Census Region 1: Northeast"	"CENS-R1"	"2012"	"2012"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	689	6494158	10.61	10.52	9.73	11.32
+	"Census Region 1: Northeast"	"CENS-R1"	"2012"	"2012"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	22	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2012"	"2012"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	545	5870675	9.28	9.47	8.66	10.28
+	"Census Region 1: Northeast"	"CENS-R1"	"2012"	"2012"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	6154	38307549	16.06	16.32	15.90	16.74
+	"Census Region 1: Northeast"	"CENS-R1"	"2012"	"2012"	"White"	"2106-3"	"Not Stated"	"NS"	70	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2013"	"2013"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	13	156312	Unreliable	Unreliable	4.30	13.81
+	"Census Region 1: Northeast"	"CENS-R1"	"2013"	"2013"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	125761	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2013"	"2013"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	57	3541851	1.61	1.48	1.12	1.93
+	"Census Region 1: Northeast"	"CENS-R1"	"2013"	"2013"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2013"	"2013"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	18	1144278	Unreliable	Unreliable	0.93	2.56
+	"Census Region 1: Northeast"	"CENS-R1"	"2013"	"2013"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	750	6542240	11.46	11.13	10.33	11.94
+	"Census Region 1: Northeast"	"CENS-R1"	"2013"	"2013"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	14	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2013"	"2013"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	653	6008451	10.87	11.16	10.29	12.03
+	"Census Region 1: Northeast"	"CENS-R1"	"2013"	"2013"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	6838	38158026	17.92	18.21	17.76	18.65
+	"Census Region 1: Northeast"	"CENS-R1"	"2013"	"2013"	"White"	"2106-3"	"Not Stated"	"NS"	56	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	271025	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	23	157357	14.62	15.39	9.65	23.30
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	129375	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	73	3694316	1.98	1.84	1.43	2.32
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	30	1182225	2.54	2.91	1.97	4.16
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	779	6611367	11.78	11.50	10.68	12.32
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	682	6153433	11.08	11.23	10.38	12.08
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	7416	37953235	19.54	20.14	19.67	20.62
+	"Census Region 1: Northeast"	"CENS-R1"	"2014"	"2014"	"White"	"2106-3"	"Not Stated"	"NS"	64	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2015"	"2015"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	25	157831	15.84	15.76	10.10	23.45
+	"Census Region 1: Northeast"	"CENS-R1"	"2015"	"2015"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	132870	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2015"	"2015"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	82	3823153	2.14	1.95	1.54	2.43
+	"Census Region 1: Northeast"	"CENS-R1"	"2015"	"2015"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2015"	"2015"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	33	1214441	2.72	2.95	1.99	4.21
+	"Census Region 1: Northeast"	"CENS-R1"	"2015"	"2015"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	938	6649326	14.11	13.74	12.85	14.64
+	"Census Region 1: Northeast"	"CENS-R1"	"2015"	"2015"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	27	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2015"	"2015"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	930	6281725	14.80	14.94	13.97	15.91
+	"Census Region 1: Northeast"	"CENS-R1"	"2015"	"2015"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	8944	37749083	23.69	24.77	24.24	25.30
+	"Census Region 1: Northeast"	"CENS-R1"	"2015"	"2015"	"White"	"2106-3"	"Not Stated"	"NS"	111	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	280209	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	45	157420	28.59	29.28	21.19	39.44
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	135564	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	122	3868678	3.15	2.84	2.33	3.35
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	54	1248480	4.33	4.72	3.52	6.21
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1461	6660075	21.94	21.29	20.18	22.40
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	23	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1338	6350542	21.07	21.21	20.06	22.36
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	11631	37508542	31.01	32.84	32.22	33.46
+	"Census Region 1: Northeast"	"CENS-R1"	"2016"	"2016"	"White"	"2106-3"	"Not Stated"	"NS"	118	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	286073	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	40	157834	25.34	25.90	18.33	35.55
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	140093	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	142	4002822	3.55	3.22	2.68	3.76
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	66	1282375	5.15	5.59	4.30	7.14
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1872	6714058	27.88	26.84	25.61	28.08
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	29	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1571	6524337	24.08	24.38	23.17	25.60
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	12729	37362989	34.07	36.43	35.78	37.09
+	"Census Region 1: Northeast"	"CENS-R1"	"2017"	"2017"	"White"	"2106-3"	"Not Stated"	"NS"	120	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	286596	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	47	157998	29.75	31.07	22.58	41.71
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	141923	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	134	3965615	3.38	3.12	2.59	3.66
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	104	1290812	8.06	8.57	6.88	10.25
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1885	6675076	28.24	26.97	25.73	28.22
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	21	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1653	6543722	25.26	25.61	24.37	26.86
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	11617	37049337	31.36	33.58	32.95	34.21
+	"Census Region 1: Northeast"	"CENS-R1"	"2018"	"2018"	"White"	"2106-3"	"Not Stated"	"NS"	118	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	288470	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	54	158679	34.03	35.96	26.69	47.41
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	13	143183	Unreliable	Unreliable	4.93	16.66
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	150	3985204	3.76	3.53	2.96	4.10
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	139	1291588	10.76	11.29	9.38	13.20
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2156	6679918	32.28	30.95	29.61	32.28
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	22	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1809	6604325	27.39	27.74	26.45	29.02
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	11005	36831436	29.88	31.76	31.15	32.38
+	"Census Region 1: Northeast"	"CENS-R1"	"2019"	"2019"	"White"	"2106-3"	"Not Stated"	"NS"	90	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	305452	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	51	160004	31.87	34.56	25.39	45.96
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	150163	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	181	4067683	4.45	4.22	3.60	4.84
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	165	1352070	12.20	12.84	10.85	14.83
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2995	6676504	44.86	42.88	41.31	44.46
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	27	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	2166	6591395	32.86	32.96	31.56	34.35
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	12411	36546598	33.96	36.31	35.65	36.97
+	"Census Region 1: Northeast"	"CENS-R1"	"2020"	"2020"	"White"	"2106-3"	"Not Stated"	"NS"	113	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"1999"	"1999"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	20	398191	5.02	5.18	3.16	8.00
+	"Census Region 2: Midwest"	"CENS-R2"	"1999"	"1999"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	25538	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"1999"	"1999"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	11	1230261	Unreliable	Unreliable	0.48	1.85
+	"Census Region 2: Midwest"	"CENS-R2"	"1999"	"1999"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	108932	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"1999"	"1999"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	585	6593022	8.87	9.81	9.01	10.61
+	"Census Region 2: Midwest"	"CENS-R2"	"1999"	"1999"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"1999"	"1999"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	111	2761211	4.02	4.73	3.75	5.71
+	"Census Region 2: Midwest"	"CENS-R2"	"1999"	"1999"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	2031	52937906	3.84	3.79	3.63	3.96
+	"Census Region 2: Midwest"	"CENS-R2"	"1999"	"1999"	"White"	"2106-3"	"Not Stated"	"NS"	13	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2000"	"2000"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	21	416519	5.04	5.26	3.26	8.04
+	"Census Region 2: Midwest"	"CENS-R2"	"2000"	"2000"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	1294728	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2000"	"2000"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	119081	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2000"	"2000"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	604	6660659	9.07	10.07	9.26	10.88
+	"Census Region 2: Midwest"	"CENS-R2"	"2000"	"2000"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2000"	"2000"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	105	2918817	3.60	3.97	3.15	4.78
+	"Census Region 2: Midwest"	"CENS-R2"	"2000"	"2000"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	2391	52896338	4.52	4.48	4.30	4.66
+	"Census Region 2: Midwest"	"CENS-R2"	"2000"	"2000"	"White"	"2106-3"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2001"	"2001"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	26	418032	6.22	6.71	4.35	9.91
+	"Census Region 2: Midwest"	"CENS-R2"	"2001"	"2001"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	16	1371524	Unreliable	Unreliable	0.67	1.96
+	"Census Region 2: Midwest"	"CENS-R2"	"2001"	"2001"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	130043	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2001"	"2001"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	621	6748636	9.20	10.19	9.38	10.99
+	"Census Region 2: Midwest"	"CENS-R2"	"2001"	"2001"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2001"	"2001"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	123	3093668	3.98	4.49	3.64	5.35
+	"Census Region 2: Midwest"	"CENS-R2"	"2001"	"2001"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	2861	52914194	5.41	5.37	5.17	5.56
+	"Census Region 2: Midwest"	"CENS-R2"	"2001"	"2001"	"White"	"2106-3"	"Not Stated"	"NS"	14	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2002"	"2002"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	39	421684	9.25	9.34	6.61	12.82
+	"Census Region 2: Midwest"	"CENS-R2"	"2002"	"2002"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	Suppressed	1433441	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2002"	"2002"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	138317	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2002"	"2002"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	653	6807444	9.59	10.56	9.74	11.37
+	"Census Region 2: Midwest"	"CENS-R2"	"2002"	"2002"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2002"	"2002"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	131	3226826	4.06	4.51	3.65	5.37
+	"Census Region 2: Midwest"	"CENS-R2"	"2002"	"2002"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	3430	52878672	6.49	6.46	6.24	6.68
+	"Census Region 2: Midwest"	"CENS-R2"	"2002"	"2002"	"White"	"2106-3"	"Not Stated"	"NS"	21	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2003"	"2003"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	86732	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2003"	"2003"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	45	425389	10.58	10.87	7.87	14.64
+	"Census Region 2: Midwest"	"CENS-R2"	"2003"	"2003"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	19	1494850	Unreliable	Unreliable	0.80	2.71
+	"Census Region 2: Midwest"	"CENS-R2"	"2003"	"2003"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	147213	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2003"	"2003"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	621	6863312	9.05	9.98	9.19	10.77
+	"Census Region 2: Midwest"	"CENS-R2"	"2003"	"2003"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	115	3355847	3.43	3.70	2.97	4.42
+	"Census Region 2: Midwest"	"CENS-R2"	"2003"	"2003"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	3526	52866446	6.67	6.65	6.43	6.87
+	"Census Region 2: Midwest"	"CENS-R2"	"2003"	"2003"	"White"	"2106-3"	"Not Stated"	"NS"	23	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2004"	"2004"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	96509	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2004"	"2004"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	46	430066	10.70	11.00	8.02	14.72
+	"Census Region 2: Midwest"	"CENS-R2"	"2004"	"2004"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	39903	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2004"	"2004"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	13	1552023	Unreliable	Unreliable	0.51	1.97
+	"Census Region 2: Midwest"	"CENS-R2"	"2004"	"2004"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	157953	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2004"	"2004"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	729	6918778	10.54	11.59	10.75	12.44
+	"Census Region 2: Midwest"	"CENS-R2"	"2004"	"2004"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2004"	"2004"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	137	3477703	3.94	4.89	3.93	5.84
+	"Census Region 2: Midwest"	"CENS-R2"	"2004"	"2004"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	4324	52859370	8.18	8.19	7.94	8.43
+	"Census Region 2: Midwest"	"CENS-R2"	"2004"	"2004"	"White"	"2106-3"	"Not Stated"	"NS"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2005"	"2005"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	107616	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2005"	"2005"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	63	433808	14.52	14.87	11.38	19.10
+	"Census Region 2: Midwest"	"CENS-R2"	"2005"	"2005"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2005"	"2005"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	20	1608991	1.24	1.18	0.70	1.87
+	"Census Region 2: Midwest"	"CENS-R2"	"2005"	"2005"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	170723	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2005"	"2005"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	753	6969812	10.80	11.75	10.91	12.59
+	"Census Region 2: Midwest"	"CENS-R2"	"2005"	"2005"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2005"	"2005"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	180	3602520	5.00	5.46	4.60	6.33
+	"Census Region 2: Midwest"	"CENS-R2"	"2005"	"2005"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	4797	52815049	9.08	9.11	8.85	9.37
+	"Census Region 2: Midwest"	"CENS-R2"	"2005"	"2005"	"White"	"2106-3"	"Not Stated"	"NS"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2006"	"2006"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	54	438014	12.33	13.20	9.80	17.40
+	"Census Region 2: Midwest"	"CENS-R2"	"2006"	"2006"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2006"	"2006"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	22	1666298	1.32	1.25	0.77	1.90
+	"Census Region 2: Midwest"	"CENS-R2"	"2006"	"2006"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	183739	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2006"	"2006"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1017	7032947	14.46	15.63	14.67	16.60
+	"Census Region 2: Midwest"	"CENS-R2"	"2006"	"2006"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2006"	"2006"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	187	3732937	5.01	5.31	4.47	6.15
+	"Census Region 2: Midwest"	"CENS-R2"	"2006"	"2006"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	5725	52808077	10.84	10.92	10.64	11.21
+	"Census Region 2: Midwest"	"CENS-R2"	"2006"	"2006"	"White"	"2106-3"	"Not Stated"	"NS"	10	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	131521	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	73	442279	16.51	16.79	13.11	21.17
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	50589	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	19	1723083	Unreliable	Unreliable	0.58	1.56
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	196499	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	869	7089727	12.26	13.16	12.28	14.04
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	184	3861723	4.76	5.19	4.40	5.99
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	5927	52798268	11.23	11.24	10.95	11.53
+	"Census Region 2: Midwest"	"CENS-R2"	"2007"	"2007"	"White"	"2106-3"	"Not Stated"	"NS"	10	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2008"	"2008"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	145270	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2008"	"2008"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	64	446518	14.33	15.06	11.55	19.31
+	"Census Region 2: Midwest"	"CENS-R2"	"2008"	"2008"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	53922	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2008"	"2008"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	19	1775728	Unreliable	Unreliable	0.54	1.45
+	"Census Region 2: Midwest"	"CENS-R2"	"2008"	"2008"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	209193	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2008"	"2008"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	819	7140970	11.47	12.34	11.49	13.20
+	"Census Region 2: Midwest"	"CENS-R2"	"2008"	"2008"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2008"	"2008"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	200	3989036	5.01	5.42	4.63	6.20
+	"Census Region 2: Midwest"	"CENS-R2"	"2008"	"2008"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	6405	52763298	12.14	12.21	11.90	12.51
+	"Census Region 2: Midwest"	"CENS-R2"	"2008"	"2008"	"White"	"2106-3"	"Not Stated"	"NS"	13	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2009"	"2009"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	157641	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2009"	"2009"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	78	450563	17.31	18.40	14.49	23.03
+	"Census Region 2: Midwest"	"CENS-R2"	"2009"	"2009"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	57340	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2009"	"2009"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	28	1828298	1.53	1.55	0.99	2.31
+	"Census Region 2: Midwest"	"CENS-R2"	"2009"	"2009"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	222795	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2009"	"2009"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	822	7191263	11.43	12.19	11.35	13.03
+	"Census Region 2: Midwest"	"CENS-R2"	"2009"	"2009"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2009"	"2009"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	200	4110552	4.87	5.58	4.73	6.42
+	"Census Region 2: Midwest"	"CENS-R2"	"2009"	"2009"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	6400	52729985	12.14	12.21	11.90	12.51
+	"Census Region 2: Midwest"	"CENS-R2"	"2009"	"2009"	"White"	"2106-3"	"Not Stated"	"NS"	11	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2010"	"2010"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	77	454125	16.96	17.09	13.45	21.43
+	"Census Region 2: Midwest"	"CENS-R2"	"2010"	"2010"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	28	1867146	1.50	1.43	0.94	2.08
+	"Census Region 2: Midwest"	"CENS-R2"	"2010"	"2010"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	233152	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2010"	"2010"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	773	7233428	10.69	11.21	10.41	12.01
+	"Census Region 2: Midwest"	"CENS-R2"	"2010"	"2010"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2010"	"2010"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	240	4199289	5.72	6.44	5.58	7.30
+	"Census Region 2: Midwest"	"CENS-R2"	"2010"	"2010"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	7038	52710624	13.35	13.42	13.10	13.74
+	"Census Region 2: Midwest"	"CENS-R2"	"2010"	"2010"	"White"	"2106-3"	"Not Stated"	"NS"	13	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	173984	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	92	458220	20.08	21.72	17.42	26.76
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	62851	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	33	1925347	1.71	1.63	1.10	2.33
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	243753	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	869	7284089	11.93	12.64	11.79	13.49
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	246	4328441	5.68	6.21	5.39	7.04
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	7417	52682150	14.08	14.26	13.93	14.59
+	"Census Region 2: Midwest"	"CENS-R2"	"2011"	"2011"	"White"	"2106-3"	"Not Stated"	"NS"	18	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2012"	"2012"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	178016	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2012"	"2012"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	95	462070	20.56	21.72	17.49	26.67
+	"Census Region 2: Midwest"	"CENS-R2"	"2012"	"2012"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	39	1998189	1.95	1.93	1.36	2.66
+	"Census Region 2: Midwest"	"CENS-R2"	"2012"	"2012"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	248716	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2012"	"2012"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	868	7326684	11.85	12.45	11.61	13.29
+	"Census Region 2: Midwest"	"CENS-R2"	"2012"	"2012"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2012"	"2012"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	286	4404263	6.49	7.11	6.25	7.98
+	"Census Region 2: Midwest"	"CENS-R2"	"2012"	"2012"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	7647	52634077	14.53	14.89	14.54	15.23
+	"Census Region 2: Midwest"	"CENS-R2"	"2012"	"2012"	"White"	"2106-3"	"Not Stated"	"NS"	17	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2013"	"2013"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	184152	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2013"	"2013"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	95	466269	20.37	21.57	17.39	26.45
+	"Census Region 2: Midwest"	"CENS-R2"	"2013"	"2013"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	66495	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2013"	"2013"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	42	2076530	2.02	1.85	1.33	2.51
+	"Census Region 2: Midwest"	"CENS-R2"	"2013"	"2013"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	256241	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2013"	"2013"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1040	7371889	14.11	14.72	13.81	15.62
+	"Census Region 2: Midwest"	"CENS-R2"	"2013"	"2013"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	13	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2013"	"2013"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	322	4487377	7.18	7.77	6.89	8.65
+	"Census Region 2: Midwest"	"CENS-R2"	"2013"	"2013"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	8191	52638937	15.56	15.88	15.53	16.24
+	"Census Region 2: Midwest"	"CENS-R2"	"2013"	"2013"	"White"	"2106-3"	"Not Stated"	"NS"	25	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2014"	"2014"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	188561	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2014"	"2014"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	110	469863	23.41	25.23	20.40	30.05
+	"Census Region 2: Midwest"	"CENS-R2"	"2014"	"2014"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	68571	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2014"	"2014"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	41	2182629	1.88	1.82	1.30	2.48
+	"Census Region 2: Midwest"	"CENS-R2"	"2014"	"2014"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	263222	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2014"	"2014"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1170	7428471	15.75	16.39	15.44	17.35
+	"Census Region 2: Midwest"	"CENS-R2"	"2014"	"2014"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2014"	"2014"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	306	4582401	6.68	7.23	6.39	8.07
+	"Census Region 2: Midwest"	"CENS-R2"	"2014"	"2014"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	8975	52561390	17.08	17.63	17.26	18.01
+	"Census Region 2: Midwest"	"CENS-R2"	"2014"	"2014"	"White"	"2106-3"	"Not Stated"	"NS"	25	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2015"	"2015"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	193256	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2015"	"2015"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	134	473650	28.29	30.33	25.09	35.57
+	"Census Region 2: Midwest"	"CENS-R2"	"2015"	"2015"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	70396	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2015"	"2015"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	49	2281071	2.15	1.97	1.44	2.62
+	"Census Region 2: Midwest"	"CENS-R2"	"2015"	"2015"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	10	270560	Unreliable	Unreliable	2.22	9.23
+	"Census Region 2: Midwest"	"CENS-R2"	"2015"	"2015"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1302	7477459	17.41	18.18	17.18	19.19
+	"Census Region 2: Midwest"	"CENS-R2"	"2015"	"2015"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2015"	"2015"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	356	4667744	7.63	8.01	7.16	8.86
+	"Census Region 2: Midwest"	"CENS-R2"	"2015"	"2015"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	9863	52473267	18.80	19.52	19.12	19.91
+	"Census Region 2: Midwest"	"CENS-R2"	"2015"	"2015"	"White"	"2106-3"	"Not Stated"	"NS"	45	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2016"	"2016"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	196551	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2016"	"2016"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	144	476897	30.20	31.70	26.41	36.99
+	"Census Region 2: Midwest"	"CENS-R2"	"2016"	"2016"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	71792	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2016"	"2016"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	70	2334054	3.00	2.82	2.18	3.59
+	"Census Region 2: Midwest"	"CENS-R2"	"2016"	"2016"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	16	274509	Unreliable	Unreliable	3.88	11.45
+	"Census Region 2: Midwest"	"CENS-R2"	"2016"	"2016"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1909	7516262	25.40	26.54	25.33	27.76
+	"Census Region 2: Midwest"	"CENS-R2"	"2016"	"2016"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	33	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2016"	"2016"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	527	4717143	11.17	11.82	10.79	12.85
+	"Census Region 2: Midwest"	"CENS-R2"	"2016"	"2016"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	11871	52354221	22.67	23.90	23.45	24.34
+	"Census Region 2: Midwest"	"CENS-R2"	"2016"	"2016"	"White"	"2106-3"	"Not Stated"	"NS"	44	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	202236	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	189	479894	39.38	41.40	35.36	47.44
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	73403	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	85	2429619	3.50	3.26	2.58	4.06
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	17	281247	Unreliable	Unreliable	3.92	11.56
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2512	7585399	33.12	34.70	33.31	36.08
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	34	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	652	4832993	13.49	14.33	13.21	15.45
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	13128	52294560	25.10	26.57	26.10	27.04
+	"Census Region 2: Midwest"	"CENS-R2"	"2017"	"2017"	"White"	"2106-3"	"Not Stated"	"NS"	52	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	206955	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	148	482885	30.65	32.32	27.00	37.64
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	75269	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	72	2521544	2.86	2.70	2.10	3.42
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	17	288499	Unreliable	Unreliable	4.30	12.22
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2562	7635778	33.55	34.72	33.35	36.09
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	22	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	582	4902473	11.87	12.50	11.46	13.54
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	11696	52195341	22.41	23.82	23.37	24.26
+	"Census Region 2: Midwest"	"CENS-R2"	"2018"	"2018"	"White"	"2106-3"	"Not Stated"	"NS"	36	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	210610	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	192	486761	39.44	42.04	35.96	48.13
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	74875	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	87	2543019	3.42	3.18	2.54	3.94
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	20	292188	6.84	7.91	4.69	12.51
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2983	7678596	38.85	40.40	38.92	41.88
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	29	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	650	4970426	13.08	13.83	12.74	14.91
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	11760	52072529	22.58	23.88	23.43	24.32
+	"Census Region 2: Midwest"	"CENS-R2"	"2019"	"2019"	"White"	"2106-3"	"Not Stated"	"NS"	49	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	12	223895	Unreliable	Unreliable	3.11	10.53
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	251	483662	51.90	54.76	47.83	61.70
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	81709	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	125	2604934	4.80	4.37	3.59	5.14
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	51	314492	16.22	20.96	14.97	28.54
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	4015	7732691	51.92	54.04	52.33	55.75
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	23	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	956	5022474	19.03	19.97	18.68	21.26
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	14125	51852887	27.24	29.18	28.69	29.68
+	"Census Region 2: Midwest"	"CENS-R2"	"2020"	"2020"	"White"	"2106-3"	"Not Stated"	"NS"	60	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"1999"	"1999"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	19	682233	Unreliable	Unreliable	1.72	4.88
+	"Census Region 3: South"	"CENS-R3"	"1999"	"1999"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	16	1983868	Unreliable	Unreliable	0.44	1.58
+	"Census Region 3: South"	"CENS-R3"	"1999"	"1999"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	338534	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"1999"	"1999"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	922	18937520	4.87	5.19	4.85	5.53
+	"Census Region 3: South"	"CENS-R3"	"1999"	"1999"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"1999"	"1999"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	286	10507791	2.72	2.79	2.45	3.14
+	"Census Region 3: South"	"CENS-R3"	"1999"	"1999"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	4056	66544347	6.10	6.01	5.82	6.19
+	"Census Region 3: South"	"CENS-R3"	"1999"	"1999"	"White"	"2106-3"	"Not Stated"	"NS"	16	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2000"	"2000"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	21	715227	2.94	3.17	1.91	4.95
+	"Census Region 3: South"	"CENS-R3"	"2000"	"2000"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	25	2097613	1.19	1.08	0.69	1.61
+	"Census Region 3: South"	"CENS-R3"	"2000"	"2000"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	368916	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2000"	"2000"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	945	19136085	4.94	5.24	4.91	5.58
+	"Census Region 3: South"	"CENS-R3"	"2000"	"2000"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2000"	"2000"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	249	11009392	2.26	2.43	2.11	2.75
+	"Census Region 3: South"	"CENS-R3"	"2000"	"2000"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	4877	66701199	7.31	7.25	7.04	7.45
+	"Census Region 3: South"	"CENS-R3"	"2000"	"2000"	"White"	"2106-3"	"Not Stated"	"NS"	17	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2001"	"2001"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	37	723353	5.12	5.43	3.78	7.56
+	"Census Region 3: South"	"CENS-R3"	"2001"	"2001"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	23	2254940	1.02	1.06	0.63	1.68
+	"Census Region 3: South"	"CENS-R3"	"2001"	"2001"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	404649	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2001"	"2001"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1068	19489521	5.48	5.83	5.47	6.18
+	"Census Region 3: South"	"CENS-R3"	"2001"	"2001"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2001"	"2001"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	374	11672079	3.20	3.36	3.00	3.72
+	"Census Region 3: South"	"CENS-R3"	"2001"	"2001"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	6158	67058452	9.18	9.09	8.86	9.31
+	"Census Region 3: South"	"CENS-R3"	"2001"	"2001"	"White"	"2106-3"	"Not Stated"	"NS"	32	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2002"	"2002"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	34	734779	4.63	4.62	3.18	6.48
+	"Census Region 3: South"	"CENS-R3"	"2002"	"2002"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	94032	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2002"	"2002"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	29	2388215	1.21	1.14	0.75	1.67
+	"Census Region 3: South"	"CENS-R3"	"2002"	"2002"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	436634	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2002"	"2002"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1074	19764935	5.43	5.74	5.39	6.09
+	"Census Region 3: South"	"CENS-R3"	"2002"	"2002"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2002"	"2002"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	413	12225402	3.38	3.59	3.23	3.96
+	"Census Region 3: South"	"CENS-R3"	"2002"	"2002"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	7068	67322337	10.50	10.50	10.26	10.75
+	"Census Region 3: South"	"CENS-R3"	"2002"	"2002"	"White"	"2106-3"	"Not Stated"	"NS"	18	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2003"	"2003"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	49	745890	6.57	6.65	4.90	8.81
+	"Census Region 3: South"	"CENS-R3"	"2003"	"2003"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	102471	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2003"	"2003"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	28	2518743	1.11	1.06	0.69	1.57
+	"Census Region 3: South"	"CENS-R3"	"2003"	"2003"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	469598	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2003"	"2003"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1191	20021129	5.95	6.27	5.91	6.63
+	"Census Region 3: South"	"CENS-R3"	"2003"	"2003"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2003"	"2003"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	444	12763714	3.48	3.66	3.30	4.02
+	"Census Region 3: South"	"CENS-R3"	"2003"	"2003"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	8228	67550393	12.18	12.21	11.94	12.47
+	"Census Region 3: South"	"CENS-R3"	"2003"	"2003"	"White"	"2106-3"	"Not Stated"	"NS"	23	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2004"	"2004"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	233150	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2004"	"2004"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	68	758226	8.97	9.03	6.99	11.46
+	"Census Region 3: South"	"CENS-R3"	"2004"	"2004"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	111490	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2004"	"2004"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	34	2658321	1.28	1.48	0.96	2.19
+	"Census Region 3: South"	"CENS-R3"	"2004"	"2004"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	512098	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2004"	"2004"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1194	20336939	5.87	6.17	5.81	6.52
+	"Census Region 3: South"	"CENS-R3"	"2004"	"2004"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2004"	"2004"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	467	13334637	3.50	3.66	3.31	4.00
+	"Census Region 3: South"	"CENS-R3"	"2004"	"2004"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	8918	67939116	13.13	13.18	12.90	13.45
+	"Census Region 3: South"	"CENS-R3"	"2004"	"2004"	"White"	"2106-3"	"Not Stated"	"NS"	16	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	260358	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	79	770538	10.25	10.56	8.32	13.21
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	122928	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	45	2805842	1.60	1.71	1.21	2.36
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	565186	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1315	20660953	6.36	6.64	6.28	7.00
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	547	13945459	3.92	4.12	3.76	4.48
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	9418	68348507	13.78	13.85	13.57	14.14
+	"Census Region 3: South"	"CENS-R3"	"2005"	"2005"	"White"	"2106-3"	"Not Stated"	"NS"	35	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2006"	"2006"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	291527	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2006"	"2006"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	106	783284	13.53	13.63	11.01	16.24
+	"Census Region 3: South"	"CENS-R3"	"2006"	"2006"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	134940	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2006"	"2006"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	53	2957557	1.79	1.79	1.32	2.37
+	"Census Region 3: South"	"CENS-R3"	"2006"	"2006"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	620332	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2006"	"2006"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1552	20985564	7.40	7.66	7.28	8.05
+	"Census Region 3: South"	"CENS-R3"	"2006"	"2006"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2006"	"2006"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	647	14589793	4.43	4.71	4.33	5.09
+	"Census Region 3: South"	"CENS-R3"	"2006"	"2006"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	10744	68713936	15.64	15.77	15.46	16.07
+	"Census Region 3: South"	"CENS-R3"	"2006"	"2006"	"White"	"2106-3"	"Not Stated"	"NS"	29	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2007"	"2007"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	96	796586	12.05	12.47	10.02	15.32
+	"Census Region 3: South"	"CENS-R3"	"2007"	"2007"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	147513	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2007"	"2007"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	45	3106025	1.45	1.35	0.97	1.84
+	"Census Region 3: South"	"CENS-R3"	"2007"	"2007"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2007"	"2007"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	11	672692	Unreliable	Unreliable	0.88	3.65
+	"Census Region 3: South"	"CENS-R3"	"2007"	"2007"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1461	21339109	6.85	7.07	6.70	7.43
+	"Census Region 3: South"	"CENS-R3"	"2007"	"2007"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	13	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2007"	"2007"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	598	15234573	3.93	4.08	3.74	4.41
+	"Census Region 3: South"	"CENS-R3"	"2007"	"2007"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	11588	69067680	16.78	16.91	16.60	17.22
+	"Census Region 3: South"	"CENS-R3"	"2007"	"2007"	"White"	"2106-3"	"Not Stated"	"NS"	39	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2008"	"2008"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	101	809902	12.47	12.55	10.08	15.01
+	"Census Region 3: South"	"CENS-R3"	"2008"	"2008"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	159674	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2008"	"2008"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	44	3249858	1.35	1.38	0.98	1.89
+	"Census Region 3: South"	"CENS-R3"	"2008"	"2008"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	10	723552	Unreliable	Unreliable	1.01	4.62
+	"Census Region 3: South"	"CENS-R3"	"2008"	"2008"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1213	21674561	5.60	5.71	5.38	6.03
+	"Census Region 3: South"	"CENS-R3"	"2008"	"2008"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2008"	"2008"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	645	15834875	4.07	4.30	3.95	4.64
+	"Census Region 3: South"	"CENS-R3"	"2008"	"2008"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	11869	69372619	17.11	17.17	16.86	17.49
+	"Census Region 3: South"	"CENS-R3"	"2008"	"2008"	"White"	"2106-3"	"Not Stated"	"NS"	51	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	396446	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	124	823065	15.07	15.40	12.66	18.14
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	171442	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	57	3387704	1.68	1.70	1.26	2.24
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	771196	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1317	21982949	5.99	6.10	5.76	6.43
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	25	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	700	16402005	4.27	4.49	4.15	4.84
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	12154	69613808	17.46	17.47	17.15	17.78
+	"Census Region 3: South"	"CENS-R3"	"2009"	"2009"	"White"	"2106-3"	"Not Stated"	"NS"	112	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2010"	"2010"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	425393	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2010"	"2010"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	121	832915	14.53	14.69	12.04	17.33
+	"Census Region 3: South"	"CENS-R3"	"2010"	"2010"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	180696	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2010"	"2010"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	49	3491722	1.40	1.48	1.06	2.02
+	"Census Region 3: South"	"CENS-R3"	"2010"	"2010"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	806119	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2010"	"2010"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1250	22206716	5.63	5.69	5.37	6.01
+	"Census Region 3: South"	"CENS-R3"	"2010"	"2010"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	14	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2010"	"2010"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	692	16815300	4.12	4.27	3.94	4.60
+	"Census Region 3: South"	"CENS-R3"	"2010"	"2010"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	12640	69796883	18.11	18.19	17.87	18.52
+	"Census Region 3: South"	"CENS-R3"	"2010"	"2010"	"White"	"2106-3"	"Not Stated"	"NS"	76	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2011"	"2011"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	443372	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2011"	"2011"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	118	845744	13.95	13.78	11.26	16.30
+	"Census Region 3: South"	"CENS-R3"	"2011"	"2011"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	190196	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2011"	"2011"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	76	3631217	2.09	1.99	1.55	2.51
+	"Census Region 3: South"	"CENS-R3"	"2011"	"2011"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	852916	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2011"	"2011"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1353	22545354	6.00	6.08	5.75	6.41
+	"Census Region 3: South"	"CENS-R3"	"2011"	"2011"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2011"	"2011"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	799	17407050	4.59	4.78	4.44	5.12
+	"Census Region 3: South"	"CENS-R3"	"2011"	"2011"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	13055	70130887	18.62	18.83	18.50	19.16
+	"Census Region 3: South"	"CENS-R3"	"2011"	"2011"	"White"	"2106-3"	"Not Stated"	"NS"	66	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2012"	"2012"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	452071	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2012"	"2012"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	133	853758	15.58	15.63	12.93	18.33
+	"Census Region 3: South"	"CENS-R3"	"2012"	"2012"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	72	3803914	1.89	1.76	1.37	2.23
+	"Census Region 3: South"	"CENS-R3"	"2012"	"2012"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	879727	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2012"	"2012"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1419	22851459	6.21	6.28	5.95	6.61
+	"Census Region 3: South"	"CENS-R3"	"2012"	"2012"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2012"	"2012"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	780	17793798	4.38	4.69	4.35	5.03
+	"Census Region 3: South"	"CENS-R3"	"2012"	"2012"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	12620	70426579	17.92	18.00	17.68	18.32
+	"Census Region 3: South"	"CENS-R3"	"2012"	"2012"	"White"	"2106-3"	"Not Stated"	"NS"	70	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	462128	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	128	862617	14.84	15.32	12.63	18.01
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	204588	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	77	3966437	1.94	1.90	1.49	2.39
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	11	914318	Unreliable	Unreliable	0.60	2.31
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1577	23119354	6.82	6.88	6.54	7.23
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	14	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	814	18194509	4.47	4.72	4.39	5.05
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	12835	70659502	18.16	18.26	17.94	18.59
+	"Census Region 3: South"	"CENS-R3"	"2013"	"2013"	"White"	"2106-3"	"Not Stated"	"NS"	56	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	473040	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	141	872493	16.16	16.49	13.72	19.26
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	213027	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	84	4177730	2.01	1.86	1.48	2.31
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	20	954224	2.10	2.48	1.42	4.03
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1774	23439889	7.57	7.65	7.29	8.01
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	27	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	840	18707244	4.49	4.65	4.33	4.97
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	13799	70934287	19.45	19.63	19.30	19.97
+	"Census Region 3: South"	"CENS-R3"	"2014"	"2014"	"White"	"2106-3"	"Not Stated"	"NS"	81	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	483967	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	136	882031	15.42	15.47	12.82	18.12
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	222044	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	106	4385432	2.42	2.28	1.84	2.72
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	15	995358	Unreliable	Unreliable	1.06	3.25
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	2168	23753923	9.13	9.18	8.79	9.57
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	17	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1016	19215258	5.29	5.45	5.11	5.79
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	15063	71244834	21.14	21.66	21.31	22.02
+	"Census Region 3: South"	"CENS-R3"	"2015"	"2015"	"White"	"2106-3"	"Not Stated"	"NS"	80	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2016"	"2016"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	494754	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2016"	"2016"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	185	888616	20.82	21.12	18.02	24.22
+	"Census Region 3: South"	"CENS-R3"	"2016"	"2016"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	230157	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2016"	"2016"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	129	4499339	2.87	2.65	2.19	3.11
+	"Census Region 3: South"	"CENS-R3"	"2016"	"2016"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	40	1026790	3.90	4.31	3.03	5.93
+	"Census Region 3: South"	"CENS-R3"	"2016"	"2016"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	3159	24038627	13.14	13.09	12.63	13.56
+	"Census Region 3: South"	"CENS-R3"	"2016"	"2016"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	24	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2016"	"2016"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1431	19636776	7.29	7.42	7.03	7.81
+	"Census Region 3: South"	"CENS-R3"	"2016"	"2016"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	18009	71504515	25.19	26.11	25.72	26.50
+	"Census Region 3: South"	"CENS-R3"	"2016"	"2016"	"White"	"2106-3"	"Not Stated"	"NS"	55	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	507676	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	146	895960	16.30	16.82	14.04	19.59
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	238853	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	142	4697035	3.02	2.76	2.30	3.21
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	36	1069562	3.37	3.67	2.54	5.12
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	3671	24342680	15.08	14.98	14.49	15.47
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	11	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1540	20307142	7.58	7.73	7.34	8.12
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	19619	71599716	27.40	28.56	28.14	28.97
+	"Census Region 3: South"	"CENS-R3"	"2017"	"2017"	"White"	"2106-3"	"Not Stated"	"NS"	88	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	11	520804	Unreliable	Unreliable	1.06	3.81
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	195	902499	21.61	22.29	19.09	25.49
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	12	247864	Unreliable	Unreliable	2.61	8.83
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	148	4845010	3.05	2.78	2.33	3.24
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	30	1110047	2.70	2.88	1.93	4.13
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	3816	24581965	15.52	15.40	14.90	15.90
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1534	20799544	7.38	7.52	7.14	7.90
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	18464	71746215	25.74	26.87	26.47	27.27
+	"Census Region 3: South"	"CENS-R3"	"2018"	"2018"	"White"	"2106-3"	"Not Stated"	"NS"	66	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	10	531610	Unreliable	Unreliable	0.85	3.28
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	180	910728	19.76	20.46	17.41	23.51
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	14	249646	Unreliable	Unreliable	3.26	10.48
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	161	4914221	3.28	3.03	2.56	3.50
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	65	1137462	5.71	6.39	4.87	8.25
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	4445	24786843	17.93	17.77	17.24	18.30
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	15	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1753	21145855	8.29	8.45	8.05	8.85
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	18970	71904083	26.38	27.62	27.22	28.03
+	"Census Region 3: South"	"CENS-R3"	"2019"	"2019"	"White"	"2106-3"	"Not Stated"	"NS"	54	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	16	565359	Unreliable	Unreliable	1.63	4.64
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	271	919507	29.47	30.59	26.87	34.31
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	11	271911	Unreliable	Unreliable	2.34	8.38
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	251	5102536	4.92	4.74	4.15	5.33
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	92	1214111	7.58	8.48	6.77	10.49
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	6810	25072409	27.16	27.04	26.38	27.69
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	14	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	2501	21409098	11.68	11.81	11.34	12.28
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	25347	72107823	35.15	37.26	36.79	37.74
+	"Census Region 3: South"	"CENS-R3"	"2020"	"2020"	"White"	"2106-3"	"Not Stated"	"NS"	35	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	341876	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	86	1047260	8.21	8.63	6.88	10.68
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	242769	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	86	5562680	1.55	1.52	1.21	1.89
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	261663	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	371	3168875	11.71	12.60	11.30	13.90
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	906	14017377	6.46	7.52	7.00	8.05
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	3710	37789372	9.82	9.41	9.11	9.71
+	"Census Region 4: West"	"CENS-R4"	"1999"	"1999"	"White"	"2106-3"	"Not Stated"	"NS"	57	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	12	368218	Unreliable	Unreliable	2.15	7.26
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	78	1065285	7.32	7.42	5.85	9.29
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	240745	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	69	5697122	1.21	1.18	0.92	1.49
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	267359	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	302	3209379	9.41	10.16	9.00	11.33
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	707	14464181	4.89	5.78	5.33	6.24
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	3327	37885643	8.78	8.39	8.10	8.67
+	"Census Region 4: West"	"CENS-R4"	"2000"	"2000"	"White"	"2106-3"	"Not Stated"	"NS"	61	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2001"	"2001"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	Suppressed	408505	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2001"	"2001"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	87	1072296	8.11	8.43	6.74	10.41
+	"Census Region 4: West"	"CENS-R4"	"2001"	"2001"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	264847	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2001"	"2001"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	79	5957436	1.33	1.29	1.02	1.61
+	"Census Region 4: West"	"CENS-R4"	"2001"	"2001"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	294244	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2001"	"2001"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	239	3264033	7.32	7.86	6.85	8.86
+	"Census Region 4: West"	"CENS-R4"	"2001"	"2001"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	578	15051865	3.84	4.58	4.18	4.98
+	"Census Region 4: West"	"CENS-R4"	"2001"	"2001"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	2965	38114101	7.78	7.43	7.17	7.70
+	"Census Region 4: West"	"CENS-R4"	"2001"	"2001"	"White"	"2106-3"	"Not Stated"	"NS"	14	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	13	443097	Unreliable	Unreliable	1.84	6.22
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	118	1078623	10.94	11.32	9.26	13.39
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	284969	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	121	6145489	1.97	1.96	1.61	2.32
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	316305	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	469	3302169	14.20	14.99	13.62	16.35
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	883	15509249	5.69	6.80	6.33	7.27
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	4658	38232297	12.18	11.63	11.29	11.97
+	"Census Region 4: West"	"CENS-R4"	"2002"	"2002"	"White"	"2106-3"	"Not Stated"	"NS"	18	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	11	482702	Unreliable	Unreliable	1.27	4.86
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	145	1083820	13.38	14.24	11.90	16.58
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	306768	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	121	6325417	1.91	1.82	1.49	2.14
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	338350	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	411	3329444	12.34	12.94	11.69	14.20
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	986	15941460	6.19	7.32	6.84	7.80
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	5084	38308377	13.27	12.69	12.34	13.04
+	"Census Region 4: West"	"CENS-R4"	"2003"	"2003"	"White"	"2106-3"	"Not Stated"	"NS"	22	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	11	525464	Unreliable	Unreliable	1.14	4.08
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	172	1090448	15.77	16.64	14.10	19.18
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	10	331278	Unreliable	Unreliable	1.83	7.60
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	125	6504196	1.92	1.87	1.54	2.21
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	362456	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	445	3366622	13.22	13.68	12.40	14.95
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	908	16361532	5.55	6.54	6.10	6.99
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	5348	38423487	13.92	13.29	12.93	13.65
+	"Census Region 4: West"	"CENS-R4"	"2004"	"2004"	"White"	"2106-3"	"Not Stated"	"NS"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	12	571500	Unreliable	Unreliable	1.48	5.67
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	160	1098368	14.57	15.47	13.04	17.90
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	356475	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	136	6691531	2.03	1.98	1.64	2.31
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	387573	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	551	3401662	16.20	16.69	15.29	18.09
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1008	16791105	6.00	7.00	6.54	7.45
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	5641	38535512	14.64	13.85	13.48	14.21
+	"Census Region 4: West"	"CENS-R4"	"2005"	"2005"	"White"	"2106-3"	"Not Stated"	"NS"	33	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	19	620451	Unreliable	Unreliable	2.03	5.42
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	161	1105780	14.56	15.44	13.02	17.86
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	11	382960	Unreliable	Unreliable	1.76	6.75
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	155	6882090	2.25	2.18	1.84	2.53
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	414482	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	544	3446376	15.78	16.22	14.85	17.59
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1134	17214351	6.59	7.66	7.19	8.12
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	6083	38685275	15.72	14.90	14.52	15.28
+	"Census Region 4: West"	"CENS-R4"	"2006"	"2006"	"White"	"2106-3"	"Not Stated"	"NS"	28	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	23	674968	3.41	4.02	2.52	6.09
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	165	1112839	14.83	15.68	13.22	18.13
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	11	411973	Unreliable	Unreliable	1.87	6.70
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	172	7062058	2.44	2.35	2.00	2.70
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	13	442786	Unreliable	Unreliable	2.09	10.74
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	555	3481955	15.94	16.16	14.81	17.52
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1187	17621129	6.74	7.67	7.22	8.13
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	6839	38787706	17.63	16.70	16.30	17.11
+	"Census Region 4: West"	"CENS-R4"	"2007"	"2007"	"White"	"2106-3"	"Not Stated"	"NS"	21	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	28	735033	3.81	4.44	2.90	6.51
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	214	1120284	19.10	19.64	16.97	22.31
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	443472	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	175	7246779	2.41	2.29	1.95	2.63
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	10	473759	Unreliable	Unreliable	0.95	5.62
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	522	3526263	14.80	15.00	13.70	16.30
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1174	18042665	6.51	7.33	6.90	7.77
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	6855	38920920	17.61	16.70	16.29	17.10
+	"Census Region 4: West"	"CENS-R4"	"2008"	"2008"	"White"	"2106-3"	"Not Stated"	"NS"	21	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	28	799135	3.50	3.69	2.41	5.41
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	220	1125749	19.54	20.60	17.82	23.37
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	18	477560	Unreliable	Unreliable	2.72	8.74
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	196	7417531	2.64	2.50	2.15	2.85
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	13	506893	Unreliable	Unreliable	1.47	5.27
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	485	3571710	13.58	13.63	12.40	14.85
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1235	18420253	6.70	7.60	7.16	8.04
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	7201	39022545	18.45	17.51	17.10	17.93
+	"Census Region 4: West"	"CENS-R4"	"2009"	"2009"	"White"	"2106-3"	"Not Stated"	"NS"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	15	848365	Unreliable	Unreliable	1.00	3.06
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	210	1129754	18.59	19.62	16.92	22.32
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	504099	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	215	7545338	2.85	2.66	2.30	3.02
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	Suppressed	534756	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	524	3599777	14.56	14.49	13.23	15.74
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1200	18709219	6.41	7.24	6.81	7.67
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	7124	39074245	18.23	17.25	16.84	17.66
+	"Census Region 4: West"	"CENS-R4"	"2010"	"2010"	"White"	"2106-3"	"Not Stated"	"NS"	27	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	19	876383	Unreliable	Unreliable	1.30	3.45
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	226	1140380	19.82	21.06	18.26	23.85
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	21	519611	4.04	4.54	2.73	7.08
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	245	7706770	3.18	3.01	2.63	3.39
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	10	556571	Unreliable	Unreliable	1.15	4.77
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	518	3669147	14.12	13.87	12.66	15.08
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1344	19197980	7.00	7.77	7.35	8.20
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	7585	39197906	19.35	18.45	18.02	18.87
+	"Census Region 4: West"	"CENS-R4"	"2011"	"2011"	"White"	"2106-3"	"Not Stated"	"NS"	27	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	30	886951	3.38	3.53	2.37	5.07
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	241	1149927	20.96	21.89	19.09	24.70
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	Suppressed	530279	Suppressed	Suppressed	Suppressed	Suppressed
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	230	7936201	2.90	2.75	2.39	3.11
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	12	569374	Unreliable	Unreliable	1.28	4.91
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	512	3719087	13.77	13.53	12.35	14.72
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1350	19456970	6.94	7.72	7.30	8.15
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	7402	39330642	18.82	17.81	17.39	18.23
+	"Census Region 4: West"	"CENS-R4"	"2012"	"2012"	"White"	"2106-3"	"Not Stated"	"NS"	39	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2013"	"2013"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	31	902500	3.43	3.93	2.63	5.65
+	"Census Region 4: West"	"CENS-R4"	"2013"	"2013"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	241	1157802	20.82	21.58	18.80	24.36
+	"Census Region 4: West"	"CENS-R4"	"2013"	"2013"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	14	539422	Unreliable	Unreliable	1.72	5.52
+	"Census Region 4: West"	"CENS-R4"	"2013"	"2013"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	248	8109052	3.06	2.90	2.54	3.26
+	"Census Region 4: West"	"CENS-R4"	"2013"	"2013"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2013"	"2013"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	12	579348	Unreliable	Unreliable	1.13	4.03
+	"Census Region 4: West"	"CENS-R4"	"2013"	"2013"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	561	3768603	14.89	14.73	13.49	15.96
+	"Census Region 4: West"	"CENS-R4"	"2013"	"2013"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1444	19735648	7.32	8.00	7.57	8.42
+	"Census Region 4: West"	"CENS-R4"	"2013"	"2013"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	7717	39462048	19.56	18.49	18.06	18.91
+	"Census Region 4: West"	"CENS-R4"	"2013"	"2013"	"White"	"2106-3"	"Not Stated"	"NS"	43	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	37	919058	4.03	4.33	3.03	6.00
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	260	1167584	22.27	23.41	20.51	26.32
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	24	550333	4.36	4.90	3.07	7.43
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	267	8382233	3.19	3.02	2.65	3.39
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	14	593204	Unreliable	Unreliable	1.47	4.97
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	600	3836792	15.64	15.38	14.13	16.63
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1524	20138596	7.57	8.20	7.78	8.63
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	7755	39599881	19.58	18.46	18.03	18.88
+	"Census Region 4: West"	"CENS-R4"	"2014"	"2014"	"White"	"2106-3"	"Not Stated"	"NS"	60	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	36	935462	3.85	4.12	2.87	5.74
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	258	1176194	21.94	22.77	19.93	25.60
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	24	560850	4.28	5.02	3.19	7.54
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	311	8626901	3.61	3.36	2.98	3.74
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	15	605354	Unreliable	Unreliable	1.46	4.48
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	662	3896775	16.99	16.77	15.47	18.07
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1661	20468046	8.12	8.66	8.24	9.09
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	7850	39775097	19.74	18.67	18.24	19.10
+	"Census Region 4: West"	"CENS-R4"	"2015"	"2015"	"White"	"2106-3"	"Not Stated"	"NS"	78	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	39	947574	4.12	4.29	3.02	5.91
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	264	1188134	22.22	23.04	20.20	25.88
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	24	570281	4.21	4.52	2.87	6.79
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	323	8777659	3.68	3.40	3.03	3.78
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	19	615572	Unreliable	Unreliable	2.02	5.74
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	691	3926705	17.60	17.16	15.86	18.47
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	16	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1718	20673593	8.31	8.75	8.33	9.17
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	7946	39957482	19.89	18.92	18.48	19.35
+	"Census Region 4: West"	"CENS-R4"	"2016"	"2016"	"White"	"2106-3"	"Not Stated"	"NS"	115	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	45	963887	4.67	4.75	3.45	6.38
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	297	1195487	24.84	26.40	23.34	29.46
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	13	580205	Unreliable	Unreliable	1.38	4.67
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	387	9048643	4.28	4.04	3.63	4.45
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	18	626262	Unreliable	Unreliable	1.59	4.51
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	777	3982225	19.51	19.07	17.71	20.44
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	1996	21030385	9.49	9.95	9.50	10.39
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	8040	39983528	20.11	19.07	18.64	19.51
+	"Census Region 4: West"	"CENS-R4"	"2017"	"2017"	"White"	"2106-3"	"Not Stated"	"NS"	104	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	48	979094	4.90	5.02	3.67	6.69
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	318	1202457	26.45	27.96	24.82	31.10
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	33	589263	5.60	6.50	4.39	9.28
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	445	9214576	4.83	4.52	4.09	4.95
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	30	638662	4.70	4.51	2.97	6.56
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	925	4042007	22.88	22.10	20.65	23.56
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	12	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	2260	21250219	10.64	11.06	10.60	11.52
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	8145	40077385	20.32	19.26	18.82	19.69
+	"Census Region 4: West"	"CENS-R4"	"2018"	"2018"	"White"	"2106-3"	"Not Stated"	"NS"	109	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	74	989070	7.48	7.94	6.11	10.13
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	373	1209275	30.84	31.92	28.61	35.23
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	38	586454	6.48	7.37	5.07	10.35
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	472	9318122	5.07	4.71	4.28	5.14
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	15	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	47	642352	7.32	7.69	5.52	10.43
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1114	4090446	27.23	26.82	25.22	28.43
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	37	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	2824	21414123	13.19	13.47	12.97	13.98
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	8612	40097426	21.48	20.52	20.06	20.97
+	"Census Region 4: West"	"CENS-R4"	"2019"	"2019"	"White"	"2106-3"	"Not Stated"	"NS"	128	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Hispanic or Latino"	"2135-2"	91	1038387	8.76	9.15	7.34	11.27
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Hispanic or Latino"	"2186-2"	548	1203219	45.54	46.44	42.47	50.41
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"American Indian or Alaska Native"	"1002-5"	"Not Stated"	"NS"	Suppressed	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Asian or Pacific Islander"	"A-PI"	"Hispanic or Latino"	"2135-2"	48	625118	7.68	8.90	6.49	11.91
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Asian or Pacific Islander"	"A-PI"	"Not Hispanic or Latino"	"2186-2"	661	9509683	6.95	6.60	6.09	7.11
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Asian or Pacific Islander"	"A-PI"	"Not Stated"	"NS"	34	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Black or African American"	"2054-5"	"Hispanic or Latino"	"2135-2"	70	679939	10.30	11.00	8.46	14.08
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Hispanic or Latino"	"2186-2"	1729	4139029	41.77	40.49	38.54	42.44
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"Black or African American"	"2054-5"	"Not Stated"	"NS"	19	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"White"	"2106-3"	"Hispanic or Latino"	"2135-2"	4417	21467306	20.58	20.39	19.78	21.00
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"White"	"2106-3"	"Not Hispanic or Latino"	"2186-2"	10903	39992075	27.26	26.79	26.27	27.31
+	"Census Region 4: West"	"CENS-R4"	"2020"	"2020"	"White"	"2106-3"	"Not Stated"	"NS"	181	Not Applicable	Not Applicable	Not Applicable	Not Applicable	Not Applicable
+"---"
+"Dataset: Multiple Cause of Death, 1999-2020"
+"Query Parameters:"
+"UCD - ICD-10 Codes: X40 (Accidental poisoning by and exposure to nonopioid analgesics, antipyretics and antirheumatics); X41"
+"(Accidental poisoning by and exposure to antiepileptic, sedative-hypnotic, antiparkinsonism and psychotropic drugs, not"
+"elsewhere classified); X42 (Accidental poisoning by and exposure to narcotics and psychodysleptics [hallucinogens], not"
+"elsewhere classified); X43 (Accidental poisoning by and exposure to other drugs acting on the autonomic nervous system); X44"
+"(Accidental poisoning by and exposure to other and unspecified drugs, medicaments and biological substances); X60 (Intentional"
+"self-poisoning by and exposure to nonopioid analgesics, antipyretics and antirheumatics); X61 (Intentional self-poisoning by and"
+"exposure to antiepileptic, sedative-hypnotic, antiparkinsonism and psychotropic drugs, not elsewhere classified); X62"
+"(Intentional self-poisoning by and exposure to narcotics and psychodysleptics [hallucinogens], not elsewhere classified); X63"
+"(Intentional self-poisoning by and exposure to other drugs acting on the autonomic nervous system); X64 (Intentional"
+"self-poisoning by and exposure to other and unspecified drugs, medicaments and biological substances); X85 (Assault by drugs,"
+"medicaments and biological substances); Y10 (Poisoning by and exposure to nonopioid analgesics, antipyretics and antirheumatics,"
+"undetermined intent); Y11 (Poisoning by and exposure to antiepileptic, sedative-hypnotic, antiparkinsonism and psychotropic"
+"drugs, not elsewhere classified, undetermined intent); Y12 (Poisoning by and exposure to narcotics and psychodysleptics"
+"[hallucinogens], not elsewhere classified, undetermined intent); Y13 (Poisoning by and exposure to other drugs acting on the"
+"autonomic nervous system, undetermined intent); Y14 (Poisoning by and exposure to other and unspecified drugs, medicaments and"
+"biological substances, undetermined intent)"
+"Group By: Census Region; Year; Race; Hispanic Origin"
+"Show Totals: Disabled"
+"Show Zero Values: False"
+"Show Suppressed: True"
+"Standard Population: 2000 U.S. Std. Population"
+"Calculate Rates Per: 100,000"
+"Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups)"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/mcd.html for more information."
+"---"
+"Query Date: Dec 5, 2026 2:54:40 PM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Mortality 1999-2020 on CDC WONDER Online Database, released in 2021. Data are from the Multiple Cause of Death Files,"
+"1999-2020, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative"
+"Program. Accessed at http://wonder.cdc.gov/mcd-icd10.html on Dec 5, 2026 2:54:40 PM"
+"---"
+Messages:
+"1. Totals are not available for these results due to suppression constraints. More Information:"
+"http://wonder.cdc.gov/wonder/help/faq.html#Privacy."
+"2. Rows with zero Deaths are hidden. Use Quick Options above to show zero rows."
+"---"
+Caveats:
+"1. As of April 3, 2017, the underlying cause of death has been revised for 125 deaths in 2014. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#2014-Revision."
+"2. Circumstances in Georgia for the years 2008 and 2009 have resulted in unusually high death counts for the ICD-10 cause of"
+"death code R99, ""Other ill-defined and unspecified causes of mortality."" Caution should be used in interpreting these data."
+"More information: http://wonder.cdc.gov/wonder/help/mcd.html#Georgia-Reporting-Anomalies."
+"3. Circumstances in New Jersey for the year 2009 have resulted in unusually high death counts for the ICD-10 cause of death code"
+"R99, ""Other ill-defined and unspecified causes of mortality"" and therefore unusually low death counts in other ICD-10 codes,"
+"most notably R95, ""Sudden Infant Death Syndrome"" and X40-X49, ""Unintentional poisoning."" Caution should be used in"
+"interpreting these data. More information: http://wonder.cdc.gov/wonder/help/mcd.html#New-Jersey-Reporting-Anomalies."
+"4. Circumstances in California resulted in unusually high death counts for the ICD-10 cause of death code R99, ""Other"
+"ill-defined and unspecified causes of mortality"" for deaths occurring in years 2000 and 2001. Caution should be used in"
+"interpreting these data. More information: http://wonder.cdc.gov/wonder/help/mcd.html#California-Reporting-Anomalies."
+"5. Data are Suppressed when the data meet the criteria for confidentiality constraints. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#Assurance of Confidentiality."
+"6. Death rates are flagged as Unreliable when the rate is calculated with a numerator of 20 or less. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#Unreliable."
+"7. The populations used to calculate standard age-adjusted rates are documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#2000 Standard Population."
+"8. The method used to calculate age-adjusted rates is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#Age-Adjusted Rates."
+"9. Deaths for persons of unknown age are included in counts and crude rates, but are not included in age-adjusted rates."
+"10. Deaths of persons with Hispanic origin ""Not Stated"" are included in ""All"" counts and rates, but are not distributed"
+"among Hispanic Origin groups, so are not included in the Hispanic Origin specific counts and rates. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#Not Stated."
+"11. Information included on the death certificate about the race and Hispanic ethnicity of the decedent is reported by the"
+"funeral director as provided by an informant, often the surviving next of kin, or, in the absence of an informant, on the basis"
+"of observation. Race and ethnicity information from the census is by self-report. To the extent that race and Hispanic origin"
+"are inconsistent between these two data sources, death rates will be biased. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#Racial Differences."
+"12. The method used to calculate 95% confidence intervals is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#Confidence-Intervals."
+"13. The population figures for year 2020 are bridged-race estimates of the July 1 resident population, from the Vintage 2020"
+"postcensal series released by NCHS on September 22, 2021. The population figures for year 2019 are bridged-race estimates of the"
+"July 1 resident population, from the Vintage 2019 postcensal series released by NCHS on July 9, 2020. The population figures for"
+"year 2018 are bridged-race estimates of the July 1 resident population, from the Vintage 2018 postcensal series released by NCHS"
+"on June 25, 2019. The population figures for year 2017 are bridged-race estimates of the July 1 resident population, from the"
+"Vintage 2017 postcensal series released by NCHS on June 27, 2018. The population figures for year 2016 are bridged-race"
+"estimates of the July 1 resident population, from the Vintage 2016 postcensal series released by NCHS on June 26, 2017. The"
+"population figures for year 2015 are bridged-race estimates of the July 1 resident population, from the Vintage 2015 postcensal"
+"series released by NCHS on June 28, 2016. The population figures for year 2014 are bridged-race estimates of the July 1 resident"
+"population, from the Vintage 2014 postcensal series released by NCHS on June 30, 2015. The population figures for year 2013 are"
+"bridged-race estimates of the July 1 resident population, from the Vintage 2013 postcensal series released by NCHS on June 26,"
+"2014. The population figures for year 2012 are bridged-race estimates of the July 1 resident population, from the Vintage 2012"
+"postcensal series released by NCHS on June 13, 2013. Population figures for 2011 are bridged-race estimates of the July 1"
+"resident population, from the county-level postcensal Vintage 2011 series released by NCHS on July 18, 2012. Population figures"
+"for 2010 are April 1 Census counts. The population figures for years 2001 - 2009, are bridged-race estimates of the July 1"
+"resident population, from the revised intercensal county-level 2000 - 2009 series released by NCHS on October 26, 2012."
+"Population figures for 2000 are April 1 Census counts. Population figures for 1999 are from the 1990-1999 intercensal series of"
+"July 1 estimates. Population figures for Infant Age Groups are the number of live births. <br/><b>Note:</b> Rates and population"
+"figures for years 2001 - 2009 differ slightly from previously published reports, due to use of the population estimates which"
+"were available at the time of release."
+"14. The population figures used in the calculation of death rates for the age group 'under 1 year' are the estimates of the"
+"resident population that is under one year of age. More information: http://wonder.cdc.gov/wonder/help/mcd.html#Age Group."
+"15. Changes to cause of death classification affect reporting trends. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd.html#ICD-10 Changes."
