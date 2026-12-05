@@ -286,6 +286,7 @@ North Carolina and Virginia in 2022–24.
 | American Indian / Alaska Native counties | suicide × liver stays 0.41–0.54 without counties ≥5% AIAN, 0.40–0.54 with the share held constant (vs 0.47–0.61 all counties) | `r03_aian.csv` |
 | Database switch in 2019 | the same years (2018–20) from both databases: identical suppression in all 3,061 counties, identical deaths in the 1,988 with published counts, identical populations | calibration exports |
 | NCHS smoothed county overdose model | cannot resolve annual timing (county ranks move in three-year blocks); set aside | `r08_annual.csv` |
+| Unnamed drugs on death certificates (state drug waves) | how often states named a drug is unrelated to their suicide rates (ρ −0.20 to 0.01 every year); on states naming one in ≥ 80% of deaths the drug-by-drug correlations hold or strengthen | `r15_corr.csv` |
 
 Two details worth knowing. Case & Deaton's "poisonings" include alcohol
 poisoning, which by itself makes poisonings resemble liver disease (with their
@@ -378,6 +379,18 @@ high in the same states as suicide; the drugs of the next wave (heroin, then
 fentanyl in the powder-heroin East, and cocaine) ran high in other states. The
 methamphetamine series shows that part of the drug supply has always sat in
 the suicide belt.
+
+**Unnamed drugs.** Until about 2013 a quarter of overdose death certificates
+named no specific drug (74–79% named one in 1999–2013, 96% by 2024), and 22–27
+states named one in fewer than 80% of deaths; the lowest were Mississippi,
+Louisiana, Pennsylvania, Indiana and Alabama (41–48% in 1999–2012). A state
+that rarely names drugs shows low rates for every drug, which could bend these
+correlations if naming followed the suicide map. It did not: across states,
+how often a drug was named is unrelated to the suicide rate in every year
+(ρ between −0.20 and 0.01). On the states that named a drug in at least 80% of
+deaths, the correlations hold or strengthen: prescription opioids 0.73–0.88 in
+2003–09 (0.61–0.72 on all states), methamphetamine 0.75–0.83 in 2014–17,
+fentanyl −0.30 to −0.52 in 2015–19 (`r15_specification.csv`, `r15_corr.csv`).
 
 ### 4.7 Who died
 
@@ -511,7 +524,7 @@ and whether it depends on one window.
 | About two fifths of the pill-era overlap runs through pill volume. | §4.3 partial correlations | tentative (crude supply measure) |
 | Since 2023 the West has had the highest regional overdose rate. | §4.4 | strong (provisional for 2024–25) |
 | Most suicide deaths occur outside the highest-rate counties. | §4.5 | strong (descriptive) |
-| Prescription-opioid deaths ran high in the same states as suicide in the 2000s; heroin, cocaine and fentanyl did not. | §4.6 | strong (state level) |
+| Prescription-opioid deaths ran high in the same states as suicide in the 2000s; heroin, cocaine and fentanyl did not. | §4.6, including the unnamed-drug check | strong (state level) |
 | Methamphetamine deaths track the suicide geography. | §4.6 | moderate (state level, 2011–24) |
 | In 1999–2013 the overdose rise was concentrated among white Americans; from 2015 Black and American Indian rates rose faster, passing the white rate in 2019–20. | §4.7 | strong |
 | Case & Deaton predicted county co-location. | §2 | **not supported**: they did not |
@@ -559,6 +572,7 @@ uv run python r11_drug_waves.py    # drug waves and the suicide map
 uv run python r12_map_memory.py    # which maps move
 uv run python r13_scale.py         # within states and between them
 uv run python r14_noise.py         # small-count noise
+uv run python r15_specification.py # death certificates that name no drug
 uv run python figures.py
 ```
 

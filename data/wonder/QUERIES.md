@@ -115,10 +115,22 @@ Adjusted Rate: `suicide`, `k70` and `overdose_cdc` (all drug overdoses), for
 comparing each drug wave with the suicide map year by year.
 Files: `state/{suicide,k70,overdose}_ucd_{d77,d157}.tsv`.
 
-**Total: 73 exports.** The machine-readable list is `queries.json`; `tools/wonder_runner.js` runs it.
+## I. State drug specification, multiple cause — 2 exports
+
+How often an overdose death certificate names a drug. D77 (1999–2020) and D157
+(2018–2024), underlying cause `overdose_cdc`, Multiple Cause of Death any of
+**T36–T49** and **T50.0–T50.8** (every drug code except T50.9, "other and
+unspecified"; WONDER expands each category into its subcodes in the echo), group
+by **State**, **Year**. Divided by `state/overdose_ucd_*` deaths, this is the
+share of overdose deaths naming at least one drug. Files:
+`state/specified_{d77,d157}.tsv`.
+
+**Total: 75 exports** (73 in the first round, 2 in the review round so far).
+The machine-readable list is `queries.json`; `tools/wonder_runner.js` runs it.
 WONDER limits request rates: about 60 queries in 15 minutes from four tabs at
 once brought HTTP 429 on every request for over half an hour. Run one tab at a
-time, at least 20 seconds apart.
+time, at least 20 seconds apart. WONDER also ends a session after 30 minutes
+without a request; the data use restrictions must then be accepted again.
 
 ## Fetched by script (not WONDER)
 

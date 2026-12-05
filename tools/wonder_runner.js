@@ -19,6 +19,7 @@
     county: `${db}.V9-level2`, state: `${db}.V9-level1`, year: `${db}.V1-level1`,
     age10: `${db}.V5`, hispanic: `${db}.V17`, race: `${db}.${RACE[db]}`,
     icd: `${db}.V2-level3`, mcd: `${db}.V13-level3`,
+    region: `${db}.V10-level1`, urbanization: `${db}.V19`, // NCHS 2013 urban-rural classes
   });
 
   function requestForm() {
@@ -35,6 +36,10 @@
     const g = groupVar(db);
     spec.groupBy.forEach((k, i) => fd.set(`B_${i + 1}`, g[k]));
     for (let i = spec.groupBy.length + 1; i <= 5; i++) fd.set(`B_${i}`, '*None*');
+    // Grouping by census region needs the form's location switch on regions;
+    // the urban-rural grouping is the 2013 classification in every database.
+    fd.set('O_location', spec.groupBy.includes('region') ? `${db}.V10` : `${db}.V9`);
+    fd.set('O_urban', `${db}.V19`);
     many(`F_${db}.V1`, spec.years);
     fd.set('O_ucd', `${db}.V2`);
     many(`F_${db}.V2`, spec.ucd);
