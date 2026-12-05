@@ -18,13 +18,17 @@ Everything here regenerates from the repository; see [Reproducing](#reproducing)
    through the early 2000s, peaked in 2007–09, fell steeply after 2013, bottomed
    out in 2016–21, and partly rebounded in 2022–24 (Figure 1). The pattern holds
    under every check below: a fixed set of counties, spatial and non-spatial
-   statistics, age adjustment, Case & Deaton's own definitions, and their
-   working-age population.
+   statistics, age adjustment, Case & Deaton's own definitions, their
+   working-age population, and a correction for small-count noise. Weighted by
+   population the rebound is slight: it lies mostly in smaller counties.
 2. **Suicide and alcoholic liver disease share geography in every window,**
    steadily, 1999–2024. A small part of that is age structure and a small part
    is counties with large American Indian and Alaska Native populations; most of
    it survives both adjustments.
-3. **Overdose is the cause whose geography moves.** Its county pattern tracked
+3. **Overdose is the cause whose geography moves.** Allowing for chance,
+   suicide's county map in 2022–24 is its map of 1999–2000 (0.94) and liver
+   disease's has drifted only slowly (0.82); overdose's moved far from its first
+   map (0.39 in 2016–18) and partly back (0.53). Its county pattern tracked
    where prescription pills were shipped in the pill era, pulled east when
    fentanyl entered the East's powder-heroin markets, and has moved west since
    2019. In 2023 the West became the census region with the highest overdose
@@ -49,6 +53,12 @@ Everything here regenerates from the repository; see [Reproducing](#reproducing)
    tripled from 1999 to 2013 while the Black rate rose by about a third. From
    2015 the Black and American Indian rates rose faster, passing the white rate
    in 2020 and 2019 respectively (2022: 47.5 and 63.5 against 35.6 per 100,000).
+8. **The split happened between states, not inside them.** Within states,
+   counties with more suicide than the rest of their state kept having more
+   overdose through the trough (0.39–0.42 on the panel, against 0.54 at the
+   peak); the correlation between state averages fell from 0.72 in 2007–09 to
+   about zero in 2016–21. Whatever pulled overdose away from suicide worked on
+   whole regions.
 
 ---
 
@@ -140,6 +150,13 @@ themselves, with each county weighted by its population, so large counties
 count more. It answers the same question from the point of view of people
 rather than counties.
 
+**Population-weighted Spearman (ρ_w).** Ranks again, but ranks of people: a
+county's rank is the share of the population living in counties with a lower
+rate (plus half its own), and the ranks are correlated with each county
+weighted by its population. It sits between ρ (ranks, every county equal) and
+r_w (rates, every person equal), so when the three disagree, comparing them
+shows whether the difference comes from weighting or from using ranks.
+
 **Bivariate Moran's I.** Compares each county's suicide rate with the average
 overdose rate of its neighbours (counties that touch it, "Queen" contiguity).
 It is the formal test of *spatial* co-clustering: do places with high suicide
@@ -178,6 +195,24 @@ of each that a third variable (pill volume, American Indian share) accounts for.
 If suicide and overdose share geography only because both follow the pills,
 the partial correlation drops to zero.
 
+**Small-count noise and reliability.** A county with 15 deaths in a window
+could as easily have had 10 or 20; chance alone moves small counts that much.
+That noise is random, so it pulls every correlation toward zero, and most when
+deaths are fewest. For a county's log rate the chance variance is about
+1 ÷ deaths, so one can estimate what share of the spread across counties is
+real (the *reliability*, between 0 and 1) and divide an observed correlation by
+√(reliability₁ × reliability₂) to estimate the correlation of the underlying
+rates (Spearman's correction for attenuation). An estimate a little above 1
+means "indistinguishable from identical."
+
+**Within states and between them.** Any correlation across counties splits
+exactly into two parts (Robinson 1950): one compares each county with the
+average of its own state, the other compares the state averages (each state
+counted once per county). A national correlation can be high because whole
+states are high on both causes, or because inside states the counties high on
+one are high on the other. The two parts can move separately, and can even
+have opposite signs.
+
 ---
 
 ## 4. Findings
@@ -190,25 +225,31 @@ the partial correlation drops to zero.
 |---|---|---|---|---|---|---|---|---|---|
 | ρ, suicide × overdose, panel | 0.31 | 0.46 | 0.57 | **0.62** | 0.50 | 0.37 | 0.18 | 0.19 | 0.30 |
 | ρ, suicide × overdose, window sample | 0.30 | 0.47 | 0.54 | 0.52 | 0.46 | 0.38 | 0.17 | 0.12 | 0.22 |
+| ρ_w (weighted by population), panel | 0.18 | 0.41 | 0.55 | **0.66** | 0.62 | 0.51 | 0.30 | 0.30 | 0.32 |
+| r corrected for small-count noise, panel | 0.41 | 0.49 | 0.58 | **0.66** | 0.55 | 0.42 | 0.19 | 0.19 | 0.29 |
 | Moran's I, suicide × overdose, panel | 0.15 | 0.20 | 0.23 | **0.32** | 0.22 | 0.20 | 0.07 | 0.09 | 0.18 |
 | Both-high ratio, suicide × overdose | 1.51 | 1.68 | 1.79 | 1.77 | 1.60 | 1.53 | 1.20 | **1.11** | 1.29 |
 | ρ, suicide × liver, panel | 0.48 | 0.50 | 0.56 | 0.55 | 0.57 | 0.59 | 0.61 | 0.67 | 0.65 |
 | Both-high ratio, suicide × liver | 1.69 | 1.85 | 1.80 | 1.82 | 1.83 | 1.93 | 1.82 | 1.84 | 1.84 |
 | ρ, overdose × liver, panel | 0.34 | 0.38 | 0.38 | 0.41 | 0.31 | 0.11 | −0.09 | 0.05 | 0.30 |
 
-(`out/revisit/r02_life_cycle.csv`, `r06_overlap.csv`)
+(`out/revisit/r02_life_cycle.csv`, `r06_overlap.csv`, `r14_noise.csv`)
 
 * **Rise and peak.** Suicide and overdose shared counties increasingly from
   1999 to a peak in 2007–09, the window in which all three causes co-located
-  (overdose × liver disease also peaks then in the panel).
+  (overdose × liver disease also peaks then in the panel). Part of the rise is
+  counting noise, which is largest in the two-year 1999–2000 window; corrected
+  for it, the panel rises from 0.41 rather than 0.34 (log rates), to 0.66.
 * **Decline.** Most of the fall happened between 2010–12 and 2016–18, the years
   in which prescription opioids gave way to heroin and then illicit fentanyl.
   Three-year windows cannot separate those two steps.
 * **Trough.** In 2019–21 the window-sample Moran's I is 0.002 (p = 0.45) and the
-  both-high ratio is 1.11: close to what unrelated maps would produce.
+  both-high ratio is 1.11: close to what unrelated maps would produce. Counted
+  by people rather than counties the trough is shallower (panel ρ_w 0.30).
 * **Rebound.** In 2022–24 every statistic rises again (panel Moran's I 0.18,
-  p = 0.001). This is one window; final 2025 county data will show whether it
-  continues.
+  p = 0.001), but weighted by population the rise is slight (ρ_w 0.30 → 0.32 on
+  the panel, 0.18 → 0.23 on all counties): it lies mostly in smaller counties.
+  This is one window; final 2025 county data will show whether it continues.
 * **The steady pair.** Suicide × liver disease sits near ρ 0.5–0.65 and 1.8×
   chance in every window.
 
@@ -236,7 +277,9 @@ North Carolina and Virginia in 2022–24.
 | Exact reproduction of April | all eight published trajectory values reproduce to four decimals | `r01_consistency.csv` |
 | One sample rule across windows | same shape; April's windows mixed rules (the 1999–2020 exports blank rates for 10–19 deaths, the 2018–24 export printed them) | `r01` |
 | Fixed panel vs window sample | same shape (Figure 1) | `r02` |
-| Spatial vs non-spatial statistics | Spearman, weighted Pearson, Moran's I and Lee's L all show it | `r02` |
+| Spatial vs non-spatial statistics | Spearman, both population-weighted correlations, Moran's I and Lee's L all show the rise and fall | `r02` |
+| Weighting counties by population | same rise, peak and fall; the trough is shallower (panel ρ_w 0.30) and the 2022–24 rebound slight (0.30 → 0.32), so the rebound lies mostly in smaller counties | `r02` |
+| Small-count noise | corrected for it, the panel rises 0.41 → 0.66 (0.34 → 0.61 uncorrected), with the trough at 0.19 and the rebound at 0.29: the shape is not a counting artifact | `r14_noise.csv` |
 | Age adjustment (one indirect method, all nine windows) | suicide × overdose moves by ≤ 0.015 in every window; suicide × liver drops by 0.04–0.05 (e.g. 0.59 → 0.55), so a small part of that pairing is age structure | `r04_age.csv` |
 | Case & Deaton's definitions | suicide × "poisonings" 0.45 → 0.47 → 0.24 → 0.13 across four coarse windows | `r07_definitions.csv` |
 | Ages 25–64 only | suicide × overdose 0.48 → 0.49 → 0.27 → 0.13 | `r07` |
@@ -361,6 +404,63 @@ which it matches for 2022: Black 47.5, white 35.6). Race is bridged race through
   (2021: 62.3 against 9.3). Their rates are undercounts: death certificates
   misclassify many American Indian decedents as another race.
 
+### 4.8 Which maps move
+
+Each cause against itself: the correlation of each window's county rates with
+the same counties' rates in 1999–2000, on counties with ≥ 10 deaths of that
+cause in every window, corrected for small-count noise (`r12_map_memory.csv`).
+
+| Against 1999–2000 | 01–03 | 04–06 | 07–09 | 10–12 | 13–15 | 16–18 | 19–21 | 22–24 |
+|---|---|---|---|---|---|---|---|---|
+| Suicide (1,063 counties) | 1.06 | 1.02 | 1.00 | 0.95 | 0.94 | 0.94 | 0.96 | 0.94 |
+| Alcoholic liver disease (404) | 1.01 | 0.98 | 0.91 | 0.91 | 0.89 | 0.89 | 0.86 | 0.82 |
+| Drug overdose (397) | 0.89 | 0.77 | 0.63 | 0.53 | 0.48 | **0.39** | 0.47 | 0.53 |
+
+* **Suicide's map has not moved.** Allowing for chance, its county pattern in
+  2022–24 is the pattern of 1999–2000 (0.94). Uncorrected, the correlation
+  with 1999–2000 stays at 0.63–0.69 throughout, about what two neighbouring
+  windows of the same map give (0.69–0.78).
+* **Liver disease drifts slowly**, to 0.82 after a quarter century.
+* **Overdose moved away and is partly coming back.** Its map drifted from its
+  first pattern until 2016–18 (0.39) and has since returned some way (0.53).
+  The 2022–24 overdose map is also closer to the pill-era map of 2007–09
+  (ρ 0.60) than the 2016–18 map was (0.52).
+
+So the overlap of the 2000s was one moving map lying for a while over two that
+stayed put.
+
+![Figure 8](figures/revisit/fig8_scales.png)
+
+### 4.9 Within states and between them
+
+Suicide × overdose on the 394-county panel, log rates, split into the part
+within states and the part between them (`r13_scale.csv`):
+
+| Window | 1999–00 | 01–03 | 04–06 | 07–09 | 10–12 | 13–15 | 16–18 | 19–21 | 22–24 |
+|---|---|---|---|---|---|---|---|---|---|
+| within states | 0.31 | 0.48 | 0.55 | 0.54 | 0.54 | 0.53 | 0.42 | 0.39 | 0.42 |
+| between states | 0.39 | 0.43 | 0.55 | **0.72** | 0.48 | 0.25 | −0.02 | −0.02 | 0.12 |
+| all counties together | 0.34 | 0.44 | 0.53 | 0.61 | 0.51 | 0.40 | 0.19 | 0.18 | 0.28 |
+
+* **The split happened between states.** In 2007–09, states with more suicide
+  had more overdose (0.72); by 2016–21 the state averages were unrelated.
+* **Inside states the two stayed together.** Counties with more suicide than
+  the rest of their state kept having more overdose too: 0.54 at the peak,
+  0.39–0.42 since. On all counties with enough deaths the pattern is the same,
+  a little weaker (within 0.47 at the peak, 0.26–0.33 since; between 0.66 →
+  −0.09 → 0.05).
+* **This is why the county correlation never went negative** while the state
+  correlation in §4.6 did (−0.37 in 2020): a state-level correlation is all
+  "between."
+* **Overdose × liver disease splits the same way** (between 0.48 in 2007–09,
+  −0.33 in 2016–18, 0.25 in 2022–24; within 0.38–0.47 throughout). Suicide ×
+  liver disease is strong at both scales in every window.
+
+Read together with §4.6: what pulled overdose away from suicide (heroin and
+then fentanyl arriving in the East) worked on whole regions. What keeps the
+two together within states is not identified here; anything that varies from
+county to county inside a state could do it.
+
 ---
 
 ## 5. What changed since the April analysis
@@ -400,6 +500,10 @@ and whether it depends on one window.
 | Suicide and overdose increasingly shared counties through the 2000s, peaking in 2007–09. | §4.1; every check in §4.2 | strong |
 | That overlap fell steeply after 2012 and was near chance by 2019–21. | §4.1–4.2 | strong |
 | It partly rebounded in 2022–24. | one window, all statistics, consistent with §4.4 | moderate |
+| The rebound lies mostly in smaller counties. | §4.1 population-weighted statistics | tentative (one window) |
+| The rise to 2007–09 is not an artifact of small counts. | §4.2 noise correction | strong |
+| Suicide's county map has not moved beyond chance since 1999; liver disease's drifted slowly; overdose's moved away and partly back. | §4.8 | strong |
+| The decoupling happened between states; within states, counties with more suicide kept more overdose. | §4.9, panel and all counties | strong |
 | Suicide and alcoholic liver disease share geography in every window. | §4.1–4.2 | strong |
 | In 2007–09 all three causes co-located. | overdose × liver peaks then | moderate |
 | Overdose geography tracked pill shipments most in the pill era. | §4.3 | moderate (association; the causal case rests on the literature) |
@@ -452,6 +556,9 @@ uv run python r08_annual.py        # NCHS model check (negative)
 uv run python r09_recent_waves.py  # fentanyl era by region
 uv run python r10_race.py          # who died: race and ethnicity
 uv run python r11_drug_waves.py    # drug waves and the suicide map
+uv run python r12_map_memory.py    # which maps move
+uv run python r13_scale.py         # within states and between them
+uv run python r14_noise.py         # small-count noise
 uv run python figures.py
 ```
 

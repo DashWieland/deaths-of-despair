@@ -199,5 +199,37 @@ def fig7_waves():
     save(fig, "fig7_waves.png")
 
 
+def fig8_scales():
+    mem = pd.read_csv(OUT / "r12_map_memory.csv")
+    sc = pd.read_csv(OUT / "r13_scale.csv")
+    fig, axes = plt.subplots(1, 2, figsize=(11, 3.5))
+    for cause, label, color, ls in [("suicide", "suicide", "#2166ac", "-"), ("k70", "alcoholic liver disease", "#7f7f7f", "--"),
+                                    ("overdose", "drug overdose", "#b2182b", "-")]:
+        s = mem[mem.cause == cause]
+        x = s.window.map(MID)
+        axes[0].plot(x, s.r_log_vs_first_corrected, color=color, ls=ls, marker="o", ms=3, label=label)
+        axes[0].plot(x, s.rho_vs_first, color=color, ls=ls, alpha=0.35, lw=1)
+    axes[0].axhline(1, color="black", lw=0.6)
+    axes[0].set_ylim(0.2, 1.1)
+    axes[0].set_title("Which maps move: each cause against its own 1999–2000 map")
+    axes[0].legend(fontsize=7, loc="lower left")
+    s = sc[(sc.pair == "suicide x overdose") & (sc["sample"] == "panel")]
+    x = s.window.map(MID)
+    axes[1].plot(x, s.r_total, color="black", marker="o", ms=3, label="all counties together")
+    axes[1].plot(x, s.r_within, color="#b2182b", marker="o", ms=3, label="within states")
+    axes[1].plot(x, s.r_between, color="#b2182b", ls="--", marker="o", ms=3, label="between states")
+    axes[1].axhline(0, color="black", lw=0.6)
+    axes[1].set_title("Suicide × overdose, within states and between them")
+    axes[1].legend(fontsize=7, loc="lower left")
+    for ax in axes:
+        ax.set_xticks([2000, 2005, 2010, 2015, 2020, 2024])
+    fig.text(0.01, -0.08, "Left: correlation of each window's county rates with 1999–2000, on counties with ≥10 deaths of that cause in\n"
+             "every window; bold = corrected for small-count noise (log rates), faint = plain rank correlation. Right: correlation of\n"
+             "log rates on the 394-county panel, split into the part within states and the part between them (Robinson 1950).",
+             fontsize=7)
+    save(fig, "fig8_scales.png")
+
+
 if __name__ == "__main__":
     fig1_life_cycle(); fig2_maps(); fig3_supply(); fig4_regions(); fig5_robustness(); fig6_burden(); fig7_waves()
+    fig8_scales()
