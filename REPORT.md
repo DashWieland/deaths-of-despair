@@ -47,8 +47,8 @@ Everything here regenerates from the repository; see [Reproducing](#reproducing)
 7. **In Case & Deaton's window the overdose epidemic was disproportionately
    white; in the fentanyl years it was not.** The non-Hispanic white rate nearly
    tripled from 1999 to 2013 while the Black rate rose by about a third. From
-   2015 the Black and American Indian rates rose far past the white rate (2022:
-   47.5 and 63.5 against 35.6 per 100,000).
+   2015 the Black and American Indian rates rose faster, passing the white rate
+   in 2020 and 2019 respectively (2022: 47.5 and 63.5 against 35.6 per 100,000).
 
 ---
 
@@ -340,19 +340,22 @@ the suicide belt.
 
 National age-adjusted rates, non-Hispanic groups (`r10_race.csv`; overdose uses
 CDC's standard definition so it can be checked against CDC's published figures,
-which it matches for 2022: Black 47.5, white 35.6).
+which it matches for 2022: Black 47.5, white 35.6). Race is bridged race through
+2017 (D77) and single race from 2018 (D158), as in CDC's own series.
 
-| Overdose per 100,000 | 1999 | 2013 | 2017 | 2022 | 2024 |
-|---|---|---|---|---|---|
-| Non-Hispanic white | 6.0 | 17.6 | 27.5 | 35.6 | 24.7 |
-| Non-Hispanic Black | 7.3 | 9.5 | 20.5 | 47.5 | 33.7 |
-| Non-Hispanic American Indian / Alaska Native | 3.6 | 16.8 | 23.7 | 63.5 | 50.2 |
+| Overdose per 100,000 | 1999 | 2013 | 2017 | 2019 | 2020 | 2022 | 2024 |
+|---|---|---|---|---|---|---|---|
+| Non-Hispanic white | 6.0 | 17.6 | 27.5 | 26.0 | 33.0 | 35.6 | 24.7 |
+| Non-Hispanic Black | 7.3 | 9.5 | 20.5 | 24.7 | 35.7 | 47.5 | 33.7 |
+| Non-Hispanic American Indian / Alaska Native | 3.6 | 16.8 | 23.7 | 28.6 | 41.3 | 63.5 | 50.2 |
 
 * **During Case & Deaton's window (1999–2013)** the white overdose rate nearly
   tripled while the Black rate rose by about a third: the rise they described
   was concentrated in the population they studied.
-* **From 2015** the Black and American Indian rates climbed past the white rate.
-  By 2022 they were 1.3 and 1.8 times it.
+* **From 2015** the Black and American Indian rates rose faster than the white
+  rate, and then passed it: the American Indian rate in 2019 (the two had been
+  roughly level in 2012–14) and the Black rate in 2020. By 2022 they were 1.3
+  and 1.8 times the white rate.
 * American Indian and Alaska Native people also have the highest suicide rate
   (2021: 27.1 against 17.3 for white) and far higher alcoholic liver disease
   (2021: 62.3 against 9.3). Their rates are undercounts: death certificates
@@ -406,7 +409,7 @@ and whether it depends on one window.
 | Most suicide deaths occur outside the highest-rate counties. | §4.5 | strong (descriptive) |
 | Prescription-opioid deaths ran high in the same states as suicide in the 2000s; heroin, cocaine and fentanyl did not. | §4.6 | strong (state level) |
 | Methamphetamine deaths track the suicide geography. | §4.6 | moderate (state level, 2011–24) |
-| In 1999–2013 the overdose rise was concentrated among white Americans; from 2015 Black and American Indian rates rose past it. | §4.7 | strong |
+| In 1999–2013 the overdose rise was concentrated among white Americans; from 2015 Black and American Indian rates rose faster, passing the white rate in 2019–20. | §4.7 | strong |
 | Case & Deaton predicted county co-location. | §2 | **not supported**: they did not |
 | Economic distress causes (or does not cause) these deaths. | — | **not testable here** |
 

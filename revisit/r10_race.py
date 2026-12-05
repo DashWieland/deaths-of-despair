@@ -47,8 +47,15 @@ def main():
                                                  suppressed_cells=("suppressed", "sum"))
             frames.append(g.assign(cause=cause, source=fname).reset_index())
     df = pd.concat(frames, ignore_index=True)
-    # Where the two databases overlap (2018-2020), keep the single-race table.
-    df = df.sort_values("source").drop_duplicates(["year", "group", "cause"], keep="last")
+    # Where the two databases overlap (2018-2020), keep the single-race table,
+    # as CDC does from 2018. The order is explicit because sorting by file name
+    # would put "race_d158" before "race_d77" and keep the bridged-race rows.
+    order = {name: i for i, name in enumerate(RACE_COLS)}  # d77 first, d158 last
+    df = (df.assign(_order=df["source"].map(order))
+            .sort_values(["_order", "cause", "group", "year"], kind="stable")
+            .drop_duplicates(["year", "group", "cause"], keep="last")
+            .drop(columns="_order")
+            .sort_values(["cause", "group", "year"], kind="stable"))
     OUT.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT / "r10_race.csv", index=False)
     pd.set_option("display.width", 220)
